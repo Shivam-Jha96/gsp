@@ -1,11 +1,11 @@
 # United Kingdom Macro Trading Rules
 
-## Rule 1: Bank Rate Gradual Tightening and Front-End Rate Re-Pricing
-- **Condition:** The Bank of England defies market pricing by maintaining a path of gradual tightening, forcing markets to re-evaluate terminal rate expectations and front-end yield curves.
-- **Action:** Bullish on short-term interest rate futures and front-end swap yields; bearish on aggressive rate-cut positioning and short-dated nominal Gilts.
+## Rule 1: Bank Rate Divergence and Front-End Rate Volatility
+- **Condition:** Conflicting forward guidance and split voting patterns among Bank of England rate-setters—with officials weighing sticky second-round inflation against tentative signs of demand cooling—drive intraday re-pricing of short-dated interest rate expectations.
+- **Action:** Bullish on short-term interest rate futures options and volatility straddles; bearish on directional conviction in front-end swap yields ahead of consecutive MPC prints.
 
-## Rule 2: Sticky CPI Resurgence and Inflation Breakeven Widening
-- **Condition:** Persistent domestic consumer price inflation prints and structural cost-push pressures maintain elevated headline and core inflation trajectories across official Office for National Statistics releases.
+## Rule 2: CPI Resurgence and Index-Linked Gilt Outperformance
+- **Condition:** Official ONS releases and Bank of England projections confirm headline inflation ticking higher past targets driven by energy and oil price pass-throughs, maintaining pressure on domestic cost structures.
 - **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates and short-dated index-linked Gilts; bearish on intermediate nominal Gilts and sterling investment-grade corporate credit.
 
 ## Rule 3: Sovereign Fiscal Deficit Pressures and Term Premium Steepening
@@ -16,9 +16,9 @@
 - **Condition:** Diverging domestic inflation prints, structural fiscal adjustments, and global relative growth differentials create downward valuation friction or cross-asset volatility for sterling.
 - **Action:** Bullish on USD/GBP and EUR/GBP; bearish on sterling cross-currency basis swaps.
 
-## Rule 5: Remortgage Cliff and Housing Market Transaction Cooling
-- **Condition:** Elevated base rates and mortgage refinancing burdens filter through to household disposable incomes, causing annual declines in housing sales and transactional stagnation driven by necessity.
-- **Action:** Bullish on UK private residential rental yields and prime money market fund assets; bearish on UK residential housebuilder equities, domestic mortgage lenders, and residential REITs.
+## Rule 5: Mortgage Rate Resets and Housing Market Resilience
+- **Condition:** Despite elevated base rates and ongoing cost-of-living strains, competitive pressures among lenders driving owner-occupier and buy-to-let mortgage rates lower spur a relative pick-up in mortgage approvals and transactional activity.
+- **Action:** Bullish on residential housebuilder equities and high-street mortgage lenders; bearish on ultra-short private rental yields and defensive prime money market fund allocations.
 
 ## Rule 6: Stagflationary Wedge and FTSE 100 vs. FTSE 250 Divergence
 - **Condition:** Subdued monthly GDP growth estimates combine with restrictive borrowing costs and high living costs to suppress domestic demand while international commodity and energy earnings support multinational revenues.

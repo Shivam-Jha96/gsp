@@ -1,7 +1,7 @@
 # India Macro Trading Rules
 
 ## Rule 1: Policy Rate Tightening & Systemic Liquidity Absorption
-- **Condition:** Headline retail CPI breaches the RBI's 6.0% statutory upper tolerance band on the rebased (2024=100) series, prompting money markets (OIS, T-bills) to price in a 25 to 50 bps repo rate hike cycle from the 5.25% baseline alongside aggressive liquidity absorption via Variable Rate Reverse Repo (VRRR) operations.
+- **Condition:** Headline retail CPI breaches the RBI's 6.0% statutory upper tolerance band on the rebased (2024=100) series, prompting money markets (OIS, T-bills) to price in a 25 to 50 bps repo rate hike cycle from baseline levels alongside aggressive liquidity absorption via Variable Rate Reverse Repo (VRRR) operations.
 - **Action:** Bullish on 1-year and 2-year Overnight Index Swap (OIS) paying positions, 91-day sovereign T-bills, and ultra-short duration liquidity funds; Bearish on 10-year benchmark G-Secs, long-duration debt mutual funds, and wholesale credit-dependent Non-Banking Financial Companies (NBFCs).
 
 ## Rule 2: Agricultural Supply Shocks & Core "Shrinkflation" Propagation
