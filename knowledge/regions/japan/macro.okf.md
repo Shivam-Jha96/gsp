@@ -5,14 +5,14 @@
 - **Action:** Bullish on front-end short-duration sovereign paper (1Y–2Y JGBs), money center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon intervention announcements; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond indices, and interest-rate-sensitive J-REITs.
 
 ## Rule 2: Core Inflation Acceleration, Hawkish BOJ Pricing, and Global Carry Unwinds
-- **Condition:** Core CPI prints reach multi-year highs or show localized volatility (such as mixed Tokyo core readings) that stokes uncertainty over the BOJ's policy trajectory, triggering rapid short-covering across global low-yielding JPY carry trades amid surging risk aversion.
+- **Condition:** Core CPI prints reach multi-year highs or show localized volatility driven by energy subsidy expiries that stoke uncertainty over the BOJ's policy trajectory, triggering rapid short-covering across global low-yielding JPY carry trades amid surging risk aversion.
 - **Action:** Bullish on spot JPY, long JPY implied volatility (front-month gamma), and short USD/JPY risk reversals; Bearish on high-beta cross-yen carry pairs (AUD/JPY, NZD/JPY, MXN/JPY), emerging market local currency assets funded in yen, and export-sensitive automotive OEMs.
 
 ## Rule 3: Fed-BOJ Policy Divergence, FX Intervention Triggers, and Dollar-Yen Momentum
 - **Condition:** Resilient Federal Reserve policy or lagging global rate-cut cycles maintain a wide US-Japan sovereign yield differential, pushing USD/JPY toward critical intervention thresholds and eliciting acute verbal warnings or direct physical currency intervention from the Ministry of Finance (MOF).
 - **Action:** Bullish on USD/JPY spot momentum and short-dated USD/JPY call options prior to official intervention levels, export-oriented general trading companies (*sogo shosha*), and multinational capital goods manufacturers; Bearish on domestic import-dependent food retailers, domestic aviation carriers with unhedged dollar fuel liabilities, and unhedged foreign-currency corporate debt issuers.
 
-## Rule 4: Commodity Cost-Push Import Shocks and Regulated Utility Margin Compression
+## Rule 4: Commodity Cost-Import Shocks and Regulated Utility Margin Compression
 - **Condition:** Global crude oil and LNG prices surge against an entrenched weak yen, inflating imported wholesale producer prices while retail utility tariff regulation and political pushback prevent the rapid pass-through of fuel costs to domestic end-consumers.
 - **Action:** Bullish on upstream integrated trading houses, domestic inflation-linked sovereign bonds (JGBi), and domestic petroleum refiners with positive operational cracking margins; Bearish on regional electric power utilities, city gas distribution networks, and margin-squeezed domestic food and beverage manufacturers.
 
@@ -41,5 +41,5 @@
 - **Action:** Bullish on gold priced in JPY, multinational balance sheets holding foreign-currency liquidity, and 10Y–30Y JGB curve-steepening swap structures; Bearish on 30Y–40Y sovereign bond auctions, long-duration regional bank balance sheets, and unhedged long-end fixed-income mandates.
 
 ## Rule 11: Stagflationary Rate Normalization into Economic Contraction and Multiple De-Rating
-- **Condition:** The BOJ signals or executes benchmark interest rate hikes to curb imported currency depreciation and persistent cost-push inflation precisely as quarterly domestic GDP contracts, confronting equity markets with monetary tightening during an economic contraction.
+- **Condition:** The BOJ signals or executes benchmark interest rate hikes (such as a targeted June hike supported by stronger-than-expected upward revisions) to curb imported currency depreciation and energy subsidy-driven inflation precisely as quarterly domestic GDP contracts, confronting equity markets with monetary tightening during an economic downturn.
 - **Action:** Bullish on TOPIX Banks and short-term JPY sovereign bills; Bearish on broad Nikkei 225 equity index futures, domestic real estate development firms with floating-rate debt structures, and consumer financing companies.
