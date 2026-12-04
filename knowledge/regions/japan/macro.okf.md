@@ -41,5 +41,5 @@
 - **Action:** Bullish on gold priced in JPY, multinational balance sheets holding foreign-currency liquidity, and 10Y–30Y JGB curve-steepening swap structures; Bearish on 30Y–40Y sovereign bond auctions, long-duration regional bank balance sheets, and unhedged long-end fixed-income mandates.
 
 ## Rule 11: Stagflationary Rate Normalization into Economic Contraction and Multiple De-Rating
-- **Condition:** The BOJ signals or executes benchmark interest rate hikes (such as a targeted June hike supported by stronger-than-expected upward revisions) to curb imported currency depreciation and energy subsidy-driven inflation precisely as quarterly domestic GDP contracts, confronting equity markets with monetary tightening during an economic downturn.
+- **Condition:** The BOJ signals or executes benchmark interest rate hikes to curb imported currency depreciation and energy subsidy-driven inflation precisely as quarterly domestic GDP contracts, confronting equity markets with monetary tightening during an economic downturn.
 - **Action:** Bullish on TOPIX Banks and short-term JPY sovereign bills; Bearish on broad Nikkei 225 equity index futures, domestic real estate development firms with floating-rate debt structures, and consumer financing companies.
