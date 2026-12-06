@@ -1,25 +1,25 @@
 # United Kingdom Macro Trading Rules
 
-## Rule 1: Hawkish BoE Re-tightening and Front-End Rate Sell-off
-- **Condition:** Bank of England policymakers signal that additional Bank Rate hikes are actively under consideration, driven by spiking inflation expectations and official confirmation that headline CPI is re-accelerating.
-- **Action:** Bullish on short-dated (1Y-2Y) UK benchmark Gilt yields and front-end SONIA swap rates; bearish on short-term interest rate (STIR) futures and 2Y nominal Gilt prices.
+## Rule 1: Hawkish BoE Policy Re-tightening and Front-End Rate Sell-off
+- **Condition:** The Bank of England unexpectedly raises the Bank Rate (e.g., reaching 4.0%+) and MPC leadership signals that further rate increases are required to contain secondary inflation persistence and unanchored medium-term inflation expectations.
+- **Action:** Bullish on short-dated (1Y-2Y) benchmark Gilt yields and front-end SONIA swap rates; bearish on 2Y nominal Gilt prices and short-term interest rate (STIR) futures.
 
-## Rule 2: Geopolitical Energy Shocks and Gilt Breakeven Inflation Widening
-- **Condition:** Escalating Middle Eastern geopolitical tensions drive a surge in global crude oil and gas prices, generating imported cost-push inflation that pushes UK headline CPI above 3% and lifts medium-term inflation forecasts.
-- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, short-dated index-linked Gilts (linkers), and commodity-linked derivatives; bearish on intermediate nominal Gilts and fixed-rate sterling investment-grade credit.
+## Rule 2: Energy Cost-Push Shocks and Gilt Breakeven Widening
+- **Condition:** Surging global crude oil and energy commodity prices push UK headline CPI above 3.0% with the BoE warning of further inflation acceleration, elevating market-implied inflation compensation.
+- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, index-linked Gilts (linkers), and energy commodity futures; bearish on nominal intermediate-duration Gilts and fixed-rate sterling corporate credit.
 
-## Rule 3: Fiscal Deficit Pressures and Long-End Term Premium Steepening
-- **Condition:** High public sector net borrowing reported by the ONS and OBR combines with heavy DMO Gilt issuance schedules, reigniting scrutiny over the sovereign debt risk premium.
-- **Action:** Bullish on 10Y-30Y Gilt term premia, 5s30s Gilt curve steepener structures, and 10Y Gilt-Bund yield spreads; bearish on outright 30Y nominal Gilt prices.
+## Rule 3: Fiscal Deficit Scrutiny and Long-End Gilt Term Premium Steepening
+- **Condition:** Expanding Public Sector Net Borrowing (PSNB) projections from the OBR combine with sustained DMO gilt issuance volumes, reigniting market focus on sovereign debt sustainability and the fiscal risk premium.
+- **Action:** Bullish on 10Y-30Y Gilt term premia, 5s30s Gilt yield curve steepeners, and 10Y Gilt-Bund yield spreads; bearish on outright 30Y nominal Gilt prices and ultra-long sovereign paper.
 
-## Rule 4: Terms-of-Trade Deterioration and Sterling Depreciation Pressure
-- **Condition:** Elevated imported energy costs, a widening current account vulnerability, and relative central bank rate expectations (Fed vs. BoE) suppress the pound near multi-month lows.
-- **Action:** Bullish on USD/GBP and EUR/GBP spot and forward contracts; bearish on the trade-weighted Sterling Index and sterling cross-currency basis swaps.
+## Rule 4: Stagflationary Wedge and FTSE 100 vs. FTSE 250 Divergence
+- **Condition:** Monthly GDP growth stalls or contracts while cost-of-living strains curb household consumption, even as higher oil prices and currency depreciation support global corporate earnings.
+- **Action:** Bullish on the FTSE 100/FTSE 250 equity pairs ratio, large-cap energy extractors, and US-dollar revenue-generating exporters; bearish on domestically focused FTSE 250 consumer discretionary shares, homebuilders, and commercial real estate REITs.
 
-## Rule 5: Stagflationary Wedge and FTSE 100 vs. FTSE 250 Divergence
-- **Condition:** Subdued or contracting monthly GDP estimates and high household cost-of-living strains depress domestic consumer demand, while weak sterling and higher oil prices inflate the foreign-currency earnings of multinational index constituents.
-- **Action:** Bullish on the FTSE 100/FTSE 250 ratio, large-cap energy producers, and overseas dollar-earning defensive equities; bearish on domestically focused FTSE 250 consumer cyclicals, retail discretionary stocks, and commercial real estate REITs.
+## Rule 5: Rate Shock Transmission, Mortgage Repricing, and Retail Credit Impairment
+- **Condition:** The BoE's rate tightening directly drives standard variable and fixed-term mortgage rates higher, stressing household debt servicing capacities and reducing residential mortgage approvals.
+- **Action:** Bullish on high-street bank net interest spreads on non-mortgage lending and synthetic UK residential credit default swap (CDS) spreads; bearish on domestic mortgage volume originations, UK residential homebuilder equity valuations, and junior consumer asset-backed securities (ABS).
 
-## Rule 6: Mortgage Margin Compression and Domestic Credit Dynamics
-- **Condition:** High-street lenders aggressively reduce retail mortgage rates and offer cost-reduction concessions to defend origination market share despite sustained high base rates and strained household disposable incomes.
-- **Action:** Bullish on prime residential mortgage volume indicators and fee-based mortgage intermediaries; bearish on high-street commercial bank net interest margins (NIMs) and junior unsecured consumer credit tranches.
+## Rule 6: Terms-of-Trade Shock and Sterling FX Vulnerability
+- **Condition:** Widening UK trade deficits driven by elevated energy import costs coincide with stagflationary domestic growth dynamics, undermining real yield differentials against trading partners.
+- **Action:** Bullish on EUR/GBP and USD/GBP forward and spot exchange rates; bearish on the trade-weighted Sterling Index (ERI) and sterling cross-currency basis spreads.

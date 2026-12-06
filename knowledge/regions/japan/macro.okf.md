@@ -9,19 +9,19 @@
 - **Action:** Bullish on spot JPY, long JPY implied volatility (front-month gamma), and long JPY/short USD risk reversals; Bearish on high-beta cross-yen carry pairs (AUD/JPY, NZD/JPY, MXN/JPY), emerging market assets funded in yen, and export-dependent automotive manufacturers.
 
 ## Rule 3: Fed-BOJ Policy Divergence, Critical Intervention Thresholds, and USD/JPY Momentum
-- **Condition:** Resilient US macro data and wide US-Japan sovereign yield spreads maintain strong upside momentum in USD/JPY toward multi-decade highs, provoking escalating verbal warnings (*kuden*) and direct bilateral physical currency intervention from the Ministry of Finance (MOF).
+- **Condition:** Resilient US macroeconomic data and wide US-Japan sovereign yield spreads maintain strong upside momentum in USD/JPY toward multi-decade highs, provoking escalating verbal warnings (*kuden*) and direct bilateral physical currency intervention from the Ministry of Finance (MOF).
 - **Action:** Bullish on short-dated USD/JPY call options prior to key psychological barrier levels, multinational capital goods exporters, and general trading companies (*sogo shosha*); Bearish on import-dependent domestic food processors, unhedged domestic commercial airlines exposed to dollar fuel costs, and foreign-currency corporate debt issuers without balance-sheet hedges.
 
 ## Rule 4: Wholesale Cost Shocks, Imported Energy Inflation, and Regulated Utility Margin Compression
-- **Condition:** Elevated corporate goods wholesale prices and global energy volatility inflate input costs against a weak yen, while domestic tariff regulations and political resistance delay wholesale-to-consumer pass-through by retail power and gas providers.
-- **Action:** Bullish on upstream resource trading companies, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners with positive operational crack spreads; Bearish on regional electric utilities, city gas distribution networks, and low-margin packaged food manufacturers.
+- **Condition:** Elevated corporate goods wholesale prices (CGPI) and global commodity supply shocks inflate raw material import costs against a depreciated yen, while domestic regulatory structures and political lag restrict rapid retail power and gas tariff adjustments.
+- **Action:** Bullish on upstream resource trading companies, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners with operational inventory gains; Bearish on regional electric utilities, municipal gas distribution networks, and low-margin packaged consumer goods producers.
 
-## Rule 5: Two-Speed Economy: Household Consumption Contraction vs. Capex and Semiconductor Resilience
-- **Condition:** Real GDP reports unexpected technical or quarterly contraction (e.g., annualized -0.1%) driven by a squeeze on real household incomes and consumption, while corporate capital expenditure accelerates sharply due to global semiconductor infrastructure, AI deployment, and enterprise digital automation.
-- **Action:** Bullish on semiconductor front-end and packaging fabrication equipment makers, factory automation robotics leaders, and enterprise digital-transformation systems integrators; Bearish on domestic mass-market department stores, consumer discretionary retailers, and real-wage-sensitive leisure operators.
+## Rule 5: Two-Speed Economy: Household Consumption Stagnation vs. Corporate Capex and Tech Resilience
+- **Condition:** Domestic real GDP growth displays persistent bifurcation as real household consumption stagnates under negative real wages, while corporate capital expenditure accelerates sharply driven by semiconductor infrastructure, AI deployment, and factory automation.
+- **Action:** Bullish on semiconductor front-end and packaging fabrication equipment makers, factory automation robotics leaders, and enterprise digital-transformation systems integrators; Bearish on domestic department store operators, mass consumer discretionary retailers, and real-wage-sensitive leisure services.
 
 ## Rule 6: TSE Governance Reforms, Cross-Shareholding Unwinds, and Corporate Capital Efficiency
-- **Condition:** Tokyo Stock Exchange (TSE) regulatory mandates targeting companies trading below book value (PBR < 1.0x) accelerate the structural dismantling of strategic cross-shareholdings, enforce ROE targets above the domestic weighted average cost of capital, and spark record share buyback and dividend programs.
+- **Condition:** Tokyo Stock Exchange (TSE) regulatory mandates targeting companies trading below book value (PBR < 1.0x) accelerate the structural dismantling of strategic cross-shareholdings, enforce ROE targets above the domestic weighted average cost of capital, and expand record corporate share buyback and dividend programs.
 - **Action:** Bullish on low-PBR heavy industrials, cash-rich capital goods manufacturers with accelerating share repurchase yields, and financial groups divesting equity investment portfolios; Bearish on governance laggards with persistent sub-5% ROE, entrenched parent-subsidiary cross-holdings, and stagnant balance-sheet cash reserves.
 
 ## Rule 7: Policy Rate Normalization, Rising Discount Factors, and Equity Style Rotation
@@ -40,6 +40,6 @@
 - **Condition:** Political resistance from fiscal expansionists against rapid central bank balance-sheet tightening collides with soaring national debt-servicing projections, triggering sovereign term premium expansion and severe underperformance at the ultra-long end of the yield curve.
 - **Action:** Bullish on JPY-denominated physical gold, multinational balance sheets holding diversified foreign-currency reserves, and 10Y–30Y JGB curve-steepener swap structures; Bearish on 30Y–40Y sovereign bond auctions, long-duration regional bank asset portfolios, and passive ultra-long fixed-income duration mandates.
 
-## Rule 11: Stagflationary Rate Normalization into GDP Contraction and Multiples De-Rating
-- **Condition:** The BOJ executes or signals benchmark interest rate hikes to defend against currency depreciation and sticky cost-push inflation precisely as domestic GDP contracts, forcing financial markets to absorb monetary tightening during macroeconomic deceleration.
+## Rule 11: Policy Rate Normalization into Macroeconomic Deceleration and Multiples De-Rating
+- **Condition:** The BOJ executes or signals benchmark interest rate hikes to counter persistent inflation and currency depreciation even as headline GDP decelerates or misses consensus expectations, forcing financial markets to absorb monetary tightening amidst vulnerable macroeconomic momentum.
 - **Action:** Bullish on TOPIX Banks and short-term JPY sovereign discount bills; Bearish on broad Nikkei 225 equity index futures, real estate development corporations with large floating-rate debt exposures, and subprime consumer finance lenders.
