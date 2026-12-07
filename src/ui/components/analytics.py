@@ -9,6 +9,8 @@ import plotly.graph_objects as go
 
 from ui.components.common import make_fragment_decorator
 
+NEUTRAL_BAND = 5.0
+
 
 @make_fragment_decorator(run_every="5m")
 def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_processed_data_fn=None):
@@ -99,34 +101,39 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 delta_pill_bg = "rgba(148, 163, 184, 0.15)"
                 delta_pill_border = "rgba(148, 163, 184, 0.3)"
             elif delta > 0:
-                delta_str = f"▲ +{abs(delta):.1f}% change"
+                delta_str = f"▲ +{abs(delta):.1f} pts"
                 delta_pill_color = "#34d399"
                 delta_pill_bg = "rgba(16, 185, 129, 0.15)"
                 delta_pill_border = "rgba(16, 185, 129, 0.3)"
             else:
-                delta_str = f"▼ -{abs(delta):.1f}% change"
+                delta_str = f"▼ -{abs(delta):.1f} pts"
                 delta_pill_color = "#f87171"
                 delta_pill_bg = "rgba(239, 68, 68, 0.15)"
                 delta_pill_border = "rgba(239, 68, 68, 0.3)"
 
             val_color = "green" if current_ema > 0 else "red" if current_ema < 0 else ""
 
-            bias = "Bullish" if current_ema > 5 else "Bearish" if current_ema < -5 else "Neutral"
+            abs_ema = abs(current_ema)
+            bias = "Bullish" if current_ema >= NEUTRAL_BAND else "Bearish" if current_ema <= -NEUTRAL_BAND else "Neutral"
+            bias_strength = "STRONG" if abs_ema >= 25.0 else "MODERATE" if abs_ema >= NEUTRAL_BAND else "WEAK"
             if bias == "Bullish":
                 b_color_hex = "#34d399"
                 b_pill_bg = "rgba(16, 185, 129, 0.15)"
                 b_pill_border = "rgba(16, 185, 129, 0.3)"
                 b_val_color = "green"
+                b_val_inline_color = ""
             elif bias == "Bearish":
                 b_color_hex = "#f87171"
                 b_pill_bg = "rgba(239, 68, 68, 0.15)"
                 b_pill_border = "rgba(239, 68, 68, 0.3)"
                 b_val_color = "red"
+                b_val_inline_color = ""
             else:
-                b_color_hex = "#c084fc"
-                b_pill_bg = "rgba(168, 85, 247, 0.15)"
-                b_pill_border = "rgba(168, 85, 247, 0.3)"
+                b_color_hex = "#94a3b8"
+                b_pill_bg = "rgba(148, 163, 184, 0.15)"
+                b_pill_border = "rgba(148, 163, 184, 0.3)"
                 b_val_color = ""
+                b_val_inline_color = " color: #94a3b8;"
 
             total_news_count = len(filtered_signals)
             tracked_count = filtered_signals['index_ticker'].nunique()
@@ -143,9 +150,9 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 '<span class="metric-title" style="margin-bottom: 0;">Aggregate Optimism</span>'
                 f'<span style="font-size: 0.72rem; font-weight: 700; color: var(--header-border-left); text-transform: uppercase; font-family: \'Montserrat\', sans-serif;">{selected_region}</span>'
                 '</div>'
-                f'<div class="metric-value metric-hero {val_color}">{current_ema:+.1f}</div>'
+                f'<div class="metric-value metric-hero {val_color}" style="font-variant-numeric: tabular-nums;">{current_ema:+.1f}</div>'
                 '<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 2px;">'
-                f'<span style="font-size: 0.74rem; font-weight: 700; color: {delta_pill_color}; background: {delta_pill_bg}; border: 1px solid {delta_pill_border}; padding: 2px 7px; border-radius: 4px; font-family: \'Montserrat\', sans-serif;">{delta_str}</span>'
+                f'<span style="font-size: 0.74rem; font-weight: 700; color: {delta_pill_color}; background: {delta_pill_bg}; border: 1px solid {delta_pill_border}; padding: 2px 7px; border-radius: 4px; font-family: \'Montserrat\', sans-serif; font-variant-numeric: tabular-nums;">{delta_str}</span>'
                 '<span style="font-size: 0.78rem; color: var(--text-secondary);">vs previous period</span>'
                 '</div>'
                 '</div>'
@@ -159,11 +166,11 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 '<div class="kpi-card-content">'
                 '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; margin-bottom: 2px;">'
                 '<span class="metric-title" style="margin-bottom: 0;">Market Bias</span>'
-                f'<span style="font-size: 0.68rem; font-weight: 800; color: {b_color_hex}; background: {b_pill_bg}; border: 1px solid {b_pill_border}; padding: 2px 7px; border-radius: 4px; text-transform: uppercase; font-family: \'Montserrat\', sans-serif; letter-spacing: 0.04em;">{bias}</span>'
+                f'<span style="font-size: 0.72rem; font-weight: 800; color: {b_color_hex}; background: {b_pill_bg}; border: 1px solid {b_pill_border}; padding: 2px 7px; border-radius: 4px; text-transform: uppercase; font-family: \'Montserrat\', sans-serif; letter-spacing: 0.04em;">{bias_strength}</span>'
                 '</div>'
-                f'<div class="metric-value {b_val_color}" style="font-size: 1.55rem;">{bias}</div>'
+                f'<div class="metric-value {b_val_color}" style="font-size: 1.55rem;{b_val_inline_color}">{bias}</div>'
                 '<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 2px;">'
-                f'<span style="font-size: 0.78rem; color: var(--text-secondary);">{ema_window}-period moving average</span>'
+                f'<span style="font-size: 0.78rem; color: var(--text-secondary); font-variant-numeric: tabular-nums;">{ema_window}-period moving average</span>'
                 '</div>'
                 '</div>'
                 '<div class="metric-footer" style="margin-top: 6px; padding-top: 6px; font-size: 0.78rem; color: var(--text-secondary); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px;">'
@@ -176,9 +183,9 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 '<div class="kpi-card-content">'
                 '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; margin-bottom: 2px;">'
                 '<span class="metric-title" style="margin-bottom: 0;">Total News Volume</span>'
-                f'<span style="font-size: 0.68rem; font-weight: 700; color: {nv_color}; background: {nv_bg}; border: 1px solid {nv_border}; padding: 2px 7px; border-radius: 4px; font-family: \'Montserrat\', sans-serif;">{date_range} Window</span>'
+                f'<span style="font-size: 0.72rem; font-weight: 700; color: {nv_color}; background: {nv_bg}; border: 1px solid {nv_border}; padding: 2px 7px; border-radius: 4px; font-family: \'Montserrat\', sans-serif;">{date_range} Window</span>'
                 '</div>'
-                f'<div class="metric-value" style="color: var(--text-primary); font-size: 1.55rem;">{total_news_count}</div>'
+                f'<div class="metric-value" style="color: var(--text-primary); font-size: 1.55rem; font-variant-numeric: tabular-nums;">{total_news_count:,}</div>'
                 '<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 2px;">'
                 '<span style="font-size: 0.78rem; color: var(--text-secondary);">articles ingested</span>'
                 '</div>'
@@ -193,11 +200,11 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 '<div class="kpi-card-content">'
                 '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 4px; margin-bottom: 2px;">'
                 '<span class="metric-title" style="margin-bottom: 0;">Tracked Indices</span>'
-                f'<span style="font-size: 0.68rem; font-weight: 700; color: {ti_color}; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 2px 7px; border-radius: 4px; text-transform: uppercase; font-family: \'Montserrat\', sans-serif;">{selected_region}</span>'
+                f'<span style="font-size: 0.72rem; font-weight: 700; color: {ti_color}; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 2px 7px; border-radius: 4px; text-transform: uppercase; font-family: \'Montserrat\', sans-serif;">{selected_region}</span>'
                 '</div>'
-                f'<div class="metric-value" style="color: var(--text-primary); font-size: 1.55rem;">{tracked_count}</div>'
+                f'<div class="metric-value" style="color: var(--text-primary); font-size: 1.55rem; font-variant-numeric: tabular-nums;">{tracked_count}</div>'
                 '<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 2px;">'
-                f'<span style="font-size: 0.74rem; font-weight: 700; color: {ti_color}; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 2px 6px; border-radius: 4px; font-family: \'Montserrat\', sans-serif;">100% Active</span>'
+                f'<span style="font-size: 0.74rem; font-weight: 700; color: {ti_color}; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 2px 6px; border-radius: 4px; font-family: \'Montserrat\', sans-serif; font-variant-numeric: tabular-nums;">100% Active</span>'
                 '<span style="font-size: 0.78rem; color: var(--text-secondary);">real-time monitored</span>'
                 '</div>'
                 '</div>'
@@ -230,6 +237,19 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                 """, unsafe_allow_html=True)
 
                 fig_area = go.Figure()
+                fig_area.add_hrect(
+                    y0=0, y1=105,
+                    fillcolor='rgba(16,185,129,0.035)',
+                    line_width=0,
+                    layer='below'
+                )
+                fig_area.add_hrect(
+                    y0=-105, y1=0,
+                    fillcolor='rgba(239,68,68,0.035)',
+                    line_width=0,
+                    layer='below'
+                )
+
                 distinct_colors = ["#10b981", "#f59e0b", "#6366f1", "#06b6d4", "#ec4899", "#84cc16"]
                 fill_colors = [
                     "rgba(16, 185, 129, 0.12)",
@@ -240,9 +260,10 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                     "rgba(132, 204, 22, 0.10)"
                 ]
                 active_tickers = [c for c in filtered_signals['index_ticker'].unique() if c != 'UNKNOWN']
+                single_ticker_mode = chart_display != "All Indices"
 
                 for i, ticker in enumerate(active_tickers):
-                    if chart_display != "All Indices" and ticker != chart_display:
+                    if single_ticker_mode and ticker != chart_display:
                         continue
                     t_df = filtered_signals[filtered_signals['index_ticker'] == ticker].sort_values('timestamp')
                     if t_df.empty:
@@ -252,39 +273,56 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                         continue
                     t_x = t_grouped['timestamp'].dt.tz_localize(None) if t_grouped['timestamp'].dt.tz is not None else t_grouped['timestamp']
 
-                    fig_area.add_trace(go.Scatter(
-                        x=t_x, y=t_grouped['sentiment_index'],
-                        mode='lines+markers', name=ticker,
-                        line=dict(width=1.8, color=distinct_colors[i % len(distinct_colors)]),
-                        marker=dict(size=4),
-                        fill='tozeroy',
-                        fillcolor=fill_colors[i % len(fill_colors)],
+                    trace_mode = 'lines+markers' if len(t_grouped) < 30 else 'lines'
+                    trace_kwargs = dict(
+                        x=t_x,
+                        y=t_grouped['sentiment_index'],
+                        mode=trace_mode,
+                        name=f"{ticker}\u00A0\u00A0",
+                        line=dict(width=1.6, color=distinct_colors[i % len(distinct_colors)]),
                         opacity=0.9,
-                        connectgaps=True
-                    ))
+                        connectgaps=True,
+                        hovertemplate='%{y:+.1f}'
+                    )
+                    if trace_mode == 'lines+markers':
+                        trace_kwargs['marker'] = dict(size=3)
+                    if single_ticker_mode:
+                        trace_kwargs['fill'] = 'tozeroy'
+                        trace_kwargs['fillcolor'] = fill_colors[i % len(fill_colors)]
+                    else:
+                        trace_kwargs['fill'] = None
+
+                    fig_area.add_trace(go.Scatter(**trace_kwargs))
 
                 ema_color = '#f8fafc'
                 fig_area.add_trace(go.Scatter(
                     x=plot_trend_x, y=df_trend['EMA_Index'],
                     mode='lines',
-                    line=dict(color=ema_color, width=3.2, shape='linear'),
-                    name=f'{selected_region} Trend ({ema_window}P EMA)'
+                    line=dict(color=ema_color, width=2.6, shape='linear'),
+                    name=f'{selected_region} Trend ({ema_window}P EMA)\u00A0\u00A0',
+                    hovertemplate='%{y:+.1f}'
                 ))
 
                 fig_area.update_layout(
-                    height=460, margin=dict(l=8, r=44, t=28, b=24),
+                    height=460, margin=dict(l=8, r=48, t=12, b=56),
                     plot_bgcolor="rgba(0,0,0,0)",
                     paper_bgcolor="rgba(0,0,0,0)",
                     hovermode="x unified",
+                    hoverlabel=dict(
+                        bgcolor='#0f172a',
+                        bordercolor='rgba(148,163,184,0.3)',
+                        font=dict(color='#f8fafc', family='IBM Plex Sans')
+                    ),
                     legend=dict(
-                        orientation="h", yanchor="bottom", y=1.02, xanchor="left", x=0,
+                        orientation="h", yanchor="top", y=-0.18, xanchor="left", x=0,
+                        bgcolor="rgba(0,0,0,0)",
                         font=dict(color="#f8fafc", size=11, family="Montserrat")
                     ),
                     xaxis=dict(
                         showgrid=True, gridcolor='rgba(255,255,255,0.06)',
                         showline=True, linecolor='rgba(255,255,255,0.15)', linewidth=1,
                         ticks='outside', tickcolor='rgba(255,255,255,0.25)', ticklen=4,
-                        title=dict(text=f"<b>TIMELINE • {tz_abbr}</b>", font=dict(size=11, color="#cbd5e1", family="Montserrat")),
+                        title=None,
                         tickfont=dict(size=10, color="#94a3b8", family="IBM Plex Sans")
                     ),
                     yaxis=dict(
@@ -321,14 +359,14 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                         prev_score = t_grp.iloc[-2] if len(t_grp) > 1 else latest_score
                         delta_idx = latest_score - prev_score
 
-                        if abs(latest_score) < 0.5:
+                        if abs(latest_score) < NEUTRAL_BAND:
                             ticker_status = "NEUTRAL"
                             t_status_color = "#94a3b8"
                             t_status_bg = "rgba(148, 163, 184, 0.12)"
                             t_status_border = "rgba(148, 163, 184, 0.3)"
                             t_card_border = "#64748b"
                             t_val_color = "#cbd5e1"
-                        elif latest_score >= 0.5:
+                        elif latest_score >= NEUTRAL_BAND:
                             ticker_status = "BULLISH"
                             t_status_color = "#34d399"
                             t_status_bg = "rgba(16, 185, 129, 0.15)"
@@ -344,25 +382,25 @@ def render_analytics_surface(df_signals: Optional[pd.DataFrame] = None, get_proc
                             t_val_color = "#ef4444"
 
                         if abs(delta_idx) < 0.05:
-                            delta_tag = '<span style="font-size: 0.64rem; color: var(--text-muted); font-weight: 600; white-space: nowrap;">— No change</span>'
+                            delta_tag = '<span style="font-size: 0.66rem; color: var(--text-muted); font-weight: 600; white-space: nowrap;">— No change</span>'
                         elif delta_idx > 0:
                             delta_tag = (
-                                f'<span style="font-size: 0.64rem; font-weight: 700; color: #059669; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 1px 4px; border-radius: 3px; font-family: \'Montserrat\', sans-serif; white-space: nowrap; flex-shrink: 0;">▲ {abs(delta_idx):.1f}%</span>'
-                                '<span style="font-size: 0.60rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">momentum</span>'
+                                f'<span style="font-size: 0.66rem; font-weight: 700; color: #34d399; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.25); padding: 1px 4px; border-radius: 3px; font-family: \'Montserrat\', sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; flex-shrink: 0;">▲ {abs(delta_idx):.1f} pts</span>'
+                                '<span style="font-size: 0.62rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">momentum</span>'
                             )
                         else:
                             delta_tag = (
-                                f'<span style="font-size: 0.64rem; font-weight: 700; color: #dc2626; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.25); padding: 1px 4px; border-radius: 3px; font-family: \'Montserrat\', sans-serif; white-space: nowrap; flex-shrink: 0;">▼ {abs(delta_idx):.1f}%</span>'
-                                '<span style="font-size: 0.60rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">momentum</span>'
+                                f'<span style="font-size: 0.66rem; font-weight: 700; color: #f87171; background: rgba(239, 68, 68, 0.12); border: 1px solid rgba(239, 68, 68, 0.25); padding: 1px 4px; border-radius: 3px; font-family: \'Montserrat\', sans-serif; font-variant-numeric: tabular-nums; white-space: nowrap; flex-shrink: 0;">▼ {abs(delta_idx):.1f} pts</span>'
+                                '<span style="font-size: 0.62rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">momentum</span>'
                             )
 
                         kpi_html += (
-                            f'<div class="mini-index-card" style="border-left: 3px solid {t_card_border}; margin-bottom: 0;">'
-                            '<div style="display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-bottom: 2px; overflow: hidden;">'
-                            f'<span style="font-family: \'Montserrat\', sans-serif; font-size: 0.66rem; font-weight: 700; color: #f8fafc; text-transform: uppercase; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{ticker}</span>'
-                            f'<span style="font-family: \'Montserrat\', sans-serif; font-size: 0.55rem; font-weight: 800; color: {t_status_color}; background: {t_status_bg}; border: 1px solid {t_status_border}; padding: 0px 3px; border-radius: 3px; letter-spacing: 0; white-space: nowrap; flex-shrink: 0;">{ticker_status}</span>'
+                            f'<div class="mini-index-card" style="border-left: 3px solid {t_card_border}; margin-bottom: 0; min-width: 0;">'
+                            '<div style="display: flex; justify-content: space-between; align-items: center; gap: 4px; margin-bottom: 2px; min-width: 0; overflow: hidden;">'
+                            f'<span style="font-family: \'Montserrat\', sans-serif; font-size: 0.72rem; font-weight: 700; color: #f8fafc; text-transform: uppercase; letter-spacing: -0.02em; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">{ticker}</span>'
+                            f'<span style="font-family: \'Montserrat\', sans-serif; font-size: 0.62rem; font-weight: 800; color: {t_status_color}; background: {t_status_bg}; border: 1px solid {t_status_border}; padding: 1px 4px; border-radius: 3px; letter-spacing: 0; white-space: nowrap; flex-shrink: 0;">{ticker_status}</span>'
                             '</div>'
-                            f'<div style="font-family: \'Montserrat\', sans-serif; font-size: clamp(1.15rem, 1.8vw, 1.40rem); font-weight: 800; color: {t_val_color}; margin: 1px 0; line-height: 1.1;">{latest_score:+.1f}</div>'
+                            f'<div style="font-family: \'Montserrat\', sans-serif; font-size: clamp(1.1rem, 1.6vw, 1.35rem); font-weight: 800; color: {t_val_color}; margin: 1px 0; line-height: 1.1; font-variant-numeric: tabular-nums;">{latest_score:+.1f}</div>'
                             f'<div style="display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-top: 3px; min-width: 0; overflow: hidden;">{delta_tag}</div>'
                             '</div>'
                         )

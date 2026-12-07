@@ -144,8 +144,8 @@ def render_live_intelligence_feed(df_payloads: Optional[pd.DataFrame] = None, ge
             sentiment_label = "All"
 
         st.markdown(f"""
-        <div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 4px 10px 4px; border-bottom: 1px solid var(--feed-card-border); margin-bottom: 10px;">
-            <span style="font-size: 0.78rem; font-weight: 700; color: var(--text-secondary); font-family: 'Montserrat', sans-serif; letter-spacing: 0.04em;">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 6px 4px 8px 4px; border-bottom: 1px solid var(--feed-card-border); margin-bottom: 8px;">
+            <span style="font-size: 0.72rem; font-weight: 700; color: var(--text-secondary); font-family: 'Montserrat', sans-serif; letter-spacing: 0.06em;">
                 STREAMING {len(feed_display_payloads)} {sentiment_label.upper()} HEADLINES
             </span>
         </div>
@@ -160,41 +160,50 @@ def render_live_intelligence_feed(df_payloads: Optional[pd.DataFrame] = None, ge
                 else:
                     time_str = pd.to_datetime(row['timestamp']).strftime('%b %d, %H:%M')
                 ticker_label = row.get('index_ticker', 'Macro')
+                if ticker_label is None or (isinstance(ticker_label, float) and pd.isna(ticker_label)):
+                    ticker_label = 'Macro'
 
                 parsed = clean_news_item(row['raw_text'])
                 clean_headline = parsed['headline']
                 source = parsed['source']
 
+                # Escape all user/feed-derived text before HTML interpolation (XSS hardening)
+                escaped_headline = html.escape(str(clean_headline))
+                escaped_source = html.escape(str(source)) if source else ""
+                escaped_ticker = html.escape(str(ticker_label))
+                escaped_time = html.escape(str(time_str))
+
                 if abs(sentiment) < 0.5:
-                    status_badge = '<span style="background: rgba(148, 163, 184, 0.18); border: 1px solid rgba(148, 163, 184, 0.45); color: #cbd5e1; padding: 2px 7px; border-radius: 4px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; flex-shrink: 0; font-family: \'Montserrat\', sans-serif;">NEUTRAL</span>'
-                    score_color = "#94a3b8"
-                    score_bg = "rgba(148, 163, 184, 0.12)"
-                    score_border = "rgba(148, 163, 184, 0.3)"
-                    card_border = "#64748b"
+                    status_word = "NEUTRAL"
+                    badge_color = "#cbd5e1"
+                    badge_bg = "rgba(148, 163, 184, 0.14)"
+                    card_border = "rgba(148, 163, 184, 0.35)"
                 elif sentiment >= 0.5:
-                    status_badge = '<span style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.4); color: #34d399; padding: 2px 7px; border-radius: 4px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; flex-shrink: 0; font-family: \'Montserrat\', sans-serif;">BULLISH</span>'
-                    score_color = "#10b981"
-                    score_bg = "rgba(16, 185, 129, 0.12)"
-                    score_border = "rgba(16, 185, 129, 0.3)"
+                    status_word = "BULLISH"
+                    badge_color = "#34d399"
+                    badge_bg = "rgba(16, 185, 129, 0.14)"
                     card_border = "#10b981"
                 else:
-                    status_badge = '<span style="background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.4); color: #f87171; padding: 2px 7px; border-radius: 4px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.06em; flex-shrink: 0; font-family: \'Montserrat\', sans-serif;">BEARISH</span>'
-                    score_color = "#ef4444"
-                    score_bg = "rgba(239, 68, 68, 0.12)"
-                    score_border = "rgba(239, 68, 68, 0.3)"
+                    status_word = "BEARISH"
+                    badge_color = "#f87171"
+                    badge_bg = "rgba(239, 68, 68, 0.14)"
                     card_border = "#ef4444"
 
-                source_badge = f'<span style="background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.08); color: #94a3b8; padding: 2px 6px; border-radius: 4px; font-size: 0.68rem; font-weight: 600; flex-shrink: 0; font-family: \'Montserrat\', sans-serif;">{source}</span>' if source else ""
-
-                escaped_headline = html.escape(clean_headline)
-                badges_markup = (
-                    f'<span style="font-family: \'IBM Plex Sans\', sans-serif; font-size: 0.75rem; font-weight: 500; color: #94a3b8; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); padding: 2px 7px; border-radius: 4px; flex-shrink: 0;">{time_str}</span>'
-                    f'<span style="font-family: \'Montserrat\', sans-serif; font-size: 0.75rem; font-weight: 700; color: #f8fafc; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); padding: 2px 8px; border-radius: 4px; flex-shrink: 0;">{ticker_label}</span>'
-                    f'{source_badge}{status_badge}'
+                meta_parts = [escaped_time, f'<span style="color: var(--text-primary); font-weight: 600;">{escaped_ticker}</span>']
+                if escaped_source:
+                    meta_parts.append(escaped_source)
+                meta_sep = '<span style="color: var(--text-muted); padding: 0 6px;">·</span>'
+                meta_line = (
+                    '<div style="display: flex; align-items: center; flex-wrap: wrap; min-width: 0; font-family: \'IBM Plex Sans\', sans-serif; font-size: 0.72rem; color: var(--text-secondary); line-height: 1.3; font-variant-numeric: tabular-nums;">'
+                    f'{meta_sep.join(meta_parts)}'
+                    '</div>'
                 )
-                score_markup = f'<div style="flex-shrink: 0;"><span style="font-family: \'Montserrat\', sans-serif; font-size: 0.8rem; font-weight: 700; color: {score_color}; background: {score_bg}; border: 1px solid {score_border}; padding: 3px 9px; border-radius: 4px; letter-spacing: 0.02em;">{sentiment:+.1f}</span></div>'
-                card_top = f'<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 8px;"><div style="display: flex; align-items: center; gap: 6px; flex-wrap: wrap;">{badges_markup}</div>{score_markup}</div>'
-                card_body = f'<div style="font-size: 0.92rem; color: #f8fafc; font-weight: 500; line-height: 1.5; font-family: \'IBM Plex Sans\', sans-serif;">{escaped_headline}</div>'
+                sentiment_badge = (
+                    f'<span style="flex-shrink: 0; white-space: nowrap; font-family: \'Montserrat\', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; color: {badge_color}; background: {badge_bg}; padding: 2px 8px; border-radius: 4px; font-variant-numeric: tabular-nums;">'
+                    f'{status_word} {sentiment:+.1f}</span>'
+                )
+                card_top = f'<div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px;">{meta_line}{sentiment_badge}</div>'
+                card_body = f'<div style="font-size: 0.95rem; color: #f8fafc; font-weight: 600; line-height: 1.45; font-family: \'IBM Plex Sans\', sans-serif;">{escaped_headline}</div>'
 
                 html_feed += f'<div class="news-item-card" style="border-left: 3px solid {card_border};">{card_top}{card_body}</div>'
         else:

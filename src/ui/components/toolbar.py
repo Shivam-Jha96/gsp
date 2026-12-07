@@ -8,21 +8,28 @@ import pandas as pd
 from ui.components.common import rerun_scoped
 
 
+def _toolbar_label(icon_svg: str, text: str):
+    """Renders a standardized toolbar filter label with an inline SVG icon."""
+    st.markdown(
+        f'<div class="toolbar-label">{icon_svg}<span>{text}</span></div>',
+        unsafe_allow_html=True,
+    )
+
+
 def render_filter_toolbar(df_signals: pd.DataFrame):
     """
     Renders the unified 5-column filter toolbar controlling timeframe, region, chart ticker, timezone, and EMA span.
     """
-    with st.container(border=True):
-        filter_col1, filter_col2, filter_col3, filter_col4, filter_col5 = st.columns([1.1, 1.25, 1.35, 1.35, 1.05], gap="small")
-        lbl_color = "#94a3b8"
+    with st.container(border=True, key="filter_toolbar_container"):
+        filter_col1, filter_col2, filter_col3, filter_col4, filter_col5 = st.columns(
+            [1.1, 1.25, 1.35, 1.35, 1.05], gap="small", vertical_alignment="bottom"
+        )
 
         with filter_col1:
-            st.markdown(f"""
-            <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 2px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{lbl_color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                <span style="font-size: 0.70rem; font-weight: 700; color: {lbl_color}; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'Montserrat', sans-serif;">TIMEFRAME</span>
-            </div>
-            """, unsafe_allow_html=True)
+            _toolbar_label(
+                '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>',
+                "TIMEFRAME",
+            )
             timeframe_options = ["7 Days", "1 Day", "12 Hours", "6 Hours", "4 Hours", "1 Month", "1 Year", "All"]
             current_tf = st.session_state.get("filter_timeframe", timeframe_options[0])
             default_tf_ix = timeframe_options.index(current_tf) if current_tf in timeframe_options else 0
@@ -36,12 +43,10 @@ def render_filter_toolbar(df_signals: pd.DataFrame):
             )
 
         with filter_col2:
-            st.markdown(f"""
-            <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 2px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{lbl_color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-                <span style="font-size: 0.70rem; font-weight: 700; color: {lbl_color}; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'Montserrat', sans-serif;">REGION</span>
-            </div>
-            """, unsafe_allow_html=True)
+            _toolbar_label(
+                '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>',
+                "REGION",
+            )
             try:
                 from config.market_registry import get_all_region_codes
                 all_regions = get_all_region_codes()
@@ -77,12 +82,10 @@ def render_filter_toolbar(df_signals: pd.DataFrame):
             )
 
         with filter_col3:
-            st.markdown(f"""
-            <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 2px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{lbl_color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
-                <span style="font-size: 0.70rem; font-weight: 700; color: {lbl_color}; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'Montserrat', sans-serif;">CHART DISPLAY</span>
-            </div>
-            """, unsafe_allow_html=True)
+            _toolbar_label(
+                '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>',
+                "CHART DISPLAY",
+            )
             selected_region_display = st.session_state.get("filter_region", display_regions[default_ix])
             selected_region = next((code for code, name in region_name_map.items() if name == selected_region_display), selected_region_display)
             if "(" in selected_region_display and ")" in selected_region_display and selected_region not in ["IN", "US", "UK", "JP"]:
@@ -109,12 +112,10 @@ def render_filter_toolbar(df_signals: pd.DataFrame):
             )
 
         with filter_col4:
-            st.markdown(f"""
-            <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 2px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{lbl_color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 10"></polyline></svg>
-                <span style="font-size: 0.70rem; font-weight: 700; color: {lbl_color}; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'Montserrat', sans-serif;">TIMEZONE</span>
-            </div>
-            """, unsafe_allow_html=True)
+            _toolbar_label(
+                '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 10"></polyline></svg>',
+                "TIMEZONE",
+            )
             tz_options = {
                 "Asia/Kolkata (IST)": "Asia/Kolkata",
                 "UTC": "UTC",
@@ -136,12 +137,10 @@ def render_filter_toolbar(df_signals: pd.DataFrame):
             )
 
         with filter_col5:
-            st.markdown(f"""
-            <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 2px;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="{lbl_color}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-                <span style="font-size: 0.70rem; font-weight: 700; color: {lbl_color}; text-transform: uppercase; letter-spacing: 0.06em; font-family: 'Montserrat', sans-serif;">EMA WINDOW</span>
-            </div>
-            """, unsafe_allow_html=True)
+            _toolbar_label(
+                '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>',
+                "EMA WINDOW",
+            )
             ema_display_options = ["4 Periods", "8 Periods", "12 Periods", "24 Periods"]
             current_ema = st.session_state.get("filter_ema_window", ema_display_options[0])
             default_ema_ix = ema_display_options.index(current_ema) if current_ema in ema_display_options else 0

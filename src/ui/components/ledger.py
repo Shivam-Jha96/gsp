@@ -92,7 +92,8 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
 
     whipsaws_saved = max(adapt_neutral - neutral_filtered, 0)
     lift = (adapt_hit_rate - hit_rate) if (adapt_hit_rate is not None and hit_rate is not None) else 0.0
-    lift_str = f"+{lift:.1f}%" if lift >= 0 else f"{lift:.1f}%"
+    lift_str = f"+{lift:.1f} pts" if lift >= 0 else f"{lift:.1f} pts"
+    lift_color = "#34d399" if lift >= 0 else "#f87171"
 
     directional_pct = (adapt_calls / rec_count * 100.0) if rec_count > 0 else 0.0
     neutral_pct = (adapt_neutral / rec_count * 100.0) if rec_count > 0 else 0.0
@@ -108,7 +109,7 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
         hr_sub_text = "Out-of-sample directional efficacy"
         meter_markup = f'<div class="ledger-meter-container"><div class="ledger-meter-fill" style="width: {hit_rate_clamped:.1f}%;"></div></div>'
     else:
-        hit_rate_str = "N/A (Warmup)"
+        hit_rate_str = "WARMUP"
         adapt_hit_rate_str = "N/A"
         hr_val_class = "amber"
         hr_tag_class = "amber"
@@ -186,7 +187,6 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
                         <span class="ledger-tag green">{directional_pct:.0f}% VOL</span>
                     </div>
                     <div class="ledger-metric-value green">{adapt_calls:,}</div>
-                    <div style="height: 5px; margin: 5px 0 4px 0;"></div>
                     <div class="ledger-metric-sub">High-conviction regime signals</div>
                 </div>
                 <div class="ledger-metric-card">
@@ -195,7 +195,6 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
                         <span class="ledger-tag slate">{neutral_pct:.0f}% VOL</span>
                     </div>
                     <div class="ledger-metric-value slate">{adapt_neutral:,}</div>
-                    <div style="height: 5px; margin: 5px 0 4px 0;"></div>
                     <div class="ledger-metric-sub">Noise rejected (+{whipsaws_saved} by avg θ=±{avg_th:.1f})</div>
                 </div>
                 <div class="ledger-metric-card">
@@ -204,7 +203,6 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
                         <span class="ledger-tag amber">WINDOW</span>
                     </div>
                     <div class="ledger-metric-value amber">{days} <span style="font-size: 0.95rem; font-weight: 600; color: #94a3b8;">{day_label}</span></div>
-                    <div style="height: 5px; margin: 5px 0 4px 0;"></div>
                     <div class="ledger-metric-sub">Live tracking horizon</div>
                 </div>
                 <div class="ledger-metric-card highlight">
@@ -214,7 +212,7 @@ def render_forward_test_ledger_section(df_signals: Optional[pd.DataFrame] = None
                     </div>
                     <div class="ledger-metric-value {hr_val_class}">{adapt_hit_rate_str}</div>
                     {meter_markup}
-                    <div class="ledger-metric-sub">Base: {hit_rate_str} (±5.0) • Lift: <strong style="color: #34d399;">{lift_str}</strong></div>
+                    <div class="ledger-metric-sub">Base: {hit_rate_str} (±5.0) • Lift: <strong style="color: {lift_color};">{lift_str}</strong></div>
                 </div>
             </div>
             <div class="ledger-footer-bar">
