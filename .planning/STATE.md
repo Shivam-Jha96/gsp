@@ -4,10 +4,10 @@ current_phase: 4
 current_phase_name: Adaptive Regime Deadband & Epistemic Entropy Filtering
 status: completed
 stopped_at: Completed Phase 4 (Plan 04-01) and verified via /gsd-code-review and 79 unit tests.
-last_updated: "2026-10-17T16:23:00.000Z"
+last_updated: "2026-12-07T18:14:40.761Z"
 last_activity: 2026-10-17
 last_activity_desc: "Completed Phase 4: Adaptive Regime Deadband & Epistemic Entropy Filtering (Plan 04-01)"
-state_head: d284d19470efed349e357989408066a5dc1ecf85
+state_head: 5282835098127cbb14cb8c8545c8da30107bdef6
 progress:
   total_phases: 4
   completed_phases: 4
@@ -32,7 +32,7 @@ Plan: 3 of 3 in current phase (Completed)
 Status: Completed
 Last activity: 2026-10-08 — Completed Plans 02-01, 02-02, 02-03, executed 54 unit tests, code review passed cleanly.
 
-Progress: [████████░░] 75%
+Progress: [██████████] 100%
 
 ## Performance Metrics
 
@@ -77,6 +77,7 @@ None. All 66 unit tests passing, working tree clean.
 | 261009-k01 | Reorganize knowledge directory into regions/<region>/ with constituents.okf.json and macro.okf.md | 2026-10-09 | 03fd975 | [261009-k01-reorganize-knowledge-regions](./quick/261009-k01-reorganize-knowledge-regions/) |
 | 261013-m01 | Remediate mobile & variable screen distortions in Forward Test Ledger and Regulatory Disclosures | 2026-10-13 | 8111531 | [261013-m01-responsive-ui-grid-and-disclaimers](./quick/261013-m01-responsive-ui-grid-and-disclaimers/) |
 | 11 | Fix empty MODAL_ENDPOINT fallback and probe /health endpoint in health_check probe and CI workflow | 2026-10-16 | d284d19 | — |
+| 12 | Redesign docs/wiki_home.md aesthetics, layout, Mermaid diagram, and math formatting | 2026-12-07 | 5282835 | — |
 
 ## Session Continuity
 
