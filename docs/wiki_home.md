@@ -269,10 +269,10 @@ Every headline passes through a deterministic seven-stage mathematical pipeline�
 | **1. Simplex Projection** | $\mathbf{p} = [P(\text{Bull}),\ P(\text{Bear}),\ P(\text{Neut})]^\top$ | $\mathbf{p} \in \Delta^2,\ \sum p_c = 1.0$ | Grounded tri-partite posterior over orthogonal hypotheses |
 | **2. Entropy Gate** | $H_2(\mathbf{p}) = -\sum_{c} P(c)\log_2 P(c)$ | Gate if $H_2(\mathbf{p}) > 0.96$ | Clamps ambiguous/contradictory events to `0.0` |
 | **3. Relative Spread** | $S_{\text{rel}} = \frac{P(\text{Bull}) - P(\text{Bear})}{P(\text{Bull}) + P(\text{Bear}) + \epsilon}$ | $S_{\text{rel}} \in [-1.0,\ +1.0]$ | Isolates directional asymmetry from neutral mass |
-| **4. Neutral Attenuation** | $M = \|S_{\text{rel}}\| \times (1.0 - 0.5 \times P(\text{Neut}))$ | $M \in [0.0,\ 1.0]$ | Dampens uninformative baseline announcements |
-| **5. Directional Score** | $S_{\text{dir}} = \operatorname{sgn}(S_{\text{rel}}) \times M \times 100.0$ | $S_{\text{dir}} \in [-100.0,\ +100.0]$ | Final signed sentiment index stored in `event_signals` |
+| **4. Neutral Attenuation** | $M = \lvert S_{\text{rel}} \rvert \times (1.0 - 0.5 \times P(\text{Neut}))$ | $M \in [0.0,\ 1.0]$ | Dampens uninformative baseline announcements |
+| **5. Directional Score** | $S_{\text{dir}} = \text{sgn}(S_{\text{rel}}) \times M \times 100.0$ | $S_{\text{dir}} \in [-100.0,\ +100.0]$ | Final signed sentiment index stored in `event_signals` |
 | **6. Recursive EMA** | $\text{EMA}_t = \alpha \cdot \bar{I}_t + (1 - \alpha)\cdot \text{EMA}_{t-1}$ | $\alpha = \frac{2}{W+1} = 0.40\ (W=4)$ | Temporal smoothing ($t_{1/2} \approx 1.36$ periods) |
-| **7. Adaptive Deadband** | $\theta_{\text{band}}(t) = \operatorname{clamp}(5.0,\ 15.0,\ 5.0 + 0.25 \cdot \sigma_{20})$ | $\theta_{\text{band}} \in [5.0,\ 15.0]$ | Dual-EMA (4P/12P) hysteresis to eliminate whipsaws |
+| **7. Adaptive Deadband** | $\theta_{\text{band}}(t) = \text{clamp}(5.0,\ 15.0,\ 5.0 + 0.25 \cdot \sigma_{20})$ | $\theta_{\text{band}} \in [5.0,\ 15.0]$ | Dual-EMA (4P/12P) hysteresis to eliminate whipsaws |
 
 ### Stage-by-Stage Equations
 
@@ -287,16 +287,16 @@ Every headline passes through a deterministic seven-stage mathematical pipeline�
    $$S_{\text{rel}} = \frac{P(\text{Bullish}) - P(\text{Bearish})}{P(\text{Bullish}) + P(\text{Bearish}) + \epsilon} \in [-1.0,\ +1.0]$$
 
 4. **Conviction & Neutral Attenuation Magnitude ($M$)** — Penalizes bulletins carrying high neutral probability mass:
-   $$M = |S_{\text{rel}}| \times \bigl(1.0 - 0.5 \times P(\text{Neutral})\bigr)$$
+   $$M = |S_{\text{rel}}| \times (1.0 - 0.5 \times P(\text{Neutral}))$$
 
 5. **Signed Directional Score ($S_{\text{dir}}$)** — Maps calibrated conviction onto the terminal index range:
-   $$S_{\text{dir}} = \operatorname{sgn}(S_{\text{rel}}) \times M \times 100.0 \in [-100.0,\ +100.0]$$
+   $$S_{\text{dir}} = \text{sgn}(S_{\text{rel}}) \times M \times 100.0 \in [-100.0,\ +100.0]$$
 
 6. **Time-Series Exponential Moving Average ($\text{EMA}_\alpha$)** — Smooths raw headline volatility across hourly intervals:
    $$\text{EMA}_t = \alpha \cdot \bar{I}_t + (1 - \alpha) \cdot \text{EMA}_{t-1}, \qquad \alpha = \frac{2}{W + 1} = 0.40 \quad (W = 4\text{h})$$
 
 7. **Volatility-Adaptive Regime Deadband ($\theta_{\text{band}}$)** — Scales hysteresis threshold dynamically using 20-period rolling standard deviation $\sigma_{20}$:
-   $$\theta_{\text{band}}(t) = \operatorname{clamp}\bigl(5.0,\ 15.0,\ 5.0 + 0.25 \cdot \sigma_{\text{rolling}}(\text{EMA}, 20)\bigr)$$
+   $$\theta_{\text{band}}(t) = \text{clamp}(5.0,\ 15.0,\ 5.0 + 0.25 \cdot \sigma_{\text{rolling}}(\text{EMA}, 20))$$
    Stance transitions require $|\text{EMA}_t| \ge \theta_{\text{band}}(t)$ **and** directional consensus between the fast (`4P`) and slow (`12P`) EMAs.
 
 > *For complete derivations, softmax proofs, and worked 4-decimal numerical examples, see [`docs/sentiment_math.md`](https://github.com/Shivam-Jha96/gsp/blob/master/docs/sentiment_math.md).*
