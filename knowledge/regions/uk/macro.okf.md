@@ -22,4 +22,4 @@
 
 ## Rule 6: Real Yield Divergence, External Deficits, and Sterling FX Volatility
 - **Condition:** Widening UK current account deficits driven by high energy import costs combine with stalling domestic growth and ambiguous policy differentials against the US Federal Reserve or ECB.
-- **Action:** Bullish on EUR/GBP and USD/GBP implied FX volatility; bearish on GBP/USD spot momentum near key psychological resistances (e.g., 1.3000) and the trade-weighted Sterling Index (ERI).
+- **Action:** Bullish on EUR/GBP and USD/GBP implied FX volatility; bearish on GBP/USD spot momentum near key psychological resistances (e.g., 1.3050) and the trade-weighted Sterling Index (ERI).

@@ -5,7 +5,7 @@
 - **Action:** Bullish on front-end short-duration sovereign paper (1Y–2Y JGBs), money center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon official operation announcements; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond benchmark indices, and interest-rate-sensitive J-REITs.
 
 ## Rule 2: Core CPI Volatility, Hawkish BOJ Repricing, and Global Carry Trade Unwinds
-- **Condition:** Volatility in Tokyo and national core CPI prints—exacerbated by fluctuations in state energy subsidies and elevated wholesale inflation—coincides with geopolitical risk aversion, triggering aggressive short-covering across low-yielding JPY cross-currency funding positions.
+- **Condition:** Volatility in Tokyo and national core CPI prints—exacerbated by fluctuations in state energy subsidies and elevated wholesale inflation—coincides with geopolitical risk aversion and international risk-off sentiment, triggering aggressive short-covering across low-yielding JPY cross-currency funding positions.
 - **Action:** Bullish on spot JPY, long JPY implied volatility (front-month gamma), and long JPY/short USD risk reversals; Bearish on high-beta cross-yen carry pairs (AUD/JPY, NZD/JPY, MXN/JPY), emerging market assets funded in yen, and export-dependent automotive manufacturers.
 
 ## Rule 3: Fed-BOJ Policy Divergence, Critical Intervention Thresholds, and USD/JPY Momentum
@@ -13,11 +13,11 @@
 - **Action:** Bullish on short-dated USD/JPY call options prior to key psychological barrier levels, multinational capital goods exporters, and general trading companies (*sogo shosha*); Bearish on import-dependent domestic food processors, unhedged domestic commercial airlines exposed to dollar fuel costs, and foreign-currency corporate debt issuers without balance-sheet hedges.
 
 ## Rule 4: Wholesale Cost Shocks, Imported Energy Inflation, and Regulated Utility Margin Compression
-- **Condition:** Elevated corporate goods wholesale prices (CGPI) and global commodity supply shocks inflate raw material import costs against a depreciated yen, while domestic regulatory structures and political lag restrict rapid retail power and gas tariff adjustments.
+- **Condition:** Elevated corporate goods wholesale prices (CGPI) near the 7% threshold and global commodity supply shocks inflate raw material import costs against a depreciated yen, while domestic regulatory structures and political lag restrict rapid retail power and gas tariff adjustments.
 - **Action:** Bullish on upstream resource trading companies, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners with operational inventory gains; Bearish on regional electric utilities, municipal gas distribution networks, and low-margin packaged consumer goods producers.
 
 ## Rule 5: Two-Speed Economy: Household Consumption Stagnation vs. Corporate Capex and Tech Resilience
-- **Condition:** Domestic real GDP growth displays persistent bifurcation as real household consumption stagnates under negative real wages, while corporate capital expenditure accelerates sharply driven by semiconductor infrastructure, AI deployment, and factory automation.
+- **Condition:** Domestic real GDP growth displays persistent bifurcation as annualized GDP contractions (such as Q3 prints dropping 0.1%) and lagging real wages drag on household consumption, while corporate capital expenditure shows occasional resilience driven by structural upgrades.
 - **Action:** Bullish on semiconductor front-end and packaging fabrication equipment makers, factory automation robotics leaders, and enterprise digital-transformation systems integrators; Bearish on domestic department store operators, mass consumer discretionary retailers, and real-wage-sensitive leisure services.
 
 ## Rule 6: TSE Governance Reforms, Cross-Shareholding Unwinds, and Corporate Capital Efficiency

@@ -1,11 +1,11 @@
 # United States Macro Trading Rules
 
 ## Rule 1: Hawkish Fed Rate Hike Repricing and Multi-Year Tightening Trajectory
-- **Condition:** Federal Reserve policymakers under Chair Warsh advance imminent benchmark interest rate increases alongside forward guidance projecting persistent tightening cycles extending across multi-year horizons, pushing terminal rate expectations higher.
+- **Condition:** Federal Reserve policymakers under Chair Kevin Warsh advance imminent benchmark interest rate increases alongside forward guidance projecting persistent tightening cycles extending across multi-year horizons, defying political pressures for rate cuts and pushing terminal rate expectations higher.
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bearish on Short-Duration Fixed Income (SHY), and Bearish on Interest-Rate-Sensitive Small Caps (IWM).
 
-## Rule 2: Multi-Month Sequential CPI Acceleration and Breakeven Widening
-- **Condition:** Headline and core Consumer Price Indices print briskly above consensus for three consecutive months—characterized by sequential monthly gains of 0.4% in October—driving upward pressure on short-term inflation breakevens and real discount rates.
+## Rule 2: Sticky Annual Inflation and Breakeven Widening Despite Monthly Dips
+- **Condition:** Headline consumer prices show minor sequential cooling in monthly prints while the annual inflation rate prints stubbornly at 3.7%, keeping short-term inflation breakevens elevated and sustaining real discount rate pressures.
 - **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Long-Duration Investment-Grade Corporate Debt (LQD), and Bearish on Spot Gold (XAU/USD).
 
 ## Rule 3: Stagflationary Labor Contraction and Policy Overtightening Asymmetry
@@ -17,15 +17,15 @@
 - **Action:** Bullish on USD against the Euro (EUR/USD Short), Bullish on USD against the Japanese Yen (USD/JPY Long), Bearish on Emerging Market Local-Currency Debt (EMLC), and Bearish on European Equities.
 
 ## Rule 5: Fiscal Deficit Issuance, Institutional Data Skepticism, and Term Premium Expansion
-- **Condition:** Multi-trillion-dollar federal deficit financing ($2 trillion annual deficit) and heavy Treasury auction volumes collide with political challenges regarding the credibility and accuracy of official government economic statistics (such as Commerce Department GDP accounting), driving long-end term premium expansion and curve steepening.
+- **Condition:** Multi-trillion-dollar federal deficit financing ($2 trillion annual deficit) supercharges domestic economic activity while colliding with acute political skepticism regarding the credibility and accuracy of official government economic statistics (such as Commerce Department GDP accounting), driving long-end term premium expansion and curve steepening.
 - **Action:** Bullish on 10Y/2Y Yield Curve Steepener Structures, Bullish on Floating Rate Notes (USFR), Bearish on 30-Year Treasury Bonds (TLT), and Bearish on Broad Aggregate US Fixed Income (AGG).
 
 ## Rule 6: Discount Rate Escalation and Long-Duration Multiple Compression
 - **Condition:** Persistent benchmark interest rate hikes and elevated risk-free real yields generate a severe discount rate shock, triggering broad valuation deratings across long-duration assets, non-profitable speculative growth companies, and high-multiple technology equities.
 - **Action:** Bullish on High-Free-Cash-Flow Yield Equities (COWZ), Bullish on Cash Equivalents, Bearish on Non-Profitable Biotech (XBI), and Bearish on High-Multiple SaaS and Cloud Software Equities.
 
-## Rule 7: Enterprise AI Capex Supercycle and Power Infrastructure Scarcity
-- **Condition:** Massive enterprise, hyperscaler, and sovereign capital expenditure deployed into artificial intelligence accelerators, high-density data centers, and frontier computing infrastructure generates structural baseload power shortages and electrical equipment bottlenecks, punctuated by sector bellwether earnings catalysts such as Broadcom.
+## Rule 7: Enterprise AI Capex Supercycle and Labor Displacement Dislocation
+- **Condition:** Massive enterprise, hyperscaler, and sovereign capital expenditure deployed into artificial intelligence accelerators, high-density data centers, and frontier computing infrastructure generates structural baseload power shortages while driving entry-level white-collar job losses and operational dislocation.
 - **Action:** Bullish on Advanced Semiconductor and Accelerator Equities (SMH), Bullish on High-Voltage Grid and Electrical Equipment Manufacturers, Bearish on Legacy On-Premises IT Hardware, and Bearish on Commercial Office REITs (VNQ).
 
 ## Rule 8: Clean Energy Retrenchment and Nuclear/Baseload Utility Repricing
