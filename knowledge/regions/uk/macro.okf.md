@@ -1,25 +1,25 @@
 # United Kingdom Macro Trading Rules
 
-## Rule 1: Hawkish BoE Policy Re-tightening and Front-End Rate Sell-off
-- **Condition:** The Bank of England signals imminent rate increases (or executes unexpected Bank Rate hikes) to counter persistent headline CPI prints above 3.0% and embedded services inflation, forcing markets to price in an extended tightening cycle.
-- **Action:** Bullish on 1Y–2Y benchmark Gilt yields and front-end SONIA swap rates; bearish on short-dated nominal Gilts, short-term interest rate (STIR) futures, and interest rate-sensitive mid-cap equities.
+## Rule 1: Hawkish BoE Rate Tightening and Front-End Curve Inversion
+- **Condition:** The Bank of England signals or delivers back-to-back Bank Rate increases to curb persistent headline CPI prints exceeding 3.0% and resilient services inflation, even as real-economy GDP growth stalls.
+- **Action:** Bullish on 1Y–2Y benchmark Gilt yields, front-end SONIA swap rates, and sterling overnight cash equivalents; bearish on short-dated nominal Gilts, short-term interest rate (STIR) futures (SONIA quarterly contracts), and interest rate-sensitive domestic growth equities.
 
-## Rule 2: Energy Cost-Push Shocks and Gilt Breakeven Widening
-- **Condition:** Surging global oil and energy commodity prices drive headline UK CPI past target thresholds while the BoE warns of protracted secondary cost pressures, raising medium-term inflation compensation.
-- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, index-linked Gilts (linkers), and energy commodity futures; bearish on nominal intermediate-duration Gilts and fixed-rate sterling investment-grade credit.
+## Rule 2: Energy-Driven Cost-Push Shocks and Breakeven Widening
+- **Condition:** Escalating crude oil and wholesale energy commodity prices accelerate UK headline CPI prints while the BoE warns of protracted secondary price effects, driving medium-term inflation expectations higher.
+- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, index-linked Gilts (linkers), and energy commodity futures; bearish on nominal intermediate-duration Gilts and sterling fixed-rate corporate investment-grade credit.
 
-## Rule 3: Fiscal Deficit Scrutiny, Debt Issuance, and Gilt Term Premium Steepening
-- **Condition:** Expanding Public Sector Net Borrowing (PSNB) projections from the OBR intersect with heavy Debt Management Office (DMO) gilt issuance calendars, reigniting sovereign debt sustainability concerns and fiscal risk premia.
-- **Action:** Bullish on 10Y–30Y Gilt term premia, 5s30s Gilt yield curve steepeners, and 10Y Gilt-Bund yield spreads; bearish on outright 30Y nominal Gilt prices and long-dated sterling supranational paper.
+## Rule 3: Sovereign Supply Indigestion and Gilt Term Premium Decoupling
+- **Condition:** Elevated Debt Management Office (DMO) gilt issuance calendars and widening Public Sector Net Borrowing (PSNB) requirements coincide with weak GDP releases, causing long-dated yields to rise irrespective of domestic economic stagnation.
+- **Action:** Bullish on 10Y–30Y Gilt term premia, 5s30s Gilt yield curve steepeners, and 10Y Gilt-Bund yield spreads; bearish on outright 30Y nominal Gilt prices and sterling supra-national/agency issuance.
 
 ## Rule 4: Stagflationary Wedge and FTSE 100 vs. FTSE 250 Divergence
-- **Condition:** Monthly UK GDP growth stalls or contracts under persistent cost-of-living constraints while global corporate revenues, higher commodity prices, and currency dynamics support large-cap multinationals.
-- **Action:** Bullish on the FTSE 100/FTSE 250 equity pairs ratio, multinational energy extractors, and US-dollar revenue-generating exporters; bearish on domestically focused FTSE 250 consumer discretionary shares, commercial real estate REITs, and domestic retail banks.
+- **Condition:** Monthly UK GDP stagnates or contracts due to acute cost-of-living constraints and elevated input costs, while overseas corporate earnings and commodity revenues support large-cap dollar-earning multinationals.
+- **Action:** Bullish on the FTSE 100/FTSE 250 equity pairs ratio, global energy extractors, and international defensive multinationals; bearish on domestic mid-cap consumer discretionary shares, retail bank equity multiples, and commercial real estate REITs.
 
-## Rule 5: Rate Shock Transmission, Mortgage Reset Pressure, and Domestic Credit Impairment
-- **Condition:** Sustained higher Bank Rate projections drive fixed- and variable-rate mortgage pricing higher, compressing household disposable incomes, lowering residential mortgage approvals, and increasing arrears.
-- **Action:** Bullish on synthetic UK residential credit default swap (CDS) spreads and high-street bank net interest margins on liquid short-term assets; bearish on residential mortgage volume originations, UK homebuilder equities, and junior consumer asset-backed securities (ABS).
+## Rule 5: Policy Rate Pass-Through and Mortgage Credit Contraction
+- **Condition:** Consecutive Bank Rate hikes transmit directly into fixed- and variable-rate mortgage originations, reducing residential affordability, driving down mortgage approval volumes, and increasing debt service burdens on households.
+- **Action:** Bullish on synthetic UK residential credit default swap (CDS) spreads and high-street bank net interest margins on unhedged liquid balance sheets; bearish on UK homebuilder equities, residential mortgage-backed securities (RMBS) junior tranches, and consumer credit lenders.
 
-## Rule 6: Real Yield Divergence, External Deficits, and Sterling FX Volatility
-- **Condition:** Widening UK current account deficits driven by high energy import costs combine with stalling domestic growth and ambiguous policy differentials against the US Federal Reserve or ECB.
-- **Action:** Bullish on EUR/GBP and USD/GBP implied FX volatility; bearish on GBP/USD spot momentum near key psychological resistances (e.g., 1.3050) and the trade-weighted Sterling Index (ERI).
+## Rule 6: Stagflationary FX Drift and Sterling Volatility Elevation
+- **Condition:** Persistent domestic stagflation risks and elevated import energy costs widen external financing requirements while the Bank of England's policy trajectory diverges unpredictably from the US Federal Reserve or European Central Bank.
+- **Action:** Bullish on EUR/GBP, GBP/USD implied FX volatility, and gold denominated in sterling (XAU/GBP); bearish on GBP/USD spot momentum near technical resistances and trade-weighted Sterling Effective Exchange Rate Index (ERI).

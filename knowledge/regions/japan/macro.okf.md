@@ -17,7 +17,7 @@
 - **Action:** Bullish on upstream resource trading companies, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners with operational inventory gains; Bearish on regional electric utilities, municipal gas distribution networks, and low-margin packaged consumer goods producers.
 
 ## Rule 5: Two-Speed Economy: Household Consumption Stagnation vs. Corporate Capex and Tech Resilience
-- **Condition:** Domestic real GDP growth displays persistent bifurcation as annualized GDP contractions (such as Q3 prints dropping 0.1%) and lagging real wages drag on household consumption, while corporate capital expenditure shows occasional resilience driven by structural upgrades.
+- **Condition:** Domestic real GDP growth displays persistent bifurcation as annualized GDP contractions and lagging real wages drag on household consumption, while corporate capital expenditure shows occasional resilience driven by structural upgrades.
 - **Action:** Bullish on semiconductor front-end and packaging fabrication equipment makers, factory automation robotics leaders, and enterprise digital-transformation systems integrators; Bearish on domestic department store operators, mass consumer discretionary retailers, and real-wage-sensitive leisure services.
 
 ## Rule 6: TSE Governance Reforms, Cross-Shareholding Unwinds, and Corporate Capital Efficiency
