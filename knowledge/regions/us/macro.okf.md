@@ -1,31 +1,31 @@
 # United States Macro Trading Rules
 
 ## Rule 1: Extended Terminal Rate Horizon and Institutional Independence Defense
-- **Condition:** Federal Reserve policymakers execute benchmark interest rate hikes, extend forward guidance for policy tightening deeper into multi-year horizons (e.g., through 2027), and explicitly rebuff executive branch political attacks to defend central bank institutional independence.
+- **Condition:** Federal Reserve policymakers execute benchmark interest rate hikes, extend forward guidance for policy tightening, and explicitly rebuff executive branch political attacks and rate-cut demands to defend central bank institutional independence.
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bearish on Short-Duration Fixed Income (SHY), and Bearish on Rate-Sensitive Small-Cap Equities (IWM).
 
 ## Rule 2: Stubborn Core-CPI Plateau Despite Energy Disinflation
-- **Condition:** Annualized headline CPI remains firmly anchored at 3.7% despite sequential monthly declines in retail gasoline and energy inputs, signaling underlying services stickiness that prevents the Federal Reserve from easing the real discount rate.
-- **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Spot Gold (XAU/USD), and Bearish on Long-Duration Investment-Grade Corporate Debt (LQD).
+- **Condition:** Annualized headline CPI remains firmly anchored at 3.7% despite sequential monthly declines in retail gasoline and energy inputs, signaling persistent underlying services stickiness that prevents the Federal Reserve from easing the real discount rate.
+- **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Long-Duration Investment-Grade Corporate Debt (LQD), and Bearish on Extended-Duration Sovereign Bonds (IEF).
 
 ## Rule 3: Late-Cycle Growth Scare and Executive-Fed Blame Friction
 - **Condition:** Persistent central bank rate hikes induce late-cycle growth scares and equity market drawdowns, prompting high-profile executive branch accusations blaming monetary policy for market weakness and elevating recession risk.
 - **Action:** Bullish on Defensive Quality Equities (QUAL), Bullish on Consumer Staples (XLP), Bearish on High-Yield Corporate Credit (HYG), and Bearish on Cyclical Industrials (XLI).
 
 ## Rule 4: Global Policy Divergence and Dollar Yield Superiority
-- **Condition:** The Federal Reserve maintains an active tightening trajectory while European and Asian central banks face domestic stagnation or pause tightening cycles, expanding nominal and real interest rate differentials in favor of the US.
+- **Condition:** The Federal Reserve maintains an active tightening trajectory while peer central banks face domestic stagnation or pause tightening cycles, expanding nominal and real interest rate differentials in favor of the US.
 - **Action:** Bullish on USD against the Euro (EUR/USD Short), Bullish on USD against the Japanese Yen (USD/JPY Long), Bearish on Emerging Market Local-Currency Debt (EMLC), and Bearish on European Equities.
 
 ## Rule 5: Sovereign Data Politicization and Term Premium Re-Expansion
-- **Condition:** Outsized federal deficit supply coincides with high-profile political claims alleging Commerce Department GDP and macro data fabrication, undermining institutional credibility and elevating term premiums on long-dated sovereign debt.
+- **Condition:** Outsized federal deficit supply coincides with high-profile executive claims alleging Commerce Department GDP and macro data fabrication, undermining institutional credibility and elevating term premiums on long-dated sovereign debt.
 - **Action:** Bullish on 10Y/2Y Yield Curve Steepener Structures, Bullish on Floating Rate Notes (USFR), Bearish on 30-Year Treasury Bonds (TLT), and Bearish on Broad Aggregate US Fixed Income (AGG).
 
-## Rule 6: Prolonged High Hurdle Rates and Speculative Asset De-Rating
-- **Condition:** Hawkish long-horizon rate projections keep risk-free hurdle rates elevated above 5%, systematically draining market excess liquidity and forcing valuation compression across non-yielding and negative-cash-flow assets.
-- **Action:** Bullish on High-Free-Cash-Flow Yield Equities (COWZ), Bullish on Cash Equivalents, Bearish on Bitcoin (BTC/USD) and Speculative Digital Assets, and Bearish on Unprofitable Cloud and Software Equities.
+## Rule 6: High Real Hurdle Rates and Fiscal Debasement Safe-Haven Decoupling
+- **Condition:** Escalating federal debt issuance and institutional politicization drive spot gold to break out to historic highs (e.g., above $3,800/oz), completely decoupling from high risk-free hurdle rates while non-monetary speculative assets suffer valuation compression.
+- **Action:** Bullish on Physical Gold (XAU/USD) and Senior Gold Miners (GDX), Bullish on High-Free-Cash-Flow Yield Equities (COWZ), Bearish on Bitcoin and Speculative Digital Assets, and Bearish on Unprofitable Cloud and Software Equities.
 
 ## Rule 7: Enterprise AI Deployment and White-Collar Entry Labor Disruption
-- **Condition:** Rapid enterprise integration of generative AI drives structural dislocation in entry-level white-collar and knowledge-worker employment—inflicting multi-billion-dollar wage displacement—while forcing massive capital expenditure into compute and power infrastructure.
+- **Condition:** Rapid enterprise integration of generative AI drives structural dislocation in entry-level white-collar and knowledge-worker employment—inflicting multi-billion-dollar wage displacement (e.g., over $11 billion annually)—while forcing massive capital expenditure into compute and power infrastructure.
 - **Action:** Bullish on Advanced Semiconductor and Accelerator Equities (SMH), Bullish on Data Center and Electrical Grid Infrastructure, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar IT Staffing and Business Process Outsourcing Equities.
 
 ## Rule 8: Clean Energy Retrenchment and Baseload Nuclear/Gas Repricing
