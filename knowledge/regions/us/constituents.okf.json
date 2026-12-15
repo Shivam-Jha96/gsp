@@ -4,14 +4,6 @@
   "indices": {
     "S&P 500": [
       {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "aliases": [
-          "nvidia",
-          "nvda"
-        ]
-      },
-      {
         "symbol": "AAPL",
         "name": "Apple Inc.",
         "aliases": [
@@ -20,8 +12,16 @@
         ]
       },
       {
+        "symbol": "NVDA",
+        "name": "Nvidia Corp",
+        "aliases": [
+          "nvidia",
+          "nvda"
+        ]
+      },
+      {
         "symbol": "MSFT",
-        "name": "Microsoft",
+        "name": "Microsoft Corp",
         "aliases": [
           "microsoft",
           "msft"
@@ -29,7 +29,7 @@
       },
       {
         "symbol": "AMZN",
-        "name": "Amazon",
+        "name": "Amazon.Com Inc",
         "aliases": [
           "amazon",
           "amzn"
@@ -37,7 +37,7 @@
       },
       {
         "symbol": "GOOGL",
-        "name": "Alphabet Inc. (Class A)",
+        "name": "Alphabet Inc. Class A Common Stock",
         "aliases": [
           "alphabet",
           "google",
@@ -47,23 +47,23 @@
       },
       {
         "symbol": "GOOG",
-        "name": "Alphabet Inc. (Class C)",
+        "name": "Alphabet Inc. Class C Capital Stock",
         "aliases": [
           "alphabet inc. (class c)",
           "goog"
         ]
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom",
+        "symbol": "TSLA",
+        "name": "Tesla, Inc. Common Stock",
         "aliases": [
-          "broadcom",
-          "avgo"
+          "tesla",
+          "tsla"
         ]
       },
       {
         "symbol": "META",
-        "name": "Meta Platforms",
+        "name": "Meta Platforms, Inc. Class A Common Stock",
         "aliases": [
           "meta platforms",
           "meta",
@@ -71,16 +71,24 @@
         ]
       },
       {
-        "symbol": "TSLA",
-        "name": "Tesla, Inc.",
+        "symbol": "AVGO",
+        "name": "Broadcom Inc. Common Stock",
         "aliases": [
-          "tesla",
-          "tsla"
+          "broadcom",
+          "avgo"
+        ]
+      },
+      {
+        "symbol": "LLY",
+        "name": "Eli Lilly & Co.",
+        "aliases": [
+          "eli lilly",
+          "lilly"
         ]
       },
       {
         "symbol": "BRK.B",
-        "name": "Berkshire Hathaway",
+        "name": "BERKSHIRE HATHAWAY Class B",
         "aliases": [
           "berkshire hathaway",
           "berkshire"
@@ -88,22 +96,14 @@
       },
       {
         "symbol": "WMT",
-        "name": "Walmart",
+        "name": "Walmart Inc. Common Stock",
         "aliases": [
           "walmart"
         ]
       },
       {
-        "symbol": "LLY",
-        "name": "Lilly (Eli)",
-        "aliases": [
-          "eli lilly",
-          "lilly"
-        ]
-      },
-      {
         "symbol": "JPM",
-        "name": "JPMorgan Chase",
+        "name": "JPMorgan Chase & Co.",
         "aliases": [
           "jpmorgan chase",
           "jpmorgan",
@@ -111,8 +111,32 @@
         ]
       },
       {
+        "symbol": "MU",
+        "name": "Micron Technology, Inc.",
+        "aliases": [
+          "micron technology",
+          "mu"
+        ]
+      },
+      {
+        "symbol": "V",
+        "name": "VISA Inc.",
+        "aliases": [
+          "visa inc",
+          "visa"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
+        "aliases": [
+          "advanced micro devices",
+          "amd"
+        ]
+      },
+      {
         "symbol": "XOM",
-        "name": "ExxonMobil",
+        "name": "ExxonMobil Holdings Corporation",
         "aliases": [
           "exxonmobil",
           "exxon"
@@ -128,40 +152,33 @@
         ]
       },
       {
-        "symbol": "V",
-        "name": "Visa Inc.",
-        "aliases": [
-          "visa inc",
-          "visa"
-        ]
-      },
-      {
         "symbol": "MA",
-        "name": "Mastercard",
+        "name": "Mastercard Incorporated",
         "aliases": [
           "mastercard"
         ]
       },
       {
+        "symbol": "ABBV",
+        "name": "ABBVIE INC.",
+        "aliases": [
+          "abbvie",
+          "abbv"
+        ]
+      },
+      {
         "symbol": "COST",
-        "name": "Costco",
+        "name": "Costco Wholesale Corp",
         "aliases": [
           "costco"
         ]
       },
       {
-        "symbol": "ORCL",
-        "name": "Oracle Corporation",
+        "symbol": "PLTR",
+        "name": "Palantir Technologies Inc. Class A Common Stock",
         "aliases": [
-          "oracle corp",
-          "oracle"
-        ]
-      },
-      {
-        "symbol": "NFLX",
-        "name": "Netflix",
-        "aliases": [
-          "netflix"
+          "palantir technologies",
+          "pltr"
         ]
       },
       {
@@ -173,48 +190,16 @@
         ]
       },
       {
-        "symbol": "MU",
-        "name": "Micron Technology",
+        "symbol": "KO",
+        "name": "Coca-Cola Company",
         "aliases": [
-          "micron technology",
-          "mu"
-        ]
-      },
-      {
-        "symbol": "ABBV",
-        "name": "AbbVie",
-        "aliases": [
-          "abbvie",
-          "abbv"
-        ]
-      },
-      {
-        "symbol": "PLTR",
-        "name": "Palantir Technologies",
-        "aliases": [
-          "palantir technologies",
-          "pltr"
-        ]
-      },
-      {
-        "symbol": "BAC",
-        "name": "Bank of America",
-        "aliases": [
-          "bank of america",
-          "bac"
-        ]
-      },
-      {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices",
-        "aliases": [
-          "advanced micro devices",
-          "amd"
+          "coca-cola company (the)",
+          "ko"
         ]
       },
       {
         "symbol": "PG",
-        "name": "Procter & Gamble",
+        "name": "Procter & Gamble Company",
         "aliases": [
           "procter & gamble",
           "procter and gamble",
@@ -222,35 +207,27 @@
         ]
       },
       {
-        "symbol": "CAT",
-        "name": "Caterpillar Inc.",
+        "symbol": "CSCO",
+        "name": "Cisco Systems, Inc. Common Stock (DE)",
         "aliases": [
-          "caterpillar inc.",
-          "cat"
+          "cisco",
+          "csco"
         ]
       },
       {
         "symbol": "HD",
-        "name": "Home Depot (The)",
+        "name": "Home Depot, Inc.",
         "aliases": [
           "home depot (the)",
           "hd"
         ]
       },
       {
-        "symbol": "KO",
-        "name": "Coca-Cola Company (The)",
+        "symbol": "MRK",
+        "name": "Merck & Co., Inc.",
         "aliases": [
-          "coca-cola company (the)",
-          "ko"
-        ]
-      },
-      {
-        "symbol": "CSCO",
-        "name": "Cisco",
-        "aliases": [
-          "cisco",
-          "csco"
+          "merck & co.",
+          "mrk"
         ]
       },
       {
@@ -262,27 +239,51 @@
         ]
       },
       {
-        "symbol": "MRK",
-        "name": "Merck & Co.",
+        "symbol": "BAC",
+        "name": "Bank of America Corporation",
         "aliases": [
-          "merck & co.",
-          "mrk"
+          "bank of america",
+          "bac"
         ]
       },
       {
-        "symbol": "AMAT",
-        "name": "Applied Materials",
+        "symbol": "ORCL",
+        "name": "Oracle Corp",
         "aliases": [
-          "applied materials",
-          "amat"
+          "oracle corp",
+          "oracle"
         ]
       },
       {
-        "symbol": "LRCX",
-        "name": "Lam Research",
+        "symbol": "PANW",
+        "name": "Palo Alto Networks, Inc. Common Stock",
         "aliases": [
-          "lam research",
-          "lrcx"
+          "palo alto networks",
+          "panw"
+        ]
+      },
+      {
+        "symbol": "INTC",
+        "name": "Intel Corp",
+        "aliases": [
+          "intel corp",
+          "intel"
+        ]
+      },
+      {
+        "symbol": "UNH",
+        "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
+        "aliases": [
+          "unitedhealth group",
+          "unitedhealth"
+        ]
+      },
+      {
+        "symbol": "PM",
+        "name": "Philip Morris International Inc.",
+        "aliases": [
+          "philip morris international",
+          "pm"
         ]
       },
       {
@@ -302,143 +303,32 @@
         ]
       },
       {
-        "symbol": "PM",
-        "name": "Philip Morris International",
+        "symbol": "CAT",
+        "name": "Caterpillar Inc.",
         "aliases": [
-          "philip morris international",
-          "pm"
+          "caterpillar inc.",
+          "cat"
         ]
       },
       {
-        "symbol": "GS",
-        "name": "Goldman Sachs",
+        "symbol": "AMAT",
+        "name": "Applied Materials Inc",
         "aliases": [
-          "goldman sachs",
-          "gs"
+          "applied materials",
+          "amat"
         ]
       },
       {
-        "symbol": "WFC",
-        "name": "Wells Fargo",
+        "symbol": "TXN",
+        "name": "Texas Instruments Incorporated",
         "aliases": [
-          "wells fargo",
-          "wfc"
-        ]
-      },
-      {
-        "symbol": "UNH",
-        "name": "UnitedHealth Group",
-        "aliases": [
-          "unitedhealth group",
-          "unitedhealth"
-        ]
-      },
-      {
-        "symbol": "GEV",
-        "name": "GE Vernova",
-        "aliases": [
-          "ge vernova",
-          "gev"
-        ]
-      },
-      {
-        "symbol": "TMUS",
-        "name": "T-Mobile US",
-        "aliases": [
-          "t-mobile us",
-          "tmus"
-        ]
-      },
-      {
-        "symbol": "LIN",
-        "name": "Linde plc",
-        "aliases": [
-          "linde plc",
-          "lin"
-        ]
-      },
-      {
-        "symbol": "IBM",
-        "name": "IBM",
-        "aliases": [
-          "ibm"
-        ]
-      },
-      {
-        "symbol": "INTC",
-        "name": "Intel",
-        "aliases": [
-          "intel corp",
-          "intel"
-        ]
-      },
-      {
-        "symbol": "MCD",
-        "name": "McDonald's",
-        "aliases": [
-          "mcdonald's",
-          "mcd"
-        ]
-      },
-      {
-        "symbol": "PEP",
-        "name": "PepsiCo",
-        "aliases": [
-          "pepsico",
-          "pep"
-        ]
-      },
-      {
-        "symbol": "VZ",
-        "name": "Verizon",
-        "aliases": [
-          "verizon",
-          "vz"
-        ]
-      },
-      {
-        "symbol": "AXP",
-        "name": "American Express",
-        "aliases": [
-          "american express",
-          "axp"
-        ]
-      },
-      {
-        "symbol": "T",
-        "name": "AT&T",
-        "aliases": [
-          "at&t",
-          "t"
-        ]
-      },
-      {
-        "symbol": "C",
-        "name": "Citigroup",
-        "aliases": [
-          "citigroup",
-          "c"
-        ]
-      },
-      {
-        "symbol": "KLAC",
-        "name": "KLA Corporation",
-        "aliases": [
-          "kla corporation",
-          "klac"
-        ]
-      },
-      {
-        "symbol": "NEE",
-        "name": "NextEra Energy",
-        "aliases": [
-          "nextera energy",
-          "nee"
+          "texas instruments",
+          "txn"
         ]
       },
       {
         "symbol": "AMGN",
-        "name": "Amgen",
+        "name": "Amgen Inc",
         "aliases": [
           "amgen",
           "amgn"
@@ -446,87 +336,41 @@
       },
       {
         "symbol": "TMO",
-        "name": "Thermo Fisher Scientific",
+        "name": "Thermo Fisher Scientific, Inc.",
         "aliases": [
           "thermo fisher scientific",
           "tmo"
         ]
       },
       {
-        "symbol": "ABT",
-        "name": "Abbott Laboratories",
+        "symbol": "NFLX",
+        "name": "NetFlix Inc",
         "aliases": [
-          "abbott laboratories",
-          "abt"
+          "netflix"
         ]
       },
       {
-        "symbol": "TJX",
-        "name": "TJX Companies",
+        "symbol": "LRCX",
+        "name": "Lam Research Corp",
         "aliases": [
-          "tjx companies",
-          "tjx"
+          "lam research",
+          "lrcx"
         ]
       },
       {
-        "symbol": "TXN",
-        "name": "Texas Instruments",
+        "symbol": "WFC",
+        "name": "Wells Fargo & Co.",
         "aliases": [
-          "texas instruments",
-          "txn"
+          "wells fargo",
+          "wfc"
         ]
       },
       {
-        "symbol": "CRM",
-        "name": "Salesforce",
+        "symbol": "GS",
+        "name": "Goldman Sachs Group Inc.",
         "aliases": [
-          "salesforce"
-        ]
-      },
-      {
-        "symbol": "DIS",
-        "name": "Walt Disney Company (The)",
-        "aliases": [
-          "walt disney company (the)",
-          "dis"
-        ]
-      },
-      {
-        "symbol": "GILD",
-        "name": "Gilead Sciences",
-        "aliases": [
-          "gilead sciences",
-          "gild"
-        ]
-      },
-      {
-        "symbol": "SCHW",
-        "name": "Charles Schwab Corporation",
-        "aliases": [
-          "charles schwab corporation",
-          "schw"
-        ]
-      },
-      {
-        "symbol": "ISRG",
-        "name": "Intuitive Surgical",
-        "aliases": [
-          "intuitive surgical",
-          "isrg"
-        ]
-      },
-      {
-        "symbol": "PFE",
-        "name": "Pfizer",
-        "aliases": [
-          "pfizer"
-        ]
-      },
-      {
-        "symbol": "BA",
-        "name": "Boeing",
-        "aliases": [
-          "boeing"
+          "goldman sachs",
+          "gs"
         ]
       },
       {
@@ -538,27 +382,169 @@
         ]
       },
       {
+        "symbol": "LIN",
+        "name": "Linde plc Ordinary Share",
+        "aliases": [
+          "linde plc",
+          "lin"
+        ]
+      },
+      {
+        "symbol": "IBM",
+        "name": "International Business Machines Corporation",
+        "aliases": [
+          "ibm"
+        ]
+      },
+      {
+        "symbol": "CRWD",
+        "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
+        "aliases": [
+          "crowdstrike",
+          "crwd"
+        ]
+      },
+      {
+        "symbol": "DIS",
+        "name": "The Walt Disney Company",
+        "aliases": [
+          "walt disney company (the)",
+          "dis"
+        ]
+      },
+      {
+        "symbol": "GILD",
+        "name": "Gilead Sciences Inc",
+        "aliases": [
+          "gilead sciences",
+          "gild"
+        ]
+      },
+      {
+        "symbol": "DELL",
+        "name": "Dell Technologies Inc.",
+        "aliases": [
+          "dell technologies",
+          "dell"
+        ]
+      },
+      {
+        "symbol": "AXP",
+        "name": "American Express Company",
+        "aliases": [
+          "american express",
+          "axp"
+        ]
+      },
+      {
+        "symbol": "GEV",
+        "name": "GE Vernova Inc.",
+        "aliases": [
+          "ge vernova",
+          "gev"
+        ]
+      },
+      {
         "symbol": "APH",
-        "name": "Amphenol",
+        "name": "Amphenol Corporation",
         "aliases": [
           "amphenol",
           "aph"
         ]
       },
       {
-        "symbol": "COP",
-        "name": "ConocoPhillips",
+        "symbol": "C",
+        "name": "Citigroup Inc.",
         "aliases": [
-          "conocophillips",
-          "cop"
+          "citigroup",
+          "c"
         ]
       },
       {
-        "symbol": "ADI",
-        "name": "Analog Devices",
+        "symbol": "VZ",
+        "name": "Verizon Communications",
         "aliases": [
-          "analog devices",
-          "adi"
+          "verizon",
+          "vz"
+        ]
+      },
+      {
+        "symbol": "PEP",
+        "name": "PepsiCo, Inc.",
+        "aliases": [
+          "pepsico",
+          "pep"
+        ]
+      },
+      {
+        "symbol": "MCD",
+        "name": "McDonald's Corporation",
+        "aliases": [
+          "mcdonald's",
+          "mcd"
+        ]
+      },
+      {
+        "symbol": "KLAC",
+        "name": "KLA Corporation Common Stock",
+        "aliases": [
+          "kla corporation",
+          "klac"
+        ]
+      },
+      {
+        "symbol": "ABT",
+        "name": "Abbott Laboratories",
+        "aliases": [
+          "abbott laboratories",
+          "abt"
+        ]
+      },
+      {
+        "symbol": "TMUS",
+        "name": "T-Mobile US, Inc.",
+        "aliases": [
+          "t-mobile us",
+          "tmus"
+        ]
+      },
+      {
+        "symbol": "BLK",
+        "name": "Blackrock, Inc.",
+        "aliases": [
+          "blackrock",
+          "blk"
+        ]
+      },
+      {
+        "symbol": "NEE",
+        "name": "NextEra Energy, Inc.",
+        "aliases": [
+          "nextera energy",
+          "nee"
+        ]
+      },
+      {
+        "symbol": "UNP",
+        "name": "Union Pacific Corp.",
+        "aliases": [
+          "union pacific corporation",
+          "unp"
+        ]
+      },
+      {
+        "symbol": "QCOM",
+        "name": "Qualcomm Inc",
+        "aliases": [
+          "qualcomm"
+        ]
+      },
+      {
+        "symbol": "WELL",
+        "name": "Welltower Inc.",
+        "aliases": [
+          "welltower",
+          "well"
         ]
       },
       {
@@ -570,73 +556,41 @@
         ]
       },
       {
-        "symbol": "BLK",
-        "name": "BlackRock",
+        "symbol": "ADI",
+        "name": "Analog Devices, Inc.",
         "aliases": [
-          "blackrock",
-          "blk"
+          "analog devices",
+          "adi"
         ]
       },
       {
-        "symbol": "UBER",
-        "name": "Uber",
+        "symbol": "COP",
+        "name": "ConocoPhillips",
         "aliases": [
-          "uber"
+          "conocophillips",
+          "cop"
         ]
       },
       {
-        "symbol": "UNP",
-        "name": "Union Pacific Corporation",
+        "symbol": "SCHW",
+        "name": "The Charles Schwab Corporation",
         "aliases": [
-          "union pacific corporation",
-          "unp"
+          "charles schwab corporation",
+          "schw"
         ]
       },
       {
-        "symbol": "HON",
-        "name": "Honeywell",
+        "symbol": "PFE",
+        "name": "Pfizer Inc.",
         "aliases": [
-          "honeywell",
-          "hon"
+          "pfizer"
         ]
       },
       {
-        "symbol": "ETN",
-        "name": "Eaton Corporation",
+        "symbol": "CRM",
+        "name": "Salesforce, Inc.",
         "aliases": [
-          "eaton corporation",
-          "etn"
-        ]
-      },
-      {
-        "symbol": "LMT",
-        "name": "Lockheed Martin",
-        "aliases": [
-          "lockheed martin",
-          "lmt"
-        ]
-      },
-      {
-        "symbol": "QCOM",
-        "name": "Qualcomm",
-        "aliases": [
-          "qualcomm"
-        ]
-      },
-      {
-        "symbol": "WELL",
-        "name": "Welltower",
-        "aliases": [
-          "welltower",
-          "well"
-        ]
-      },
-      {
-        "symbol": "APP",
-        "name": "AppLovin Corporation",
-        "aliases": [
-          "applovin corporation",
-          "app"
+          "salesforce"
         ]
       },
       {
@@ -648,35 +602,27 @@
         ]
       },
       {
-        "symbol": "BKNG",
-        "name": "Booking Holdings",
+        "symbol": "T",
+        "name": "AT&T Inc.",
         "aliases": [
-          "booking holdings",
-          "bkng"
+          "at&t",
+          "t"
         ]
       },
       {
-        "symbol": "LOW",
-        "name": "Lowe's",
+        "symbol": "TJX",
+        "name": "TJX Companies, Inc. (The)",
         "aliases": [
-          "lowe's",
-          "low"
+          "tjx companies",
+          "tjx"
         ]
       },
       {
-        "symbol": "PANW",
-        "name": "Palo Alto Networks",
+        "symbol": "ISRG",
+        "name": "Intuitive Surgical Inc.",
         "aliases": [
-          "palo alto networks",
-          "panw"
-        ]
-      },
-      {
-        "symbol": "SPGI",
-        "name": "S&P Global",
-        "aliases": [
-          "s&p global",
-          "spgi"
+          "intuitive surgical",
+          "isrg"
         ]
       },
       {
@@ -688,59 +634,73 @@
         ]
       },
       {
-        "symbol": "SYK",
-        "name": "Stryker Corporation",
+        "symbol": "APP",
+        "name": "Applovin Corporation Class A Common Stock",
         "aliases": [
-          "stryker corporation",
-          "syk"
+          "applovin corporation",
+          "app"
         ]
       },
       {
-        "symbol": "PLD",
-        "name": "Prologis",
+        "symbol": "LMT",
+        "name": "Lockheed Martin Corp.",
         "aliases": [
-          "prologis",
-          "pld"
+          "lockheed martin",
+          "lmt"
         ]
       },
       {
-        "symbol": "BMY",
-        "name": "Bristol Myers Squibb",
+        "symbol": "BA",
+        "name": "Boeing Company",
         "aliases": [
-          "bristol myers squibb",
-          "bmy"
+          "boeing"
         ]
       },
       {
         "symbol": "ACN",
-        "name": "Accenture",
+        "name": "Accenture PLC",
         "aliases": [
           "accenture",
           "acn"
         ]
       },
       {
-        "symbol": "INTU",
-        "name": "Intuit",
+        "symbol": "UBER",
+        "name": "Uber Technologies, Inc.",
         "aliases": [
-          "intuit",
-          "intu"
+          "uber"
         ]
       },
       {
-        "symbol": "NEM",
-        "name": "Newmont",
+        "symbol": "LOW",
+        "name": "Lowe's Companies Inc.",
         "aliases": [
-          "newmont",
-          "nem"
+          "lowe's",
+          "low"
         ]
       },
       {
-        "symbol": "GLW",
-        "name": "Corning Inc.",
+        "symbol": "ETN",
+        "name": "Eaton Corporation, plc Ordinary Shares",
         "aliases": [
-          "corning inc.",
-          "glw"
+          "eaton corporation",
+          "etn"
+        ]
+      },
+      {
+        "symbol": "SPGI",
+        "name": "S&P Global Inc.",
+        "aliases": [
+          "s&p global",
+          "spgi"
+        ]
+      },
+      {
+        "symbol": "VRTX",
+        "name": "Vertex Pharmaceuticals Inc",
+        "aliases": [
+          "vertex pharmaceuticals",
+          "vrtx"
         ]
       },
       {
@@ -752,330 +712,35 @@
         ]
       },
       {
-        "symbol": "PH",
-        "name": "Parker Hannifin",
-        "aliases": [
-          "parker hannifin",
-          "ph"
-        ]
-      },
-      {
-        "symbol": "COF",
-        "name": "Capital One",
-        "aliases": [
-          "capital one",
-          "cof"
-        ]
-      },
-      {
-        "symbol": "VRTX",
-        "name": "Vertex Pharmaceuticals",
-        "aliases": [
-          "vertex pharmaceuticals",
-          "vrtx"
-        ]
-      },
-      {
-        "symbol": "MDT",
-        "name": "Medtronic",
-        "aliases": [
-          "medtronic",
-          "mdt"
-        ]
-      },
-      {
-        "symbol": "NOW",
-        "name": "ServiceNow",
-        "aliases": [
-          "servicenow",
-          "now"
-        ]
-      },
-      {
-        "symbol": "MO",
-        "name": "Altria",
-        "aliases": [
-          "altria",
-          "mo"
-        ]
-      },
-      {
-        "symbol": "CME",
-        "name": "CME Group",
-        "aliases": [
-          "cme group",
-          "cme"
-        ]
-      },
-      {
-        "symbol": "SO",
-        "name": "Southern Company",
-        "aliases": [
-          "southern company",
-          "so"
-        ]
-      },
-      {
-        "symbol": "HCA",
-        "name": "HCA Healthcare",
-        "aliases": [
-          "hca healthcare",
-          "hca"
-        ]
-      },
-      {
-        "symbol": "DELL",
-        "name": "Dell Technologies",
-        "aliases": [
-          "dell technologies",
-          "dell"
-        ]
-      },
-      {
-        "symbol": "MCK",
-        "name": "McKesson Corporation",
-        "aliases": [
-          "mckesson corporation",
-          "mck"
-        ]
-      },
-      {
-        "symbol": "SBUX",
-        "name": "Starbucks",
-        "aliases": [
-          "starbucks",
-          "sbux"
-        ]
-      },
-      {
-        "symbol": "DUK",
-        "name": "Duke Energy",
-        "aliases": [
-          "duke energy",
-          "duk"
-        ]
-      },
-      {
-        "symbol": "CMCSA",
-        "name": "Comcast",
-        "aliases": [
-          "comcast",
-          "cmcsa"
-        ]
-      },
-      {
-        "symbol": "CEG",
-        "name": "Constellation Energy",
-        "aliases": [
-          "constellation energy",
-          "ceg"
-        ]
-      },
-      {
-        "symbol": "CRWD",
-        "name": "CrowdStrike",
-        "aliases": [
-          "crowdstrike",
-          "crwd"
-        ]
-      },
-      {
-        "symbol": "ADBE",
-        "name": "Adobe Inc.",
-        "aliases": [
-          "adobe inc.",
-          "adbe"
-        ]
-      },
-      {
-        "symbol": "VRT",
-        "name": "Vertiv Holdings Co",
-        "aliases": [
-          "vertiv holdings co",
-          "vrt"
-        ]
-      },
-      {
-        "symbol": "NOC",
-        "name": "Northrop Grumman",
-        "aliases": [
-          "northrop grumman",
-          "noc"
-        ]
-      },
-      {
-        "symbol": "EQIX",
-        "name": "Equinix",
-        "aliases": [
-          "equinix",
-          "eqix"
-        ]
-      },
-      {
-        "symbol": "SNDK",
-        "name": "Sandisk Corporation",
-        "aliases": [
-          "sandisk corporation",
-          "sndk"
-        ]
-      },
-      {
-        "symbol": "WDC",
-        "name": "Western Digital",
-        "aliases": [
-          "western digital",
-          "wdc"
-        ]
-      },
-      {
-        "symbol": "GD",
-        "name": "General Dynamics",
-        "aliases": [
-          "general dynamics",
-          "gd"
-        ]
-      },
-      {
-        "symbol": "BSX",
-        "name": "Boston Scientific",
-        "aliases": [
-          "boston scientific",
-          "bsx"
-        ]
-      },
-      {
-        "symbol": "HWM",
-        "name": "Howmet Aerospace",
-        "aliases": [
-          "howmet aerospace",
-          "hwm"
-        ]
-      },
-      {
-        "symbol": "WM",
-        "name": "Waste Management",
-        "aliases": [
-          "waste management",
-          "wm"
-        ]
-      },
-      {
-        "symbol": "TT",
-        "name": "Trane Technologies",
-        "aliases": [
-          "trane technologies",
-          "tt"
-        ]
-      },
-      {
-        "symbol": "CVS",
-        "name": "CVS Health",
-        "aliases": [
-          "cvs health",
-          "cvs"
-        ]
-      },
-      {
-        "symbol": "BX",
-        "name": "Blackstone Inc.",
-        "aliases": [
-          "blackstone inc.",
-          "bx"
-        ]
-      },
-      {
-        "symbol": "ICE",
-        "name": "Intercontinental Exchange",
-        "aliases": [
-          "intercontinental exchange",
-          "ice"
-        ]
-      },
-      {
         "symbol": "STX",
-        "name": "Seagate Technology",
+        "name": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
         "aliases": [
           "seagate technology",
           "stx"
         ]
       },
       {
-        "symbol": "WMB",
-        "name": "Williams Companies",
+        "symbol": "MRVL",
+        "name": "Marvell Technology, Inc. Common Stock",
         "aliases": [
-          "williams companies",
-          "wmb"
+          "marvell technology, inc. common stock",
+          "mrvl"
         ]
       },
       {
-        "symbol": "MAR",
-        "name": "Marriott International",
+        "symbol": "BMY",
+        "name": "Bristol-Myers Squibb Co.",
         "aliases": [
-          "marriott international",
-          "mar"
+          "bristol myers squibb",
+          "bmy"
         ]
       },
       {
-        "symbol": "FCX",
-        "name": "Freeport-McMoRan",
+        "symbol": "MO",
+        "name": "Altria Group, Inc.",
         "aliases": [
-          "freeport-mcmoran",
-          "fcx"
-        ]
-      },
-      {
-        "symbol": "FDX",
-        "name": "FedEx",
-        "aliases": [
-          "fedex",
-          "fdx"
-        ]
-      },
-      {
-        "symbol": "PNC",
-        "name": "PNC Financial Services",
-        "aliases": [
-          "pnc financial services",
-          "pnc"
-        ]
-      },
-      {
-        "symbol": "UPS",
-        "name": "United Parcel Service",
-        "aliases": [
-          "united parcel service",
-          "ups"
-        ]
-      },
-      {
-        "symbol": "MRSH",
-        "name": "Marsh & McLennan Companies, Inc.",
-        "aliases": [
-          "marsh & mclennan companies, inc.",
-          "mrsh"
-        ]
-      },
-      {
-        "symbol": "PWR",
-        "name": "Quanta Services",
-        "aliases": [
-          "quanta services",
-          "pwr"
-        ]
-      },
-      {
-        "symbol": "KKR",
-        "name": "KKR",
-        "aliases": [
-          "kkr"
-        ]
-      },
-      {
-        "symbol": "BK",
-        "name": "BNY Mellon",
-        "aliases": [
-          "bny mellon",
-          "bk"
+          "altria",
+          "mo"
         ]
       },
       {
@@ -1087,67 +752,282 @@
         ]
       },
       {
+        "symbol": "SBUX",
+        "name": "Starbucks Corp",
+        "aliases": [
+          "starbucks",
+          "sbux"
+        ]
+      },
+      {
+        "symbol": "PLD",
+        "name": "PROLOGIS, INC.",
+        "aliases": [
+          "prologis",
+          "pld"
+        ]
+      },
+      {
+        "symbol": "MCK",
+        "name": "McKesson Corporation",
+        "aliases": [
+          "mckesson corporation",
+          "mck"
+        ]
+      },
+      {
+        "symbol": "WDC",
+        "name": "Western Digital Corp.",
+        "aliases": [
+          "western digital",
+          "wdc"
+        ]
+      },
+      {
+        "symbol": "PH",
+        "name": "Parker-Hannifin Corporation",
+        "aliases": [
+          "parker hannifin",
+          "ph"
+        ]
+      },
+      {
+        "symbol": "SYK",
+        "name": "Stryker Corporation",
+        "aliases": [
+          "stryker corporation",
+          "syk"
+        ]
+      },
+      {
+        "symbol": "MDT",
+        "name": "Medtronic plc",
+        "aliases": [
+          "medtronic",
+          "mdt"
+        ]
+      },
+      {
+        "symbol": "CME",
+        "name": "CME Group Inc.",
+        "aliases": [
+          "cme group",
+          "cme"
+        ]
+      },
+      {
+        "symbol": "BKNG",
+        "name": "Booking Holdings Inc. Common Stock",
+        "aliases": [
+          "booking holdings",
+          "bkng"
+        ]
+      },
+      {
+        "symbol": "NEM",
+        "name": "Newmont Corporation",
+        "aliases": [
+          "newmont",
+          "nem"
+        ]
+      },
+      {
+        "symbol": "COF",
+        "name": "Capital One Financial",
+        "aliases": [
+          "capital one",
+          "cof"
+        ]
+      },
+      {
+        "symbol": "MAR",
+        "name": "Marriott International Class A Common Stock",
+        "aliases": [
+          "marriott international",
+          "mar"
+        ]
+      },
+      {
+        "symbol": "SO",
+        "name": "The Southern Company",
+        "aliases": [
+          "southern company",
+          "so"
+        ]
+      },
+      {
+        "symbol": "ABNB",
+        "name": "Airbnb, Inc. Class A Common Stock",
+        "aliases": [
+          "airbnb",
+          "abnb"
+        ]
+      },
+      {
+        "symbol": "FTNT",
+        "name": "Fortinet, Inc.",
+        "aliases": [
+          "fortinet",
+          "ftnt"
+        ]
+      },
+      {
+        "symbol": "CVS",
+        "name": "CVS HEALTH CORPORATION",
+        "aliases": [
+          "cvs health",
+          "cvs"
+        ]
+      },
+      {
+        "symbol": "MPC",
+        "name": "MARATHON PETROLEUM CORPORATION",
+        "aliases": [
+          "marathon petroleum",
+          "mpc"
+        ]
+      },
+      {
         "symbol": "REGN",
-        "name": "Regeneron Pharmaceuticals",
+        "name": "Regeneron Pharmaceuticals Inc",
         "aliases": [
           "regeneron pharmaceuticals",
           "regn"
         ]
       },
       {
-        "symbol": "USB",
-        "name": "U.S. Bancorp",
+        "symbol": "DUK",
+        "name": "Duke Energy Corporation",
         "aliases": [
-          "u.s. bancorp",
-          "usb"
+          "duke energy",
+          "duk"
         ]
       },
       {
-        "symbol": "JCI",
-        "name": "Johnson Controls",
+        "symbol": "MRSH",
+        "name": "Marsh",
         "aliases": [
-          "johnson controls",
-          "jci"
+          "marsh & mclennan companies, inc.",
+          "mrsh"
         ]
       },
       {
-        "symbol": "AMT",
-        "name": "American Tower",
+        "symbol": "EQIX",
+        "name": "Equinix, Inc. Common Stock REIT",
         "aliases": [
-          "american tower",
-          "amt"
+          "equinix",
+          "eqix"
         ]
       },
       {
-        "symbol": "SHW",
-        "name": "Sherwin-Williams",
+        "symbol": "BNY",
+        "name": "Bank of New York Mellon Corporation",
         "aliases": [
-          "sherwin-williams",
-          "shw"
+          "bank of new york mellon corporation",
+          "bny"
         ]
       },
       {
-        "symbol": "MCO",
-        "name": "Moody's Corporation",
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation Common Stock",
         "aliases": [
-          "moody's corporation",
-          "mco"
+          "sandisk corporation",
+          "sndk"
         ]
       },
       {
-        "symbol": "CDNS",
-        "name": "Cadence Design Systems",
+        "symbol": "GD",
+        "name": "General Dynamics Corporation",
         "aliases": [
-          "cadence design systems",
-          "cdns"
+          "general dynamics",
+          "gd"
         ]
       },
       {
-        "symbol": "SNPS",
-        "name": "Synopsys",
+        "symbol": "ICE",
+        "name": "Intercontinental Exchange  Inc.",
         "aliases": [
-          "synopsys",
-          "snps"
+          "intercontinental exchange",
+          "ice"
+        ]
+      },
+      {
+        "symbol": "PSX",
+        "name": "PHILLIPS 66",
+        "aliases": [
+          "phillips 66",
+          "psx"
+        ]
+      },
+      {
+        "symbol": "VLO",
+        "name": "Valero Energy Corporation",
+        "aliases": [
+          "valero energy",
+          "vlo"
+        ]
+      },
+      {
+        "symbol": "MMM",
+        "name": "3M Company",
+        "aliases": [
+          "3m",
+          "mmm"
+        ]
+      },
+      {
+        "symbol": "UPS",
+        "name": "United Parcel Service, Inc. Class B",
+        "aliases": [
+          "united parcel service",
+          "ups"
+        ]
+      },
+      {
+        "symbol": "GLW",
+        "name": "Corning Incorporated",
+        "aliases": [
+          "corning inc.",
+          "glw"
+        ]
+      },
+      {
+        "symbol": "HCA",
+        "name": "HCA Healthcare, Inc.",
+        "aliases": [
+          "hca healthcare",
+          "hca"
+        ]
+      },
+      {
+        "symbol": "WM",
+        "name": "Waste Management, Inc.",
+        "aliases": [
+          "waste management",
+          "wm"
+        ]
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna, Inc. Common Stock",
+        "aliases": [
+          "moderna"
+        ]
+      },
+      {
+        "symbol": "BX",
+        "name": "Blackstone Inc.",
+        "aliases": [
+          "blackstone inc.",
+          "bx"
+        ]
+      },
+      {
+        "symbol": "PWR",
+        "name": "Quanta Services, Inc.",
+        "aliases": [
+          "quanta services",
+          "pwr"
         ]
       },
       {
@@ -1159,51 +1039,83 @@
         ]
       },
       {
-        "symbol": "ORLY",
-        "name": "O'Reilly Auto Parts",
+        "symbol": "NOW",
+        "name": "SERVICENOW, INC.",
         "aliases": [
-          "o'reilly auto parts",
-          "orly"
+          "servicenow",
+          "now"
         ]
       },
       {
-        "symbol": "ABNB",
-        "name": "Airbnb",
+        "symbol": "EMR",
+        "name": "Emerson Electric Co.",
         "aliases": [
-          "airbnb",
-          "abnb"
+          "emerson electric",
+          "emr"
         ]
       },
       {
-        "symbol": "MMM",
-        "name": "3M",
+        "symbol": "WAT",
+        "name": "Waters Corp",
         "aliases": [
-          "3m",
-          "mmm"
+          "waters corporation",
+          "wat"
         ]
       },
       {
-        "symbol": "CMI",
-        "name": "Cummins",
+        "symbol": "USB",
+        "name": "U.S. Bancorp",
         "aliases": [
-          "cummins",
-          "cmi"
+          "u.s. bancorp",
+          "usb"
         ]
       },
       {
-        "symbol": "ECL",
-        "name": "Ecolab",
+        "symbol": "CMCSA",
+        "name": "Comcast Corp",
         "aliases": [
-          "ecolab",
-          "ecl"
+          "comcast",
+          "cmcsa"
         ]
       },
       {
-        "symbol": "SLB",
-        "name": "Schlumberger",
+        "symbol": "MSI",
+        "name": "Motorola Solutions, Inc. New",
         "aliases": [
-          "schlumberger",
-          "slb"
+          "motorola solutions",
+          "msi"
+        ]
+      },
+      {
+        "symbol": "TT",
+        "name": "Trane Technologies plc",
+        "aliases": [
+          "trane technologies",
+          "tt"
+        ]
+      },
+      {
+        "symbol": "HWM",
+        "name": "Howmet Aerospace Inc.",
+        "aliases": [
+          "howmet aerospace",
+          "hwm"
+        ]
+      },
+      {
+        "symbol": "CTAS",
+        "name": "Cintas Corp",
+        "aliases": [
+          "cintas",
+          "ctas"
+        ]
+      },
+      {
+        "symbol": "WMB",
+        "name": "Williams Companies Inc.",
+        "aliases": [
+          "williams companies",
+          "wmb"
         ]
       },
       {
@@ -1215,387 +1127,170 @@
         ]
       },
       {
+        "symbol": "CEG",
+        "name": "Constellation Energy Corporation Common Stock",
+        "aliases": [
+          "constellation energy",
+          "ceg"
+        ]
+      },
+      {
+        "symbol": "ADBE",
+        "name": "Adobe Inc.",
+        "aliases": [
+          "adobe inc.",
+          "adbe"
+        ]
+      },
+      {
+        "symbol": "PNC",
+        "name": "PNC Financial Services Group",
+        "aliases": [
+          "pnc financial services",
+          "pnc"
+        ]
+      },
+      {
+        "symbol": "ECL",
+        "name": "Ecolab, Inc.",
+        "aliases": [
+          "ecolab",
+          "ecl"
+        ]
+      },
+      {
+        "symbol": "SHW",
+        "name": "The Sherwin-Williams Company",
+        "aliases": [
+          "sherwin-williams",
+          "shw"
+        ]
+      },
+      {
+        "symbol": "KKR",
+        "name": "KKR & Co. Inc.",
+        "aliases": [
+          "kkr"
+        ]
+      },
+      {
         "symbol": "ITW",
-        "name": "Illinois Tool Works",
+        "name": "Illinois Tool Works Inc.",
         "aliases": [
           "illinois tool works",
           "itw"
         ]
       },
       {
-        "symbol": "EOG",
-        "name": "EOG Resources",
-        "aliases": [
-          "eog resources",
-          "eog"
-        ]
-      },
-      {
-        "symbol": "EMR",
-        "name": "Emerson Electric",
-        "aliases": [
-          "emerson electric",
-          "emr"
-        ]
-      },
-      {
         "symbol": "MDLZ",
-        "name": "Mondelez International",
+        "name": "Mondelez International, Inc. Class A",
         "aliases": [
           "mondelez international",
           "mdlz"
         ]
       },
       {
-        "symbol": "KMI",
-        "name": "Kinder Morgan",
+        "symbol": "JCI",
+        "name": "Johnson Controls International plc",
         "aliases": [
-          "kinder morgan",
-          "kmi"
+          "johnson controls",
+          "jci"
         ]
       },
       {
-        "symbol": "MSI",
-        "name": "Motorola Solutions",
+        "symbol": "AMT",
+        "name": "American Tower Corporation",
         "aliases": [
-          "motorola solutions",
-          "msi"
+          "american tower",
+          "amt"
         ]
       },
       {
-        "symbol": "VLO",
-        "name": "Valero Energy",
+        "symbol": "CDNS",
+        "name": "Cadence Design Systems",
         "aliases": [
-          "valero energy",
-          "vlo"
+          "cadence design systems",
+          "cdns"
         ]
       },
       {
-        "symbol": "CI",
-        "name": "Cigna",
+        "symbol": "MCO",
+        "name": "Moody's Corporation",
         "aliases": [
-          "cigna",
-          "ci"
+          "moody's corporation",
+          "mco"
         ]
       },
       {
         "symbol": "MNST",
-        "name": "Monster Beverage",
+        "name": "Monster Beverage Corporation",
         "aliases": [
           "monster beverage",
           "mnst"
         ]
       },
       {
-        "symbol": "CRH",
-        "name": "CRH plc",
-        "aliases": [
-          "crh plc",
-          "crh"
-        ]
-      },
-      {
-        "symbol": "AEP",
-        "name": "American Electric Power",
-        "aliases": [
-          "american electric power",
-          "aep"
-        ]
-      },
-      {
-        "symbol": "PSX",
-        "name": "Phillips 66",
-        "aliases": [
-          "phillips 66",
-          "psx"
-        ]
-      },
-      {
-        "symbol": "MPC",
-        "name": "Marathon Petroleum",
-        "aliases": [
-          "marathon petroleum",
-          "mpc"
-        ]
-      },
-      {
         "symbol": "HLT",
-        "name": "Hilton Worldwide",
+        "name": "Hilton Worldwide Holdings Inc. Common Stock",
         "aliases": [
           "hilton worldwide",
           "hlt"
         ]
       },
       {
-        "symbol": "ROST",
-        "name": "Ross Stores",
+        "symbol": "SNPS",
+        "name": "Synopsys Inc",
         "aliases": [
-          "ross stores",
-          "rost"
-        ]
-      },
-      {
-        "symbol": "AON",
-        "name": "Aon",
-        "aliases": [
-          "aon"
-        ]
-      },
-      {
-        "symbol": "NKE",
-        "name": "Nike, Inc.",
-        "aliases": [
-          "nike, inc.",
-          "nke"
-        ]
-      },
-      {
-        "symbol": "WBD",
-        "name": "Warner Bros. Discovery",
-        "aliases": [
-          "warner bros discovery",
-          "warner bros",
-          "wbd"
-        ]
-      },
-      {
-        "symbol": "CL",
-        "name": "Colgate-Palmolive",
-        "aliases": [
-          "colgate-palmolive",
-          "cl"
-        ]
-      },
-      {
-        "symbol": "CTAS",
-        "name": "Cintas",
-        "aliases": [
-          "cintas",
-          "ctas"
-        ]
-      },
-      {
-        "symbol": "GM",
-        "name": "General Motors",
-        "aliases": [
-          "general motors",
-          "gm"
-        ]
-      },
-      {
-        "symbol": "RSG",
-        "name": "Republic Services",
-        "aliases": [
-          "republic services",
-          "rsg"
-        ]
-      },
-      {
-        "symbol": "TDG",
-        "name": "TransDigm Group",
-        "aliases": [
-          "transdigm group",
-          "tdg"
-        ]
-      },
-      {
-        "symbol": "DASH",
-        "name": "DoorDash",
-        "aliases": [
-          "doordash",
-          "dash"
-        ]
-      },
-      {
-        "symbol": "APO",
-        "name": "Apollo Global Management",
-        "aliases": [
-          "apollo global management",
-          "apo"
-        ]
-      },
-      {
-        "symbol": "APD",
-        "name": "Air Products",
-        "aliases": [
-          "air products",
-          "apd"
-        ]
-      },
-      {
-        "symbol": "LHX",
-        "name": "L3Harris",
-        "aliases": [
-          "l3harris",
-          "lhx"
-        ]
-      },
-      {
-        "symbol": "NSC",
-        "name": "Norfolk Southern Railway",
-        "aliases": [
-          "norfolk southern railway",
-          "nsc"
-        ]
-      },
-      {
-        "symbol": "ELV",
-        "name": "Elevance Health",
-        "aliases": [
-          "elevance health",
-          "elv"
-        ]
-      },
-      {
-        "symbol": "HOOD",
-        "name": "Robinhood Markets, Inc.",
-        "aliases": [
-          "robinhood markets, inc.",
-          "hood"
-        ]
-      },
-      {
-        "symbol": "SRE",
-        "name": "Sempra",
-        "aliases": [
-          "sempra",
-          "sre"
+          "synopsys",
+          "snps"
         ]
       },
       {
         "symbol": "TRV",
-        "name": "Travelers Companies (The)",
+        "name": "The Travelers Companies, Inc.",
         "aliases": [
           "travelers companies (the)",
           "trv"
         ]
       },
       {
-        "symbol": "OXY",
-        "name": "Occidental Petroleum",
+        "symbol": "ELV",
+        "name": "Elevance Health, Inc.",
         "aliases": [
-          "occidental petroleum",
-          "oxy"
+          "elevance health",
+          "elv"
         ]
       },
       {
-        "symbol": "DLR",
-        "name": "Digital Realty",
+        "symbol": "EOG",
+        "name": "EOG Resources, Inc.",
         "aliases": [
-          "digital realty",
-          "dlr"
+          "eog resources",
+          "eog"
         ]
       },
       {
-        "symbol": "TEL",
-        "name": "TE Connectivity",
+        "symbol": "NOC",
+        "name": "Northrop Grumman Corp.",
         "aliases": [
-          "te connectivity",
-          "tel"
+          "northrop grumman",
+          "noc"
         ]
       },
       {
-        "symbol": "COR",
-        "name": "Cencora",
+        "symbol": "RSG",
+        "name": "Republic Services Inc.",
         "aliases": [
-          "cencora",
-          "cor"
+          "republic services",
+          "rsg"
         ]
       },
       {
-        "symbol": "PCAR",
-        "name": "Paccar",
+        "symbol": "CL",
+        "name": "Colgate-Palmolive Company",
         "aliases": [
-          "paccar",
-          "pcar"
-        ]
-      },
-      {
-        "symbol": "SPG",
-        "name": "Simon Property Group",
-        "aliases": [
-          "simon property group",
-          "spg"
-        ]
-      },
-      {
-        "symbol": "FTNT",
-        "name": "Fortinet",
-        "aliases": [
-          "fortinet",
-          "ftnt"
-        ]
-      },
-      {
-        "symbol": "BKR",
-        "name": "Baker Hughes",
-        "aliases": [
-          "baker hughes",
-          "bkr"
-        ]
-      },
-      {
-        "symbol": "TFC",
-        "name": "Truist Financial",
-        "aliases": [
-          "truist financial",
-          "tfc"
-        ]
-      },
-      {
-        "symbol": "O",
-        "name": "Realty Income",
-        "aliases": [
-          "realty income",
-          "o"
-        ]
-      },
-      {
-        "symbol": "AFL",
-        "name": "Aflac",
-        "aliases": [
-          "aflac",
-          "afl"
-        ]
-      },
-      {
-        "symbol": "CIEN",
-        "name": "Ciena Corporation",
-        "aliases": [
-          "ciena corporation",
-          "cien"
-        ]
-      },
-      {
-        "symbol": "CTVA",
-        "name": "Corteva",
-        "aliases": [
-          "corteva",
-          "ctva"
-        ]
-      },
-      {
-        "symbol": "OKE",
-        "name": "ONEOK",
-        "aliases": [
-          "oneok",
-          "oke"
-        ]
-      },
-      {
-        "symbol": "AJG",
-        "name": "Arthur J. Gallagher & Co.",
-        "aliases": [
-          "arthur j. gallagher & co.",
-          "ajg"
-        ]
-      },
-      {
-        "symbol": "AZO",
-        "name": "AutoZone",
-        "aliases": [
-          "autozone",
-          "azo"
+          "colgate-palmolive",
+          "cl"
         ]
       },
       {
@@ -1607,179 +1302,274 @@
         ]
       },
       {
+        "symbol": "SPG",
+        "name": "Simon Property Group, Inc.",
+        "aliases": [
+          "simon property group",
+          "spg"
+        ]
+      },
+      {
+        "symbol": "NSC",
+        "name": "Norfolk Southern Corp.",
+        "aliases": [
+          "norfolk southern railway",
+          "nsc"
+        ]
+      },
+      {
+        "symbol": "FDX",
+        "name": "FedEx Corporation",
+        "aliases": [
+          "fedex",
+          "fdx"
+        ]
+      },
+      {
+        "symbol": "VRT",
+        "name": "Vertiv Holdings Co Class A Common Stock",
+        "aliases": [
+          "vertiv holdings co",
+          "vrt"
+        ]
+      },
+      {
+        "symbol": "FCX",
+        "name": "Freeport-McMoran Inc.",
+        "aliases": [
+          "freeport-mcmoran",
+          "fcx"
+        ]
+      },
+      {
+        "symbol": "ORLY",
+        "name": "O'Reilly Automotive, Inc.",
+        "aliases": [
+          "o'reilly auto parts",
+          "orly"
+        ]
+      },
+      {
+        "symbol": "HON",
+        "name": "Honeywell International, Inc.",
+        "aliases": [
+          "honeywell",
+          "hon"
+        ]
+      },
+      {
+        "symbol": "AJG",
+        "name": "Arthur J. Gallagher & Co.",
+        "aliases": [
+          "arthur j. gallagher & co.",
+          "ajg"
+        ]
+      },
+      {
+        "symbol": "SLB",
+        "name": "SLB Limited",
+        "aliases": [
+          "schlumberger",
+          "slb"
+        ]
+      },
+      {
+        "symbol": "DASH",
+        "name": "DoorDash, Inc. Class A Common Stock",
+        "aliases": [
+          "doordash",
+          "dash"
+        ]
+      },
+      {
+        "symbol": "KMI",
+        "name": "Kinder Morgan, Inc.",
+        "aliases": [
+          "kinder morgan",
+          "kmi"
+        ]
+      },
+      {
+        "symbol": "APO",
+        "name": "Apollo Global Management, Inc.",
+        "aliases": [
+          "apollo global management",
+          "apo"
+        ]
+      },
+      {
+        "symbol": "INTU",
+        "name": "Intuit Inc",
+        "aliases": [
+          "intuit",
+          "intu"
+        ]
+      },
+      {
+        "symbol": "GM",
+        "name": "General Motors Company Common Stock",
+        "aliases": [
+          "general motors",
+          "gm"
+        ]
+      },
+      {
+        "symbol": "AON",
+        "name": "Aon plc Class A",
+        "aliases": [
+          "aon"
+        ]
+      },
+      {
+        "symbol": "APD",
+        "name": "Air Products & Chemicals, Inc.",
+        "aliases": [
+          "air products",
+          "apd"
+        ]
+      },
+      {
+        "symbol": "CI",
+        "name": "The Cigna Group",
+        "aliases": [
+          "cigna",
+          "ci"
+        ]
+      },
+      {
+        "symbol": "AEP",
+        "name": "American Electric Power Company, Inc.",
+        "aliases": [
+          "american electric power",
+          "aep"
+        ]
+      },
+      {
+        "symbol": "URI",
+        "name": "United Rentals, Inc.",
+        "aliases": [
+          "united rentals",
+          "uri"
+        ]
+      },
+      {
+        "symbol": "ROST",
+        "name": "Ross Stores Inc",
+        "aliases": [
+          "ross stores",
+          "rost"
+        ]
+      },
+      {
         "symbol": "MPWR",
-        "name": "Monolithic Power Systems",
+        "name": "Monolithic Power Systems, Inc.",
         "aliases": [
           "monolithic power systems",
           "mpwr"
         ]
       },
       {
-        "symbol": "D",
-        "name": "Dominion Energy",
-        "aliases": [
-          "dominion energy",
-          "d"
-        ]
-      },
-      {
-        "symbol": "FANG",
-        "name": "Diamondback Energy",
-        "aliases": [
-          "diamondback energy",
-          "fang"
-        ]
-      },
-      {
-        "symbol": "TRGP",
-        "name": "Targa Resources",
-        "aliases": [
-          "targa resources",
-          "trgp"
-        ]
-      },
-      {
-        "symbol": "ALL",
-        "name": "Allstate",
-        "aliases": [
-          "allstate",
-          "all"
-        ]
-      },
-      {
-        "symbol": "FAST",
-        "name": "Fastenal",
-        "aliases": [
-          "fastenal",
-          "fast"
-        ]
-      },
-      {
-        "symbol": "LITE",
-        "name": "Lumentum Holdings Inc.",
-        "aliases": [
-          "lumentum holdings inc.",
-          "lite"
-        ]
-      },
-      {
-        "symbol": "VST",
-        "name": "Vistra Corp.",
-        "aliases": [
-          "vistra corp.",
-          "vst"
-        ]
-      },
-      {
-        "symbol": "ETR",
-        "name": "Entergy",
-        "aliases": [
-          "entergy",
-          "etr"
-        ]
-      },
-      {
         "symbol": "GWW",
-        "name": "W. W. Grainger",
+        "name": "W.W. Grainger, Inc.",
         "aliases": [
           "w. w. grainger",
           "gww"
         ]
       },
       {
-        "symbol": "EA",
-        "name": "Electronic Arts",
-        "aliases": [
-          "electronic arts",
-          "ea"
-        ]
-      },
-      {
-        "symbol": "ADSK",
-        "name": "Autodesk",
-        "aliases": [
-          "autodesk",
-          "adsk"
-        ]
-      },
-      {
-        "symbol": "KEYS",
-        "name": "Keysight Technologies",
-        "aliases": [
-          "keysight technologies",
-          "keys"
-        ]
-      },
-      {
-        "symbol": "ZTS",
-        "name": "Zoetis",
-        "aliases": [
-          "zoetis",
-          "zts"
-        ]
-      },
-      {
-        "symbol": "EXC",
-        "name": "Exelon",
-        "aliases": [
-          "exelon",
-          "exc"
-        ]
-      },
-      {
         "symbol": "NXPI",
-        "name": "NXP Semiconductors",
+        "name": "NXP Semiconductors N.V.",
         "aliases": [
           "nxp semiconductors",
           "nxpi"
         ]
       },
       {
-        "symbol": "XEL",
-        "name": "Xcel Energy",
+        "symbol": "KMB",
+        "name": "Kimberly-Clark Corp.",
         "aliases": [
-          "xcel energy",
-          "xel"
+          "kimberly-clark",
+          "kmb"
         ]
       },
       {
-        "symbol": "CAH",
-        "name": "Cardinal Health",
+        "symbol": "COR",
+        "name": "Cencora, Inc.",
         "aliases": [
-          "cardinal health",
-          "cah"
+          "cencora",
+          "cor"
         ]
       },
       {
-        "symbol": "AME",
-        "name": "Ametek",
+        "symbol": "HOOD",
+        "name": "Robinhood Markets, Inc. Class A Common Stock",
         "aliases": [
-          "ametek",
-          "ame"
+          "robinhood markets, inc.",
+          "hood"
         ]
       },
       {
-        "symbol": "FIX",
-        "name": "Comfort Systems USA, Inc.",
+        "symbol": "DDOG",
+        "name": "Datadog, Inc. Class A Common Stock",
         "aliases": [
-          "comfort systems usa, inc.",
-          "fix"
+          "datadog",
+          "ddog"
         ]
       },
       {
-        "symbol": "NDAQ",
-        "name": "Nasdaq, Inc.",
+        "symbol": "TDG",
+        "name": "TransDigm Group Incorporated",
         "aliases": [
-          "nasdaq, inc.",
-          "ndaq"
+          "transdigm group",
+          "tdg"
         ]
       },
       {
-        "symbol": "TER",
-        "name": "Teradyne",
+        "symbol": "ALL",
+        "name": "The Allstate Corporation",
         "aliases": [
-          "teradyne",
-          "ter"
+          "allstate",
+          "all"
+        ]
+      },
+      {
+        "symbol": "BSX",
+        "name": "Boston Scientific Corp.",
+        "aliases": [
+          "boston scientific",
+          "bsx"
+        ]
+      },
+      {
+        "symbol": "TRGP",
+        "name": "Targa Resources Corp.",
+        "aliases": [
+          "targa resources",
+          "trgp"
+        ]
+      },
+      {
+        "symbol": "CRH",
+        "name": "CRH Public Limited Company",
+        "aliases": [
+          "crh plc",
+          "crh"
+        ]
+      },
+      {
+        "symbol": "DLR",
+        "name": "Digital Realty Trust, Inc.",
+        "aliases": [
+          "digital realty",
+          "dlr"
+        ]
+      },
+      {
+        "symbol": "MET",
+        "name": "MetLife, Inc.",
+        "aliases": [
+          "metlife",
+          "met"
         ]
       },
       {
@@ -1791,67 +1581,179 @@
         ]
       },
       {
-        "symbol": "CARR",
-        "name": "Carrier Global",
+        "symbol": "TEL",
+        "name": "TE Connectivity plc",
         "aliases": [
-          "carrier global",
-          "carr"
+          "te connectivity",
+          "tel"
         ]
       },
       {
-        "symbol": "COIN",
-        "name": "Coinbase Global",
+        "symbol": "BE",
+        "name": "Bloom Energy Corporation",
         "aliases": [
-          "coinbase global",
-          "coin"
+          "bloom energy corporation",
+          "be"
+        ]
+      },
+      {
+        "symbol": "CAH",
+        "name": "Cardinal Health, Inc.",
+        "aliases": [
+          "cardinal health",
+          "cah"
+        ]
+      },
+      {
+        "symbol": "CMI",
+        "name": "Cummins Inc.",
+        "aliases": [
+          "cummins",
+          "cmi"
+        ]
+      },
+      {
+        "symbol": "NDAQ",
+        "name": "Nasdaq, Inc. Common Stock",
+        "aliases": [
+          "nasdaq, inc.",
+          "ndaq"
+        ]
+      },
+      {
+        "symbol": "AFL",
+        "name": "Aflac Inc.",
+        "aliases": [
+          "aflac",
+          "afl"
+        ]
+      },
+      {
+        "symbol": "FAST",
+        "name": "Fastenal Co",
+        "aliases": [
+          "fastenal",
+          "fast"
+        ]
+      },
+      {
+        "symbol": "D",
+        "name": "Dominion Energy, Inc Common Stock",
+        "aliases": [
+          "dominion energy",
+          "d"
+        ]
+      },
+      {
+        "symbol": "NUE",
+        "name": "Nucor Corporation",
+        "aliases": [
+          "nucor",
+          "nue"
         ]
       },
       {
         "symbol": "EW",
-        "name": "Edwards Lifesciences",
+        "name": "Edwards Lifesciences Corp",
         "aliases": [
           "edwards lifesciences",
           "ew"
         ]
       },
       {
-        "symbol": "F",
-        "name": "Ford Motor Company",
+        "symbol": "HPE",
+        "name": "Hewlett Packard Enterprise Company",
         "aliases": [
-          "ford motor company",
-          "f"
+          "hewlett packard enterprise",
+          "hpe"
+        ]
+      },
+      {
+        "symbol": "BDX",
+        "name": "Becton, Dickinson and Co.",
+        "aliases": [
+          "becton dickinson",
+          "bdx"
+        ]
+      },
+      {
+        "symbol": "PCAR",
+        "name": "Paccar Inc",
+        "aliases": [
+          "paccar",
+          "pcar"
+        ]
+      },
+      {
+        "symbol": "OKE",
+        "name": "Oneok, Inc.",
+        "aliases": [
+          "oneok",
+          "oke"
+        ]
+      },
+      {
+        "symbol": "OXY",
+        "name": "Occidental Petroleum Corporation",
+        "aliases": [
+          "occidental petroleum",
+          "oxy"
+        ]
+      },
+      {
+        "symbol": "GRMN",
+        "name": "Garmin Ltd",
+        "aliases": [
+          "garmin",
+          "grmn"
+        ]
+      },
+      {
+        "symbol": "TFC",
+        "name": "Truist Financial Corporation",
+        "aliases": [
+          "truist financial",
+          "tfc"
+        ]
+      },
+      {
+        "symbol": "O",
+        "name": "Realty Income Corporation",
+        "aliases": [
+          "realty income",
+          "o"
+        ]
+      },
+      {
+        "symbol": "AME",
+        "name": "Ametek, Inc.",
+        "aliases": [
+          "ametek",
+          "ame"
         ]
       },
       {
         "symbol": "IDXX",
-        "name": "Idexx Laboratories",
+        "name": "Idexx Laboratories Inc",
         "aliases": [
           "idexx laboratories",
           "idxx"
         ]
       },
       {
-        "symbol": "URI",
-        "name": "United Rentals",
+        "symbol": "DAL",
+        "name": "Delta Air Lines, Inc.",
         "aliases": [
-          "united rentals",
-          "uri"
+          "delta air lines",
+          "dal"
         ]
       },
       {
-        "symbol": "MET",
-        "name": "MetLife",
+        "symbol": "HONA",
+        "name": "Honeywell Aerospace Inc. Common Stock",
         "aliases": [
-          "metlife",
-          "met"
-        ]
-      },
-      {
-        "symbol": "COHR",
-        "name": "Coherent, Inc.",
-        "aliases": [
-          "coherent, inc.",
-          "cohr"
+          "honeywell aerospace inc. common stock",
+          "hona"
         ]
       },
       {
@@ -1863,233 +1765,194 @@
         ]
       },
       {
-        "symbol": "GRMN",
-        "name": "Garmin",
+        "symbol": "NKE",
+        "name": "Nike, Inc.",
         "aliases": [
-          "garmin",
-          "grmn"
+          "nike, inc.",
+          "nke"
         ]
       },
       {
-        "symbol": "BDX",
-        "name": "Becton Dickinson",
+        "symbol": "SRE",
+        "name": "Sempra",
         "aliases": [
-          "becton dickinson",
-          "bdx"
+          "sempra",
+          "sre"
         ]
       },
       {
-        "symbol": "KR",
-        "name": "Kroger",
+        "symbol": "FANG",
+        "name": "Diamondback Energy, Inc.",
         "aliases": [
-          "kroger",
-          "kr"
+          "diamondback energy",
+          "fang"
         ]
       },
       {
-        "symbol": "DAL",
-        "name": "Delta Air Lines",
+        "symbol": "XEL",
+        "name": "Xcel Energy, Inc.",
         "aliases": [
-          "delta air lines",
-          "dal"
+          "xcel energy",
+          "xel"
         ]
       },
       {
-        "symbol": "YUM",
-        "name": "Yum! Brands",
+        "symbol": "ETR",
+        "name": "Entergy Corporation",
         "aliases": [
-          "yum! brands",
-          "yum"
+          "entergy",
+          "etr"
+        ]
+      },
+      {
+        "symbol": "AZO",
+        "name": "AutoZone, Inc.",
+        "aliases": [
+          "autozone",
+          "azo"
+        ]
+      },
+      {
+        "symbol": "ADSK",
+        "name": "Autodesk Inc",
+        "aliases": [
+          "autodesk",
+          "adsk"
+        ]
+      },
+      {
+        "symbol": "DVN",
+        "name": "Devon Energy Corporation",
+        "aliases": [
+          "devon energy",
+          "dvn"
+        ]
+      },
+      {
+        "symbol": "A",
+        "name": "Agilent Technologies Inc.",
+        "aliases": [
+          "agilent technologies",
+          "a"
+        ]
+      },
+      {
+        "symbol": "VMRK",
+        "name": "Vivmark Residential",
+        "aliases": [
+          "vivmark residential",
+          "vmrk"
+        ]
+      },
+      {
+        "symbol": "KEYS",
+        "name": "Keysight Technologies, Inc.",
+        "aliases": [
+          "keysight technologies",
+          "keys"
         ]
       },
       {
         "symbol": "WAB",
-        "name": "Wabtec",
+        "name": "Wabtec Inc.",
         "aliases": [
           "wabtec",
           "wab"
         ]
       },
       {
-        "symbol": "DDOG",
-        "name": "Datadog",
+        "symbol": "LHX",
+        "name": "L3Harris Technologies, Inc.",
         "aliases": [
-          "datadog",
-          "ddog"
-        ]
-      },
-      {
-        "symbol": "FITB",
-        "name": "Fifth Third Bancorp",
-        "aliases": [
-          "fifth third bancorp",
-          "fitb"
-        ]
-      },
-      {
-        "symbol": "HSY",
-        "name": "Hershey Company (The)",
-        "aliases": [
-          "hershey company (the)",
-          "hsy"
-        ]
-      },
-      {
-        "symbol": "CMG",
-        "name": "Chipotle Mexican Grill",
-        "aliases": [
-          "chipotle mexican grill",
-          "cmg"
+          "l3harris",
+          "lhx"
         ]
       },
       {
         "symbol": "PYPL",
-        "name": "PayPal",
+        "name": "PayPal Holdings, Inc. Common Stock",
         "aliases": [
           "paypal",
           "pypl"
         ]
       },
       {
-        "symbol": "ODFL",
-        "name": "Old Dominion",
+        "symbol": "COHR",
+        "name": "Coherent Corp.",
         "aliases": [
-          "old dominion",
-          "odfl"
+          "coherent, inc.",
+          "cohr"
         ]
       },
       {
-        "symbol": "EBAY",
-        "name": "eBay",
+        "symbol": "KDP",
+        "name": "Keurig Dr Pepper Inc.",
         "aliases": [
-          "ebay"
+          "keurig dr pepper",
+          "kdp"
         ]
       },
       {
-        "symbol": "ED",
-        "name": "Consolidated Edison",
+        "symbol": "BKR",
+        "name": "Baker Hughes Company",
         "aliases": [
-          "consolidated edison",
-          "ed"
+          "baker hughes",
+          "bkr"
         ]
       },
       {
-        "symbol": "PEG",
-        "name": "Public Service Enterprise Group",
+        "symbol": "F",
+        "name": "Ford Motor Company",
         "aliases": [
-          "public service enterprise group",
-          "peg"
+          "ford motor company",
+          "f"
         ]
       },
       {
-        "symbol": "AIG",
-        "name": "American International Group",
+        "symbol": "FERG",
+        "name": "Ferguson Enterprises Inc.",
         "aliases": [
-          "american international group",
-          "aig"
+          "ferguson enterprises inc.",
+          "ferg"
         ]
       },
       {
-        "symbol": "ROK",
-        "name": "Rockwell Automation",
+        "symbol": "CMG",
+        "name": "Chipotle Mexican Grill, Inc.",
         "aliases": [
-          "rockwell automation",
-          "rok"
+          "chipotle mexican grill",
+          "cmg"
         ]
       },
       {
-        "symbol": "AMP",
-        "name": "Ameriprise Financial",
+        "symbol": "HUM",
+        "name": "Humana Inc.",
         "aliases": [
-          "ameriprise financial",
-          "amp"
+          "humana",
+          "hum"
         ]
       },
       {
-        "symbol": "CBRE",
-        "name": "CBRE Group",
+        "symbol": "LITE",
+        "name": "Lumentum Holdings Inc. Common Stock",
         "aliases": [
-          "cbre group",
-          "cbre"
-        ]
-      },
-      {
-        "symbol": "DHI",
-        "name": "D. R. Horton",
-        "aliases": [
-          "d. r. horton",
-          "dhi"
-        ]
-      },
-      {
-        "symbol": "MSCI",
-        "name": "MSCI",
-        "aliases": [
-          "msci"
-        ]
-      },
-      {
-        "symbol": "NUE",
-        "name": "Nucor",
-        "aliases": [
-          "nucor",
-          "nue"
-        ]
-      },
-      {
-        "symbol": "EQT",
-        "name": "EQT Corporation",
-        "aliases": [
-          "eqt corporation",
-          "eqt"
-        ]
-      },
-      {
-        "symbol": "VTR",
-        "name": "Ventas",
-        "aliases": [
-          "ventas",
-          "vtr"
-        ]
-      },
-      {
-        "symbol": "PCG",
-        "name": "PG&E Corporation",
-        "aliases": [
-          "pg&e corporation",
-          "pcg"
-        ]
-      },
-      {
-        "symbol": "WEC",
-        "name": "WEC Energy Group",
-        "aliases": [
-          "wec energy group",
-          "wec"
-        ]
-      },
-      {
-        "symbol": "HIG",
-        "name": "Hartford (The)",
-        "aliases": [
-          "hartford (the)",
-          "hig"
-        ]
-      },
-      {
-        "symbol": "TTWO",
-        "name": "Take-Two Interactive",
-        "aliases": [
-          "take-two interactive",
-          "ttwo"
+          "lumentum holdings inc.",
+          "lite"
         ]
       },
       {
         "symbol": "ROP",
-        "name": "Roper Technologies",
+        "name": "Roper Technologies, Inc. Common Stock",
         "aliases": [
           "roper technologies",
           "rop"
+        ]
+      },
+      {
+        "symbol": "EBAY",
+        "name": "eBay Inc",
+        "aliases": [
+          "ebay"
         ]
       },
       {
@@ -2101,51 +1964,50 @@
         ]
       },
       {
-        "symbol": "CCL",
-        "name": "Carnival",
+        "symbol": "EXC",
+        "name": "Exelon Corporation",
         "aliases": [
-          "carnival",
-          "ccl"
+          "exelon",
+          "exc"
         ]
       },
       {
-        "symbol": "LYV",
-        "name": "Live Nation Entertainment",
+        "symbol": "VTR",
+        "name": "Ventas, Inc.",
         "aliases": [
-          "live nation entertainment",
-          "lyv"
+          "ventas",
+          "vtr"
         ]
       },
       {
-        "symbol": "LVS",
-        "name": "Las Vegas Sands",
+        "symbol": "MSCI",
+        "name": "MSCI, Inc.",
         "aliases": [
-          "las vegas sands",
-          "lvs"
+          "msci"
         ]
       },
       {
-        "symbol": "VMC",
-        "name": "Vulcan Materials Company",
+        "symbol": "FITB",
+        "name": "Fifth Third Bancorp",
         "aliases": [
-          "vulcan materials company",
-          "vmc"
+          "fifth third bancorp",
+          "fitb"
         ]
       },
       {
-        "symbol": "KDP",
-        "name": "Keurig Dr Pepper",
+        "symbol": "VYLR",
+        "name": "Vylor Inc.",
         "aliases": [
-          "keurig dr pepper",
-          "kdp"
+          "vylor inc.",
+          "vylr"
         ]
       },
       {
-        "symbol": "CCI",
-        "name": "Crown Castle",
+        "symbol": "TTWO",
+        "name": "Take-Two Interactive Software Inc",
         "aliases": [
-          "crown castle",
-          "cci"
+          "take-two interactive",
+          "ttwo"
         ]
       },
       {
@@ -2157,6 +2019,174 @@
         ]
       },
       {
+        "symbol": "ROK",
+        "name": "Rockwell Automation, Inc.",
+        "aliases": [
+          "rockwell automation",
+          "rok"
+        ]
+      },
+      {
+        "symbol": "LYV",
+        "name": "Live Nation Entertainment Inc.",
+        "aliases": [
+          "live nation entertainment",
+          "lyv"
+        ]
+      },
+      {
+        "symbol": "YUM",
+        "name": "Yum! Brands, Inc.",
+        "aliases": [
+          "yum! brands",
+          "yum"
+        ]
+      },
+      {
+        "symbol": "AMP",
+        "name": "Ameriprise Financial, Inc.",
+        "aliases": [
+          "ameriprise financial",
+          "amp"
+        ]
+      },
+      {
+        "symbol": "CARR",
+        "name": "Carrier Global Corporation",
+        "aliases": [
+          "carrier global",
+          "carr"
+        ]
+      },
+      {
+        "symbol": "ED",
+        "name": "Consolidated Edison, Inc.",
+        "aliases": [
+          "consolidated edison",
+          "ed"
+        ]
+      },
+      {
+        "symbol": "VST",
+        "name": "Vistra Corp.",
+        "aliases": [
+          "vistra corp.",
+          "vst"
+        ]
+      },
+      {
+        "symbol": "VEEV",
+        "name": "Veeva Systems Inc.",
+        "aliases": [
+          "veeva systems inc.",
+          "veev"
+        ]
+      },
+      {
+        "symbol": "IQV",
+        "name": "IQVIA Holdings Inc.",
+        "aliases": [
+          "iqvia",
+          "iqv"
+        ]
+      },
+      {
+        "symbol": "EL",
+        "name": "The Estee Lauder Companies Inc. Class A",
+        "aliases": [
+          "est\u00e3\u00a9e lauder companies (the)",
+          "el"
+        ]
+      },
+      {
+        "symbol": "AIG",
+        "name": "American International Group, Inc.",
+        "aliases": [
+          "american international group",
+          "aig"
+        ]
+      },
+      {
+        "symbol": "FIX",
+        "name": "Comfort Systems USA, Inc.",
+        "aliases": [
+          "comfort systems usa, inc.",
+          "fix"
+        ]
+      },
+      {
+        "symbol": "PRU",
+        "name": "Prudential Financial, Inc.",
+        "aliases": [
+          "prudential financial",
+          "pru"
+        ]
+      },
+      {
+        "symbol": "WDAY",
+        "name": "Workday, Inc. Class A Common Stock",
+        "aliases": [
+          "workday, inc.",
+          "wday"
+        ]
+      },
+      {
+        "symbol": "PAYX",
+        "name": "Paychex Inc",
+        "aliases": [
+          "paychex",
+          "payx"
+        ]
+      },
+      {
+        "symbol": "CIEN",
+        "name": "Ciena Corporation",
+        "aliases": [
+          "ciena corporation",
+          "cien"
+        ]
+      },
+      {
+        "symbol": "CCL",
+        "name": "Carnival Corporation Ltd.",
+        "aliases": [
+          "carnival",
+          "ccl"
+        ]
+      },
+      {
+        "symbol": "SYY",
+        "name": "Sysco Corporation",
+        "aliases": [
+          "sysco",
+          "syy"
+        ]
+      },
+      {
+        "symbol": "DHI",
+        "name": "D.R. Horton Inc.",
+        "aliases": [
+          "d. r. horton",
+          "dhi"
+        ]
+      },
+      {
+        "symbol": "KR",
+        "name": "The Kroger Co.",
+        "aliases": [
+          "kroger",
+          "kr"
+        ]
+      },
+      {
+        "symbol": "CBRE",
+        "name": "CBRE GROUP, INC.",
+        "aliases": [
+          "cbre group",
+          "cbre"
+        ]
+      },
+      {
         "symbol": "MLM",
         "name": "Martin Marietta Materials",
         "aliases": [
@@ -2165,1162 +2195,235 @@
         ]
       },
       {
-        "symbol": "MCHP",
-        "name": "Microchip Technology",
+        "symbol": "WEC",
+        "name": "WEC Energy Group, Inc.",
         "aliases": [
-          "microchip technology",
-          "mchp"
-        ]
-      },
-      {
-        "symbol": "ADM",
-        "name": "Archer Daniels Midland",
-        "aliases": [
-          "archer daniels midland",
-          "adm"
-        ]
-      },
-      {
-        "symbol": "AXON",
-        "name": "Axon Enterprise",
-        "aliases": [
-          "axon enterprise",
-          "axon"
-        ]
-      },
-      {
-        "symbol": "SATS",
-        "name": "EchoStar Corporation",
-        "aliases": [
-          "echostar corporation",
-          "sats"
-        ]
-      },
-      {
-        "symbol": "ACGL",
-        "name": "Arch Capital Group",
-        "aliases": [
-          "arch capital group",
-          "acgl"
-        ]
-      },
-      {
-        "symbol": "SYY",
-        "name": "Sysco",
-        "aliases": [
-          "sysco",
-          "syy"
-        ]
-      },
-      {
-        "symbol": "PRU",
-        "name": "Prudential Financial",
-        "aliases": [
-          "prudential financial",
-          "pru"
-        ]
-      },
-      {
-        "symbol": "WDAY",
-        "name": "Workday, Inc.",
-        "aliases": [
-          "workday, inc.",
-          "wday"
-        ]
-      },
-      {
-        "symbol": "EME",
-        "name": "EMCOR Group, Inc.",
-        "aliases": [
-          "emcor group, inc.",
-          "eme"
-        ]
-      },
-      {
-        "symbol": "RMD",
-        "name": "ResMed",
-        "aliases": [
-          "resmed",
-          "rmd"
-        ]
-      },
-      {
-        "symbol": "PAYX",
-        "name": "Paychex",
-        "aliases": [
-          "paychex",
-          "payx"
-        ]
-      },
-      {
-        "symbol": "KVUE",
-        "name": "Kenvue",
-        "aliases": [
-          "kenvue",
-          "kvue"
-        ]
-      },
-      {
-        "symbol": "GEHC",
-        "name": "GE HealthCare",
-        "aliases": [
-          "ge healthcare",
-          "gehc"
-        ]
-      },
-      {
-        "symbol": "TPL",
-        "name": "Texas Pacific Land Corporation",
-        "aliases": [
-          "texas pacific land corporation",
-          "tpl"
-        ]
-      },
-      {
-        "symbol": "A",
-        "name": "Agilent Technologies",
-        "aliases": [
-          "agilent technologies",
-          "a"
-        ]
-      },
-      {
-        "symbol": "CPRT",
-        "name": "Copart",
-        "aliases": [
-          "copart",
-          "cprt"
-        ]
-      },
-      {
-        "symbol": "HBAN",
-        "name": "Huntington Bancshares",
-        "aliases": [
-          "huntington bancshares",
-          "hban"
-        ]
-      },
-      {
-        "symbol": "KMB",
-        "name": "Kimberly-Clark",
-        "aliases": [
-          "kimberly-clark",
-          "kmb"
-        ]
-      },
-      {
-        "symbol": "HAL",
-        "name": "Halliburton",
-        "aliases": [
-          "halliburton",
-          "hal"
-        ]
-      },
-      {
-        "symbol": "HPE",
-        "name": "Hewlett Packard Enterprise",
-        "aliases": [
-          "hewlett packard enterprise",
-          "hpe"
-        ]
-      },
-      {
-        "symbol": "IR",
-        "name": "Ingersoll Rand",
-        "aliases": [
-          "ingersoll rand",
-          "ir"
-        ]
-      },
-      {
-        "symbol": "MTB",
-        "name": "M&T Bank",
-        "aliases": [
-          "m&t bank",
-          "mtb"
-        ]
-      },
-      {
-        "symbol": "NRG",
-        "name": "NRG Energy",
-        "aliases": [
-          "nrg energy",
-          "nrg"
-        ]
-      },
-      {
-        "symbol": "IRM",
-        "name": "Iron Mountain",
-        "aliases": [
-          "iron mountain",
-          "irm"
-        ]
-      },
-      {
-        "symbol": "ATO",
-        "name": "Atmos Energy",
-        "aliases": [
-          "atmos energy",
-          "ato"
-        ]
-      },
-      {
-        "symbol": "DVN",
-        "name": "Devon Energy",
-        "aliases": [
-          "devon energy",
-          "dvn"
-        ]
-      },
-      {
-        "symbol": "AEE",
-        "name": "Ameren",
-        "aliases": [
-          "ameren",
-          "aee"
-        ]
-      },
-      {
-        "symbol": "DTE",
-        "name": "DTE Energy",
-        "aliases": [
-          "dte energy",
-          "dte"
-        ]
-      },
-      {
-        "symbol": "IBKR",
-        "name": "Interactive Brokers Group",
-        "aliases": [
-          "interactive brokers group",
-          "ibkr"
-        ]
-      },
-      {
-        "symbol": "UAL",
-        "name": "United Airlines Holdings",
-        "aliases": [
-          "united airlines holdings",
-          "ual"
-        ]
-      },
-      {
-        "symbol": "OTIS",
-        "name": "Otis Worldwide",
-        "aliases": [
-          "otis worldwide",
-          "otis"
-        ]
-      },
-      {
-        "symbol": "FISV",
-        "name": "Fiserv, Inc.",
-        "aliases": [
-          "fiserv, inc.",
-          "fisv"
-        ]
-      },
-      {
-        "symbol": "CTSH",
-        "name": "Cognizant",
-        "aliases": [
-          "cognizant",
-          "ctsh"
-        ]
-      },
-      {
-        "symbol": "XYL",
-        "name": "Xylem Inc.",
-        "aliases": [
-          "xylem inc.",
-          "xyl"
-        ]
-      },
-      {
-        "symbol": "VICI",
-        "name": "Vici Properties",
-        "aliases": [
-          "vici properties",
-          "vici"
-        ]
-      },
-      {
-        "symbol": "CBOE",
-        "name": "Cboe Global Markets",
-        "aliases": [
-          "cboe global markets",
-          "cboe"
-        ]
-      },
-      {
-        "symbol": "FE",
-        "name": "FirstEnergy",
-        "aliases": [
-          "firstenergy",
-          "fe"
-        ]
-      },
-      {
-        "symbol": "WAT",
-        "name": "Waters Corporation",
-        "aliases": [
-          "waters corporation",
-          "wat"
-        ]
-      },
-      {
-        "symbol": "DOW",
-        "name": "Dow Inc.",
-        "aliases": [
-          "dow inc.",
-          "dow"
-        ]
-      },
-      {
-        "symbol": "TPR",
-        "name": "Tapestry, Inc.",
-        "aliases": [
-          "tapestry, inc.",
-          "tpr"
-        ]
-      },
-      {
-        "symbol": "PPL",
-        "name": "PPL Corporation",
-        "aliases": [
-          "ppl corporation",
-          "ppl"
-        ]
-      },
-      {
-        "symbol": "JBL",
-        "name": "Jabil",
-        "aliases": [
-          "jabil",
-          "jbl"
-        ]
-      },
-      {
-        "symbol": "IQV",
-        "name": "IQVIA",
-        "aliases": [
-          "iqvia",
-          "iqv"
-        ]
-      },
-      {
-        "symbol": "EXPE",
-        "name": "Expedia Group",
-        "aliases": [
-          "expedia group",
-          "expe"
-        ]
-      },
-      {
-        "symbol": "RJF",
-        "name": "Raymond James Financial",
-        "aliases": [
-          "raymond james financial",
-          "rjf"
-        ]
-      },
-      {
-        "symbol": "EIX",
-        "name": "Edison International",
-        "aliases": [
-          "edison international",
-          "eix"
-        ]
-      },
-      {
-        "symbol": "CNP",
-        "name": "CenterPoint Energy",
-        "aliases": [
-          "centerpoint energy",
-          "cnp"
-        ]
-      },
-      {
-        "symbol": "TDY",
-        "name": "Teledyne Technologies",
-        "aliases": [
-          "teledyne technologies",
-          "tdy"
-        ]
-      },
-      {
-        "symbol": "DOV",
-        "name": "Dover Corporation",
-        "aliases": [
-          "dover corporation",
-          "dov"
-        ]
-      },
-      {
-        "symbol": "EXR",
-        "name": "Extra Space Storage",
-        "aliases": [
-          "extra space storage",
-          "exr"
-        ]
-      },
-      {
-        "symbol": "WTW",
-        "name": "Willis Towers Watson",
-        "aliases": [
-          "willis towers watson",
-          "wtw"
+          "wec energy group",
+          "wec"
         ]
       },
       {
         "symbol": "BIIB",
-        "name": "Biogen",
+        "name": "Biogen Inc. Common Stock",
         "aliases": [
           "biogen",
           "biib"
         ]
       },
       {
-        "symbol": "CHTR",
-        "name": "Charter Communications",
+        "symbol": "GEHC",
+        "name": "GE HealthCare Technologies Inc. Common Stock",
         "aliases": [
-          "charter communications",
-          "chtr"
+          "ge healthcare",
+          "gehc"
         ]
       },
       {
-        "symbol": "STLD",
-        "name": "Steel Dynamics",
+        "symbol": "CBOE",
+        "name": "Cboe Global Markets, Inc.",
         "aliases": [
-          "steel dynamics",
-          "stld"
+          "cboe global markets",
+          "cboe"
         ]
       },
       {
-        "symbol": "AWK",
-        "name": "American Water Works",
+        "symbol": "ODFL",
+        "name": "Old Dominion Freight Line",
         "aliases": [
-          "american water works",
-          "awk"
+          "old dominion",
+          "odfl"
         ]
       },
       {
-        "symbol": "KHC",
-        "name": "Kraft Heinz",
+        "symbol": "PEG",
+        "name": "Public Service Enterprise Group Incorporated",
         "aliases": [
-          "kraft heinz",
-          "khc"
+          "public service enterprise group",
+          "peg"
         ]
       },
       {
-        "symbol": "ROL",
-        "name": "Rollins, Inc.",
+        "symbol": "TER",
+        "name": "Teradyne, Inc. Common Stock",
         "aliases": [
-          "rollins, inc.",
-          "rol"
+          "teradyne",
+          "ter"
         ]
       },
       {
-        "symbol": "VRSK",
-        "name": "Verisk Analytics",
+        "symbol": "VMC",
+        "name": "Vulcan Materials Company(Holding Company)",
         "aliases": [
-          "verisk analytics",
-          "vrsk"
+          "vulcan materials company",
+          "vmc"
         ]
       },
       {
-        "symbol": "DG",
-        "name": "Dollar General",
+        "symbol": "HIG",
+        "name": "The Hartford Insurance Group, Inc.",
         "aliases": [
-          "dollar general",
-          "dg"
+          "hartford (the)",
+          "hig"
         ]
       },
       {
-        "symbol": "HUBB",
-        "name": "Hubbell Incorporated",
+        "symbol": "HSY",
+        "name": "The Hershey Company",
         "aliases": [
-          "hubbell incorporated",
-          "hubb"
+          "hershey company (the)",
+          "hsy"
         ]
       },
       {
-        "symbol": "EL",
-        "name": "Est\u00c3\u00a9e Lauder Companies (The)",
+        "symbol": "P",
+        "name": "Everpure, Inc.",
         "aliases": [
-          "est\u00e3\u00a9e lauder companies (the)",
-          "el"
+          "everpure, inc.",
+          "p"
         ]
       },
       {
-        "symbol": "ES",
-        "name": "Eversource Energy",
+        "symbol": "CCI",
+        "name": "Crown Castle Inc.",
         "aliases": [
-          "eversource energy",
-          "es"
+          "crown castle",
+          "cci"
         ]
       },
       {
-        "symbol": "STZ",
-        "name": "Constellation Brands",
+        "symbol": "UAL",
+        "name": "United Airlines Holdings, Inc. Common Stock",
         "aliases": [
-          "constellation brands",
-          "stz"
+          "united airlines holdings",
+          "ual"
         ]
       },
       {
-        "symbol": "EXE",
-        "name": "Expand Energy",
+        "symbol": "ACGL",
+        "name": "Arch Capital Group Ltd",
         "aliases": [
-          "expand energy",
-          "exe"
+          "arch capital group",
+          "acgl"
         ]
       },
       {
-        "symbol": "CTRA",
-        "name": "Coterra",
+        "symbol": "IBKR",
+        "name": "Interactive Brokers Group, Inc. Class A Common Stock",
         "aliases": [
-          "coterra",
-          "ctra"
+          "interactive brokers group",
+          "ibkr"
         ]
       },
       {
-        "symbol": "NTRS",
-        "name": "Northern Trust",
+        "symbol": "MCHP",
+        "name": "Microchip Technology Inc",
         "aliases": [
-          "northern trust",
-          "ntrs"
-        ]
-      },
-      {
-        "symbol": "CFG",
-        "name": "Citizens Financial Group",
-        "aliases": [
-          "citizens financial group",
-          "cfg"
-        ]
-      },
-      {
-        "symbol": "MTD",
-        "name": "Mettler Toledo",
-        "aliases": [
-          "mettler toledo",
-          "mtd"
-        ]
-      },
-      {
-        "symbol": "FICO",
-        "name": "Fair Isaac",
-        "aliases": [
-          "fair isaac",
-          "fico"
-        ]
-      },
-      {
-        "symbol": "LYB",
-        "name": "LyondellBasell",
-        "aliases": [
-          "lyondellbasell",
-          "lyb"
-        ]
-      },
-      {
-        "symbol": "ARES",
-        "name": "Ares Management Corporation",
-        "aliases": [
-          "ares management corporation",
-          "ares"
-        ]
-      },
-      {
-        "symbol": "BG",
-        "name": "Bunge Global",
-        "aliases": [
-          "bunge global",
-          "bg"
-        ]
-      },
-      {
-        "symbol": "WRB",
-        "name": "W. R. Berkley Corporation",
-        "aliases": [
-          "w. r. berkley corporation",
-          "wrb"
-        ]
-      },
-      {
-        "symbol": "Q",
-        "name": "Qnity Electronics",
-        "aliases": [
-          "qnity electronics",
-          "q"
-        ]
-      },
-      {
-        "symbol": "ON",
-        "name": "ON Semiconductor",
-        "aliases": [
-          "on semiconductor",
-          "on"
-        ]
-      },
-      {
-        "symbol": "CINF",
-        "name": "Cincinnati Financial",
-        "aliases": [
-          "cincinnati financial",
-          "cinf"
-        ]
-      },
-      {
-        "symbol": "FIS",
-        "name": "Fidelity National Information Services",
-        "aliases": [
-          "fidelity national information services",
-          "fis"
-        ]
-      },
-      {
-        "symbol": "DXCM",
-        "name": "Dexcom",
-        "aliases": [
-          "dexcom",
-          "dxcm"
-        ]
-      },
-      {
-        "symbol": "TSCO",
-        "name": "Tractor Supply",
-        "aliases": [
-          "tractor supply",
-          "tsco"
-        ]
-      },
-      {
-        "symbol": "CMS",
-        "name": "CMS Energy",
-        "aliases": [
-          "cms energy",
-          "cms"
-        ]
-      },
-      {
-        "symbol": "PPG",
-        "name": "PPG Industries",
-        "aliases": [
-          "ppg industries",
-          "ppg"
-        ]
-      },
-      {
-        "symbol": "SYF",
-        "name": "Synchrony Financial",
-        "aliases": [
-          "synchrony financial",
-          "syf"
-        ]
-      },
-      {
-        "symbol": "AVB",
-        "name": "AvalonBay Communities",
-        "aliases": [
-          "avalonbay communities",
-          "avb"
-        ]
-      },
-      {
-        "symbol": "ULTA",
-        "name": "Ulta Beauty",
-        "aliases": [
-          "ulta beauty",
-          "ulta"
-        ]
-      },
-      {
-        "symbol": "VRSN",
-        "name": "Verisign",
-        "aliases": [
-          "verisign",
-          "vrsn"
-        ]
-      },
-      {
-        "symbol": "DRI",
-        "name": "Darden Restaurants",
-        "aliases": [
-          "darden restaurants",
-          "dri"
-        ]
-      },
-      {
-        "symbol": "PHM",
-        "name": "PulteGroup",
-        "aliases": [
-          "pultegroup",
-          "phm"
-        ]
-      },
-      {
-        "symbol": "RF",
-        "name": "Regions Financial Corporation",
-        "aliases": [
-          "regions financial corporation",
-          "rf"
-        ]
-      },
-      {
-        "symbol": "NI",
-        "name": "NiSource",
-        "aliases": [
-          "nisource",
-          "ni"
-        ]
-      },
-      {
-        "symbol": "TSN",
-        "name": "Tyson Foods",
-        "aliases": [
-          "tyson foods",
-          "tsn"
-        ]
-      },
-      {
-        "symbol": "LH",
-        "name": "LabCorp",
-        "aliases": [
-          "labcorp",
-          "lh"
-        ]
-      },
-      {
-        "symbol": "BRO",
-        "name": "Brown & Brown",
-        "aliases": [
-          "brown & brown",
-          "bro"
-        ]
-      },
-      {
-        "symbol": "EQR",
-        "name": "Equity Residential",
-        "aliases": [
-          "equity residential",
-          "eqr"
-        ]
-      },
-      {
-        "symbol": "CHD",
-        "name": "Church & Dwight",
-        "aliases": [
-          "church & dwight",
-          "chd"
-        ]
-      },
-      {
-        "symbol": "EFX",
-        "name": "Equifax",
-        "aliases": [
-          "equifax",
-          "efx"
-        ]
-      },
-      {
-        "symbol": "DGX",
-        "name": "Quest Diagnostics",
-        "aliases": [
-          "quest diagnostics",
-          "dgx"
-        ]
-      },
-      {
-        "symbol": "DLTR",
-        "name": "Dollar Tree",
-        "aliases": [
-          "dollar tree",
-          "dltr"
-        ]
-      },
-      {
-        "symbol": "LEN",
-        "name": "Lennar",
-        "aliases": [
-          "lennar",
-          "len"
-        ]
-      },
-      {
-        "symbol": "VLTO",
-        "name": "Veralto",
-        "aliases": [
-          "veralto",
-          "vlto"
-        ]
-      },
-      {
-        "symbol": "STE",
-        "name": "Steris",
-        "aliases": [
-          "steris",
-          "ste"
-        ]
-      },
-      {
-        "symbol": "KEY",
-        "name": "KeyCorp",
-        "aliases": [
-          "keycorp",
-          "key"
-        ]
-      },
-      {
-        "symbol": "L",
-        "name": "Loews Corporation",
-        "aliases": [
-          "loews corporation",
-          "l"
-        ]
-      },
-      {
-        "symbol": "ALB",
-        "name": "Albemarle Corporation",
-        "aliases": [
-          "albemarle corporation",
-          "alb"
-        ]
-      },
-      {
-        "symbol": "OMC",
-        "name": "Omnicom Group",
-        "aliases": [
-          "omnicom group",
-          "omc"
-        ]
-      },
-      {
-        "symbol": "FSLR",
-        "name": "First Solar",
-        "aliases": [
-          "first solar",
-          "fslr"
-        ]
-      },
-      {
-        "symbol": "WSM",
-        "name": "Williams-Sonoma",
-        "aliases": [
-          "williams-sonoma",
-          "wsm"
-        ]
-      },
-      {
-        "symbol": "RL",
-        "name": "Ralph Lauren Corporation",
-        "aliases": [
-          "ralph lauren corporation",
-          "rl"
-        ]
-      },
-      {
-        "symbol": "HUM",
-        "name": "Humana",
-        "aliases": [
-          "humana",
-          "hum"
-        ]
-      },
-      {
-        "symbol": "SW",
-        "name": "Smurfit WestRock",
-        "aliases": [
-          "smurfit westrock",
-          "sw"
+          "microchip technology",
+          "mchp"
         ]
       },
       {
         "symbol": "NTAP",
-        "name": "NetApp",
+        "name": "NetApp, Inc",
         "aliases": [
           "netapp",
           "ntap"
         ]
       },
       {
-        "symbol": "MRNA",
-        "name": "Moderna",
+        "symbol": "IR",
+        "name": "Ingersoll Rand Inc. Common Stock",
         "aliases": [
-          "moderna"
+          "ingersoll rand",
+          "ir"
         ]
       },
       {
-        "symbol": "JBHT",
-        "name": "J.B. Hunt",
+        "symbol": "MTD",
+        "name": "Mettler-Toledo International",
         "aliases": [
-          "j.b. hunt",
-          "jbht"
+          "mettler toledo",
+          "mtd"
         ]
       },
       {
-        "symbol": "CHRW",
-        "name": "C.H. Robinson",
+        "symbol": "SKYD",
+        "name": "Skydance Corporation",
         "aliases": [
-          "c.h. robinson",
-          "chrw"
+          "skydance corporation",
+          "skyd"
         ]
       },
       {
-        "symbol": "GIS",
-        "name": "General Mills",
+        "symbol": "RMD",
+        "name": "ResMed Inc.",
         "aliases": [
-          "general mills",
-          "gis"
+          "resmed",
+          "rmd"
         ]
       },
       {
-        "symbol": "TROW",
-        "name": "T. Rowe Price",
+        "symbol": "EQT",
+        "name": "EQT CORP",
         "aliases": [
-          "t. rowe price",
-          "trow"
+          "eqt corporation",
+          "eqt"
         ]
       },
       {
-        "symbol": "CPAY",
-        "name": "Corpay",
+        "symbol": "EXR",
+        "name": "Extra Space Storage, Inc.",
         "aliases": [
-          "corpay",
-          "cpay"
+          "extra space storage",
+          "exr"
         ]
       },
       {
-        "symbol": "CF",
-        "name": "CF Industries",
+        "symbol": "OKTA",
+        "name": "Okta, Inc. Class A Common Stock",
         "aliases": [
-          "cf industries",
-          "cf"
+          "okta, inc. class a common stock",
+          "okta"
         ]
       },
       {
-        "symbol": "LDOS",
-        "name": "Leidos",
+        "symbol": "STLD",
+        "name": "Steel Dynamics Inc",
         "aliases": [
-          "leidos",
-          "ldos"
+          "steel dynamics",
+          "stld"
         ]
       },
       {
-        "symbol": "PFG",
-        "name": "Principal Financial Group",
+        "symbol": "ZTS",
+        "name": "ZOETIS INC.",
         "aliases": [
-          "principal financial group",
-          "pfg"
+          "zoetis",
+          "zts"
         ]
       },
       {
-        "symbol": "IP",
-        "name": "International Paper",
+        "symbol": "ADM",
+        "name": "Archer Daniels Midland Company",
         "aliases": [
-          "international paper",
-          "ip"
+          "archer daniels midland",
+          "adm"
         ]
       },
       {
-        "symbol": "DD",
-        "name": "DuPont",
+        "symbol": "WTW",
+        "name": "Willis Towers Watson Public Limited Company Ordinary Shares",
         "aliases": [
-          "dupont",
-          "dd"
+          "willis towers watson",
+          "wtw"
         ]
       },
       {
-        "symbol": "EVRG",
-        "name": "Evergy",
+        "symbol": "PCG",
+        "name": "PG&E Corporation",
         "aliases": [
-          "evergy",
-          "evrg"
-        ]
-      },
-      {
-        "symbol": "BR",
-        "name": "Broadridge Financial Solutions",
-        "aliases": [
-          "broadridge financial solutions",
-          "br"
-        ]
-      },
-      {
-        "symbol": "SNA",
-        "name": "Snap-on",
-        "aliases": [
-          "snap-on",
-          "sna"
-        ]
-      },
-      {
-        "symbol": "PKG",
-        "name": "Packaging Corporation of America",
-        "aliases": [
-          "packaging corporation of america",
-          "pkg"
-        ]
-      },
-      {
-        "symbol": "EXPD",
-        "name": "Expeditors International",
-        "aliases": [
-          "expeditors international",
-          "expd"
-        ]
-      },
-      {
-        "symbol": "INCY",
-        "name": "Incyte",
-        "aliases": [
-          "incyte",
-          "incy"
-        ]
-      },
-      {
-        "symbol": "LUV",
-        "name": "Southwest Airlines",
-        "aliases": [
-          "southwest airlines",
-          "luv"
-        ]
-      },
-      {
-        "symbol": "GPN",
-        "name": "Global Payments",
-        "aliases": [
-          "global payments",
-          "gpn"
-        ]
-      },
-      {
-        "symbol": "IFF",
-        "name": "International Flavors & Fragrances",
-        "aliases": [
-          "international flavors & fragrances",
-          "iff"
-        ]
-      },
-      {
-        "symbol": "LNT",
-        "name": "Alliant Energy",
-        "aliases": [
-          "alliant energy",
-          "lnt"
-        ]
-      },
-      {
-        "symbol": "AMCR",
-        "name": "Amcor",
-        "aliases": [
-          "amcor",
-          "amcr"
-        ]
-      },
-      {
-        "symbol": "NVR",
-        "name": "NVR, Inc.",
-        "aliases": [
-          "nvr, inc.",
-          "nvr"
-        ]
-      },
-      {
-        "symbol": "SBAC",
-        "name": "SBA Communications",
-        "aliases": [
-          "sba communications",
-          "sbac"
-        ]
-      },
-      {
-        "symbol": "WST",
-        "name": "West Pharmaceutical Services",
-        "aliases": [
-          "west pharmaceutical services",
-          "wst"
-        ]
-      },
-      {
-        "symbol": "ZBH",
-        "name": "Zimmer Biomet",
-        "aliases": [
-          "zimmer biomet",
-          "zbh"
-        ]
-      },
-      {
-        "symbol": "WY",
-        "name": "Weyerhaeuser",
-        "aliases": [
-          "weyerhaeuser",
-          "wy"
-        ]
-      },
-      {
-        "symbol": "HPQ",
-        "name": "HP Inc.",
-        "aliases": [
-          "hp inc.",
-          "hpq"
-        ]
-      },
-      {
-        "symbol": "LULU",
-        "name": "Lululemon Athletica",
-        "aliases": [
-          "lululemon athletica",
-          "lulu"
-        ]
-      },
-      {
-        "symbol": "FTV",
-        "name": "Fortive",
-        "aliases": [
-          "fortive",
-          "ftv"
-        ]
-      },
-      {
-        "symbol": "PTC",
-        "name": "PTC Inc.",
-        "aliases": [
-          "ptc inc.",
-          "ptc"
-        ]
-      },
-      {
-        "symbol": "CSGP",
-        "name": "CoStar Group",
-        "aliases": [
-          "costar group",
-          "csgp"
-        ]
-      },
-      {
-        "symbol": "HOLX",
-        "name": "Hologic",
-        "aliases": [
-          "hologic",
-          "holx"
-        ]
-      },
-      {
-        "symbol": "AKAM",
-        "name": "Akamai Technologies",
-        "aliases": [
-          "akamai technologies",
-          "akam"
-        ]
-      },
-      {
-        "symbol": "FFIV",
-        "name": "F5, Inc.",
-        "aliases": [
-          "f5, inc.",
-          "ffiv"
+          "pg&e corporation",
+          "pcg"
         ]
       },
       {
@@ -3332,11 +2435,962 @@
         ]
       },
       {
-        "symbol": "LII",
-        "name": "Lennox International",
+        "symbol": "DXCM",
+        "name": "DexCom, Inc.",
         "aliases": [
-          "lennox international",
-          "lii"
+          "dexcom",
+          "dxcm"
+        ]
+      },
+      {
+        "symbol": "IRM",
+        "name": "Iron Mountain Inc.",
+        "aliases": [
+          "iron mountain",
+          "irm"
+        ]
+      },
+      {
+        "symbol": "AEE",
+        "name": "Ameren Corporation",
+        "aliases": [
+          "ameren",
+          "aee"
+        ]
+      },
+      {
+        "symbol": "ILMN",
+        "name": "Illumina Inc",
+        "aliases": [
+          "illumina inc",
+          "ilmn"
+        ]
+      },
+      {
+        "symbol": "FISV",
+        "name": "Fiserv, Inc. Common Stock",
+        "aliases": [
+          "fiserv, inc.",
+          "fisv"
+        ]
+      },
+      {
+        "symbol": "RJF",
+        "name": "Raymond James Financial, Inc.",
+        "aliases": [
+          "raymond james financial",
+          "rjf"
+        ]
+      },
+      {
+        "symbol": "ARES",
+        "name": "Ares Management Corporation Class A Common Stock",
+        "aliases": [
+          "ares management corporation",
+          "ares"
+        ]
+      },
+      {
+        "symbol": "NTRS",
+        "name": "Northern Trust Corp",
+        "aliases": [
+          "northern trust",
+          "ntrs"
+        ]
+      },
+      {
+        "symbol": "LH",
+        "name": "Labcorp Holdings Inc.",
+        "aliases": [
+          "labcorp",
+          "lh"
+        ]
+      },
+      {
+        "symbol": "TDY",
+        "name": "Teledyne Technologies Incorporated",
+        "aliases": [
+          "teledyne technologies",
+          "tdy"
+        ]
+      },
+      {
+        "symbol": "MTB",
+        "name": "M&T Bank Corp.",
+        "aliases": [
+          "m&t bank",
+          "mtb"
+        ]
+      },
+      {
+        "symbol": "AWK",
+        "name": "American Water Works Company, Inc",
+        "aliases": [
+          "american water works",
+          "awk"
+        ]
+      },
+      {
+        "symbol": "FLEX",
+        "name": "Flex Ltd. Ordinary Shares",
+        "aliases": [
+          "flex ltd. ordinary shares",
+          "flex"
+        ]
+      },
+      {
+        "symbol": "DG",
+        "name": "Dollar General Corp.",
+        "aliases": [
+          "dollar general",
+          "dg"
+        ]
+      },
+      {
+        "symbol": "OTIS",
+        "name": "Otis Worldwide Corporation",
+        "aliases": [
+          "otis worldwide",
+          "otis"
+        ]
+      },
+      {
+        "symbol": "ATO",
+        "name": "Atmos Energy Corporation",
+        "aliases": [
+          "atmos energy",
+          "ato"
+        ]
+      },
+      {
+        "symbol": "HBAN",
+        "name": "Huntington Bancshares Inc",
+        "aliases": [
+          "huntington bancshares",
+          "hban"
+        ]
+      },
+      {
+        "symbol": "EXPE",
+        "name": "Expedia Group, Inc. Common Stock",
+        "aliases": [
+          "expedia group",
+          "expe"
+        ]
+      },
+      {
+        "symbol": "VRSN",
+        "name": "VeriSign Inc",
+        "aliases": [
+          "verisign",
+          "vrsn"
+        ]
+      },
+      {
+        "symbol": "KHC",
+        "name": "The Kraft Heinz Company",
+        "aliases": [
+          "kraft heinz",
+          "khc"
+        ]
+      },
+      {
+        "symbol": "TWLO",
+        "name": "Twilio Inc.",
+        "aliases": [
+          "twilio inc.",
+          "twlo"
+        ]
+      },
+      {
+        "symbol": "EME",
+        "name": "EMCOR Group, Inc.",
+        "aliases": [
+          "emcor group, inc.",
+          "eme"
+        ]
+      },
+      {
+        "symbol": "DGX",
+        "name": "Quest Diagnostics Inc.",
+        "aliases": [
+          "quest diagnostics",
+          "dgx"
+        ]
+      },
+      {
+        "symbol": "VLTO",
+        "name": "Veralto Corporation",
+        "aliases": [
+          "veralto",
+          "vlto"
+        ]
+      },
+      {
+        "symbol": "CINF",
+        "name": "Cincinnati Financial Corp",
+        "aliases": [
+          "cincinnati financial",
+          "cinf"
+        ]
+      },
+      {
+        "symbol": "WRB",
+        "name": "W.R. Berkley Corporation",
+        "aliases": [
+          "w. r. berkley corporation",
+          "wrb"
+        ]
+      },
+      {
+        "symbol": "CPAY",
+        "name": "Corpay, Inc.",
+        "aliases": [
+          "corpay",
+          "cpay"
+        ]
+      },
+      {
+        "symbol": "DTE",
+        "name": "DTE Energy Company",
+        "aliases": [
+          "dte energy",
+          "dte"
+        ]
+      },
+      {
+        "symbol": "AXON",
+        "name": "Axon Enterprise, Inc. Common Stock",
+        "aliases": [
+          "axon enterprise",
+          "axon"
+        ]
+      },
+      {
+        "symbol": "COIN",
+        "name": "Coinbase Global, Inc. Class A Common Stock",
+        "aliases": [
+          "coinbase global",
+          "coin"
+        ]
+      },
+      {
+        "symbol": "CPRT",
+        "name": "Copart Inc",
+        "aliases": [
+          "copart",
+          "cprt"
+        ]
+      },
+      {
+        "symbol": "DOV",
+        "name": "Dover Corporation",
+        "aliases": [
+          "dover corporation",
+          "dov"
+        ]
+      },
+      {
+        "symbol": "CTSH",
+        "name": "Cognizant Technology Solutions",
+        "aliases": [
+          "cognizant",
+          "ctsh"
+        ]
+      },
+      {
+        "symbol": "ULTA",
+        "name": "Ulta Beauty, Inc. Common Stock",
+        "aliases": [
+          "ulta beauty",
+          "ulta"
+        ]
+      },
+      {
+        "symbol": "DRI",
+        "name": "Darden Restaurants, Inc.",
+        "aliases": [
+          "darden restaurants",
+          "dri"
+        ]
+      },
+      {
+        "symbol": "ON",
+        "name": "ON Semiconductor Corp",
+        "aliases": [
+          "on semiconductor",
+          "on"
+        ]
+      },
+      {
+        "symbol": "HPQ",
+        "name": "HP Inc.",
+        "aliases": [
+          "hp inc.",
+          "hpq"
+        ]
+      },
+      {
+        "symbol": "PPG",
+        "name": "PPG Industries, Inc.",
+        "aliases": [
+          "ppg industries",
+          "ppg"
+        ]
+      },
+      {
+        "symbol": "FE",
+        "name": "FirstEnergy Corp.",
+        "aliases": [
+          "firstenergy",
+          "fe"
+        ]
+      },
+      {
+        "symbol": "HAL",
+        "name": "Halliburton Company",
+        "aliases": [
+          "halliburton",
+          "hal"
+        ]
+      },
+      {
+        "symbol": "VICI",
+        "name": "VICI Properties Inc. Common Stock",
+        "aliases": [
+          "vici properties",
+          "vici"
+        ]
+      },
+      {
+        "symbol": "CNP",
+        "name": "CenterPoint Energy, Inc.",
+        "aliases": [
+          "centerpoint energy",
+          "cnp"
+        ]
+      },
+      {
+        "symbol": "ES",
+        "name": "Eversource Energy",
+        "aliases": [
+          "eversource energy",
+          "es"
+        ]
+      },
+      {
+        "symbol": "ECHO",
+        "name": "EchoStar Corporation",
+        "aliases": [
+          "echostar corporation",
+          "echo"
+        ]
+      },
+      {
+        "symbol": "DLTR",
+        "name": "Dollar Tree Inc.",
+        "aliases": [
+          "dollar tree",
+          "dltr"
+        ]
+      },
+      {
+        "symbol": "PPL",
+        "name": "PPL Corporation",
+        "aliases": [
+          "ppl corporation",
+          "ppl"
+        ]
+      },
+      {
+        "symbol": "CHD",
+        "name": "Church & Dwight Co., Inc.",
+        "aliases": [
+          "church & dwight",
+          "chd"
+        ]
+      },
+      {
+        "symbol": "JBL",
+        "name": "Jabil Inc.",
+        "aliases": [
+          "jabil",
+          "jbl"
+        ]
+      },
+      {
+        "symbol": "TPR",
+        "name": "Tapestry, Inc. Common Stock",
+        "aliases": [
+          "tapestry, inc.",
+          "tpr"
+        ]
+      },
+      {
+        "symbol": "EXPD",
+        "name": "Expeditors International of Washington, Inc.",
+        "aliases": [
+          "expeditors international",
+          "expd"
+        ]
+      },
+      {
+        "symbol": "CFG",
+        "name": "Citizens Financial Group, Inc.",
+        "aliases": [
+          "citizens financial group",
+          "cfg"
+        ]
+      },
+      {
+        "symbol": "VRSK",
+        "name": "Verisk Analytics, Inc. Common Stock",
+        "aliases": [
+          "verisk analytics",
+          "vrsk"
+        ]
+      },
+      {
+        "symbol": "WST",
+        "name": "West Pharmaceutical Services, Inc.",
+        "aliases": [
+          "west pharmaceutical services",
+          "wst"
+        ]
+      },
+      {
+        "symbol": "CASY",
+        "name": "Casey's General Stores Inc",
+        "aliases": [
+          "casey's general stores inc",
+          "casy"
+        ]
+      },
+      {
+        "symbol": "BRO",
+        "name": "Brown & Brown, Inc.",
+        "aliases": [
+          "brown & brown",
+          "bro"
+        ]
+      },
+      {
+        "symbol": "GPN",
+        "name": "Global Payments, Inc.",
+        "aliases": [
+          "global payments",
+          "gpn"
+        ]
+      },
+      {
+        "symbol": "OMC",
+        "name": "Omnicom Group Inc.",
+        "aliases": [
+          "omnicom group",
+          "omc"
+        ]
+      },
+      {
+        "symbol": "STE",
+        "name": "STERIS plc",
+        "aliases": [
+          "steris",
+          "ste"
+        ]
+      },
+      {
+        "symbol": "INCY",
+        "name": "Incyte Genomics Inc",
+        "aliases": [
+          "incyte",
+          "incy"
+        ]
+      },
+      {
+        "symbol": "Q",
+        "name": "Qnity Electronics, Inc.",
+        "aliases": [
+          "qnity electronics",
+          "q"
+        ]
+      },
+      {
+        "symbol": "STZ",
+        "name": "Constellation Brands, Inc.",
+        "aliases": [
+          "constellation brands",
+          "stz"
+        ]
+      },
+      {
+        "symbol": "RL",
+        "name": "Ralph Lauren Corporation",
+        "aliases": [
+          "ralph lauren corporation",
+          "rl"
+        ]
+      },
+      {
+        "symbol": "EIX",
+        "name": "Edison International",
+        "aliases": [
+          "edison international",
+          "eix"
+        ]
+      },
+      {
+        "symbol": "LVS",
+        "name": "Las Vegas Sands Corp.",
+        "aliases": [
+          "las vegas sands",
+          "lvs"
+        ]
+      },
+      {
+        "symbol": "WSM",
+        "name": "Williams-Sonoma, Inc.",
+        "aliases": [
+          "williams-sonoma",
+          "wsm"
+        ]
+      },
+      {
+        "symbol": "PHM",
+        "name": "Pultegroup, Inc.",
+        "aliases": [
+          "pultegroup",
+          "phm"
+        ]
+      },
+      {
+        "symbol": "HUBB",
+        "name": "Hubbell Incorporated",
+        "aliases": [
+          "hubbell incorporated",
+          "hubb"
+        ]
+      },
+      {
+        "symbol": "PFG",
+        "name": "Principal Financial Group, Inc.",
+        "aliases": [
+          "principal financial group",
+          "pfg"
+        ]
+      },
+      {
+        "symbol": "RF",
+        "name": "Regions Financial Corp.",
+        "aliases": [
+          "regions financial corporation",
+          "rf"
+        ]
+      },
+      {
+        "symbol": "LUV",
+        "name": "Southwest Airlines Co.",
+        "aliases": [
+          "southwest airlines",
+          "luv"
+        ]
+      },
+      {
+        "symbol": "XYL",
+        "name": "Xylem Inc",
+        "aliases": [
+          "xylem inc.",
+          "xyl"
+        ]
+      },
+      {
+        "symbol": "TROW",
+        "name": "T Rowe Price Group Inc",
+        "aliases": [
+          "t. rowe price",
+          "trow"
+        ]
+      },
+      {
+        "symbol": "JBHT",
+        "name": "JB Hunt Transport Services Inc",
+        "aliases": [
+          "j.b. hunt",
+          "jbht"
+        ]
+      },
+      {
+        "symbol": "VTRS",
+        "name": "Viatris Inc. Common Stock",
+        "aliases": [
+          "viatris",
+          "vtrs"
+        ]
+      },
+      {
+        "symbol": "L",
+        "name": "Loews Corporation",
+        "aliases": [
+          "loews corporation",
+          "l"
+        ]
+      },
+      {
+        "symbol": "PKG",
+        "name": "Packaging Corp of America",
+        "aliases": [
+          "packaging corporation of america",
+          "pkg"
+        ]
+      },
+      {
+        "symbol": "SW",
+        "name": "Smurfit Westrock plc",
+        "aliases": [
+          "smurfit westrock",
+          "sw"
+        ]
+      },
+      {
+        "symbol": "BBY",
+        "name": "Best Buy Company, Inc.",
+        "aliases": [
+          "best buy",
+          "bby"
+        ]
+      },
+      {
+        "symbol": "CDW",
+        "name": "CDW Corporation",
+        "aliases": [
+          "cdw"
+        ]
+      },
+      {
+        "symbol": "NI",
+        "name": "NiSource Inc.",
+        "aliases": [
+          "nisource",
+          "ni"
+        ]
+      },
+      {
+        "symbol": "TSN",
+        "name": "Tyson Foods, Inc.",
+        "aliases": [
+          "tyson foods",
+          "tsn"
+        ]
+      },
+      {
+        "symbol": "DOW",
+        "name": "Dow Inc.",
+        "aliases": [
+          "dow inc.",
+          "dow"
+        ]
+      },
+      {
+        "symbol": "PTC",
+        "name": "PTC, INC",
+        "aliases": [
+          "ptc inc.",
+          "ptc"
+        ]
+      },
+      {
+        "symbol": "KEY",
+        "name": "KeyCorp",
+        "aliases": [
+          "keycorp",
+          "key"
+        ]
+      },
+      {
+        "symbol": "IFF",
+        "name": "International Flavors & Fragrances Inc.",
+        "aliases": [
+          "international flavors & fragrances",
+          "iff"
+        ]
+      },
+      {
+        "symbol": "EFX",
+        "name": "Equifax, Incorporated",
+        "aliases": [
+          "equifax",
+          "efx"
+        ]
+      },
+      {
+        "symbol": "CMS",
+        "name": "CMS Energy Corporation",
+        "aliases": [
+          "cms energy",
+          "cms"
+        ]
+      },
+      {
+        "symbol": "DD",
+        "name": "DuPont de Nemours, Inc. Common Stock",
+        "aliases": [
+          "dupont",
+          "dd"
+        ]
+      },
+      {
+        "symbol": "SYF",
+        "name": "SYNCHRONY FINANCIAL",
+        "aliases": [
+          "synchrony financial",
+          "syf"
+        ]
+      },
+      {
+        "symbol": "AMCR",
+        "name": "Amcor plc Ordinary Shares",
+        "aliases": [
+          "amcor",
+          "amcr"
+        ]
+      },
+      {
+        "symbol": "NRG",
+        "name": "NRG Energy, Inc.",
+        "aliases": [
+          "nrg energy",
+          "nrg"
+        ]
+      },
+      {
+        "symbol": "BR",
+        "name": "Broadridge Financial Solutions Inc",
+        "aliases": [
+          "broadridge financial solutions",
+          "br"
+        ]
+      },
+      {
+        "symbol": "EVRG",
+        "name": "Evergy, Inc.",
+        "aliases": [
+          "evergy",
+          "evrg"
+        ]
+      },
+      {
+        "symbol": "EXE",
+        "name": "Expand Energy Corporation Common Stock",
+        "aliases": [
+          "expand energy",
+          "exe"
+        ]
+      },
+      {
+        "symbol": "FTV",
+        "name": "Fortive Corporation",
+        "aliases": [
+          "fortive",
+          "ftv"
+        ]
+      },
+      {
+        "symbol": "TSCO",
+        "name": "Tractor Supply Co",
+        "aliases": [
+          "tractor supply",
+          "tsco"
+        ]
+      },
+      {
+        "symbol": "ZBH",
+        "name": "Zimmer Biomet Holdings, Inc.",
+        "aliases": [
+          "zimmer biomet",
+          "zbh"
+        ]
+      },
+      {
+        "symbol": "FDXF",
+        "name": "FedEx Freight Holding Company, Inc.",
+        "aliases": [
+          "fedex freight holding company, inc.",
+          "fdxf"
+        ]
+      },
+      {
+        "symbol": "SWKS",
+        "name": "Skyworks Solutions Inc",
+        "aliases": [
+          "skyworks solutions",
+          "swks"
+        ]
+      },
+      {
+        "symbol": "TPL",
+        "name": "Texas Pacific Land Corporation",
+        "aliases": [
+          "texas pacific land corporation",
+          "tpl"
+        ]
+      },
+      {
+        "symbol": "LEN",
+        "name": "Lennar Corporation Class A",
+        "aliases": [
+          "lennar",
+          "len"
+        ]
+      },
+      {
+        "symbol": "FFIV",
+        "name": "F5, Inc. Common Stock",
+        "aliases": [
+          "f5, inc.",
+          "ffiv"
+        ]
+      },
+      {
+        "symbol": "J",
+        "name": "Jacobs Solutions Inc.",
+        "aliases": [
+          "jacobs solutions",
+          "j"
+        ]
+      },
+      {
+        "symbol": "LNT",
+        "name": "Alliant Energy Corporation Common Stock",
+        "aliases": [
+          "alliant energy",
+          "lnt"
+        ]
+      },
+      {
+        "symbol": "RDDT",
+        "name": "Reddit, Inc.",
+        "aliases": [
+          "reddit, inc.",
+          "rddt"
+        ]
+      },
+      {
+        "symbol": "NDSN",
+        "name": "Nordson Corp",
+        "aliases": [
+          "nordson corporation",
+          "ndsn"
+        ]
+      },
+      {
+        "symbol": "LYB",
+        "name": "LyondellBasell Industries N.V. Class A",
+        "aliases": [
+          "lyondellbasell",
+          "lyb"
+        ]
+      },
+      {
+        "symbol": "SNA",
+        "name": "Snap-on Incorporated",
+        "aliases": [
+          "snap-on",
+          "sna"
+        ]
+      },
+      {
+        "symbol": "FOXA",
+        "name": "Fox Corporation Class A Common Stock",
+        "aliases": [
+          "fox corporation (class a)",
+          "foxa"
+        ]
+      },
+      {
+        "symbol": "SBAC",
+        "name": "SBA Communications Corp",
+        "aliases": [
+          "sba communications",
+          "sbac"
+        ]
+      },
+      {
+        "symbol": "ROL",
+        "name": "Rollins, Inc.",
+        "aliases": [
+          "rollins, inc.",
+          "rol"
+        ]
+      },
+      {
+        "symbol": "GEN",
+        "name": "Gen Digital Inc. Common Stock",
+        "aliases": [
+          "gen digital",
+          "gen"
+        ]
+      },
+      {
+        "symbol": "FOX",
+        "name": "Fox Corporation Class B Common Stock",
+        "aliases": [
+          "fox corporation (class b)",
+          "fox"
+        ]
+      },
+      {
+        "symbol": "GIS",
+        "name": "General Mills, Inc.",
+        "aliases": [
+          "general mills",
+          "gis"
+        ]
+      },
+      {
+        "symbol": "BEN",
+        "name": "Franklin Templeton, Inc.",
+        "aliases": [
+          "franklin resources",
+          "ben"
+        ]
+      },
+      {
+        "symbol": "CF",
+        "name": "CF Industries Holding, Inc.",
+        "aliases": [
+          "cf industries",
+          "cf"
+        ]
+      },
+      {
+        "symbol": "BG",
+        "name": "Bunge Global SA",
+        "aliases": [
+          "bunge global",
+          "bg"
+        ]
+      },
+      {
+        "symbol": "ESS",
+        "name": "Essex Property Trust, Inc",
+        "aliases": [
+          "essex property trust",
+          "ess"
+        ]
+      },
+      {
+        "symbol": "IEX",
+        "name": "IDEX Corporation",
+        "aliases": [
+          "idex corporation",
+          "iex"
+        ]
+      },
+      {
+        "symbol": "HST",
+        "name": "Host Hotels & Resorts, Inc.",
+        "aliases": [
+          "host hotels & resorts",
+          "hst"
         ]
       },
       {
@@ -3348,98 +3402,59 @@
         ]
       },
       {
-        "symbol": "TKO",
-        "name": "TKO Group Holdings",
+        "symbol": "IP",
+        "name": "International Paper Co.",
         "aliases": [
-          "tko group holdings",
-          "tko"
+          "international paper",
+          "ip"
         ]
       },
       {
-        "symbol": "VTRS",
-        "name": "Viatris",
+        "symbol": "RVTY",
+        "name": "Revvity, Inc.",
         "aliases": [
-          "viatris",
-          "vtrs"
+          "revvity",
+          "rvty"
         ]
       },
       {
-        "symbol": "CDW",
-        "name": "CDW",
+        "symbol": "CHRW",
+        "name": "C.H. Robinson Worldwide, Inc.",
         "aliases": [
-          "cdw"
+          "c.h. robinson",
+          "chrw"
         ]
       },
       {
-        "symbol": "ESS",
-        "name": "Essex Property Trust",
+        "symbol": "CHTR",
+        "name": "Charter Comm Inc Del CL A New",
         "aliases": [
-          "essex property trust",
-          "ess"
-        ]
-      },
-      {
-        "symbol": "TRMB",
-        "name": "Trimble Inc.",
-        "aliases": [
-          "trimble inc.",
-          "trmb"
-        ]
-      },
-      {
-        "symbol": "TXT",
-        "name": "Textron",
-        "aliases": [
-          "textron",
-          "txt"
-        ]
-      },
-      {
-        "symbol": "INVH",
-        "name": "Invitation Homes",
-        "aliases": [
-          "invitation homes",
-          "invh"
+          "charter communications",
+          "chtr"
         ]
       },
       {
         "symbol": "KIM",
-        "name": "Kimco Realty",
+        "name": "Kimco Realty Corp.",
         "aliases": [
           "kimco realty",
           "kim"
         ]
       },
       {
-        "symbol": "NDSN",
-        "name": "Nordson Corporation",
+        "symbol": "SWK",
+        "name": "Stanley Black & Decker, Inc.",
         "aliases": [
-          "nordson corporation",
-          "ndsn"
+          "stanley black & decker",
+          "swk"
         ]
       },
       {
-        "symbol": "J",
-        "name": "Jacobs Solutions",
+        "symbol": "FSLR",
+        "name": "First Solar, Inc.",
         "aliases": [
-          "jacobs solutions",
-          "j"
-        ]
-      },
-      {
-        "symbol": "HII",
-        "name": "Huntington Ingalls Industries",
-        "aliases": [
-          "huntington ingalls industries",
-          "hii"
-        ]
-      },
-      {
-        "symbol": "PODD",
-        "name": "Insulet Corporation",
-        "aliases": [
-          "insulet corporation",
-          "podd"
+          "first solar",
+          "fslr"
         ]
       },
       {
@@ -3452,282 +3467,338 @@
       },
       {
         "symbol": "TYL",
-        "name": "Tyler Technologies",
+        "name": "Tyler Technologies, Inc.",
         "aliases": [
           "tyler technologies",
           "tyl"
         ]
       },
       {
-        "symbol": "APA",
-        "name": "APA Corporation",
-        "aliases": [
-          "apa corporation",
-          "apa"
-        ]
-      },
-      {
-        "symbol": "MAA",
-        "name": "Mid-America Apartment Communities",
-        "aliases": [
-          "mid-america apartment communities",
-          "maa"
-        ]
-      },
-      {
-        "symbol": "DECK",
-        "name": "Deckers Brands",
-        "aliases": [
-          "deckers brands",
-          "deck"
-        ]
-      },
-      {
-        "symbol": "PNR",
-        "name": "Pentair",
-        "aliases": [
-          "pentair",
-          "pnr"
-        ]
-      },
-      {
-        "symbol": "IEX",
-        "name": "IDEX Corporation",
-        "aliases": [
-          "idex corporation",
-          "iex"
-        ]
-      },
-      {
-        "symbol": "REG",
-        "name": "Regency Centers",
-        "aliases": [
-          "regency centers",
-          "reg"
-        ]
-      },
-      {
-        "symbol": "SMCI",
-        "name": "Supermicro",
-        "aliases": [
-          "supermicro",
-          "smci"
-        ]
-      },
-      {
-        "symbol": "COO",
-        "name": "Cooper Companies (The)",
-        "aliases": [
-          "cooper companies (the)",
-          "coo"
-        ]
-      },
-      {
-        "symbol": "BBY",
-        "name": "Best Buy",
-        "aliases": [
-          "best buy",
-          "bby"
-        ]
-      },
-      {
-        "symbol": "MKC",
-        "name": "McCormick & Company",
-        "aliases": [
-          "mccormick & company",
-          "mkc"
-        ]
-      },
-      {
-        "symbol": "AVY",
-        "name": "Avery Dennison",
-        "aliases": [
-          "avery dennison",
-          "avy"
-        ]
-      },
-      {
-        "symbol": "HST",
-        "name": "Host Hotels & Resorts",
-        "aliases": [
-          "host hotels & resorts",
-          "hst"
-        ]
-      },
-      {
-        "symbol": "EG",
-        "name": "Everest Group",
-        "aliases": [
-          "everest group",
-          "eg"
-        ]
-      },
-      {
-        "symbol": "ERIE",
-        "name": "Erie Indemnity",
-        "aliases": [
-          "erie indemnity",
-          "erie"
-        ]
-      },
-      {
-        "symbol": "HAS",
-        "name": "Hasbro",
-        "aliases": [
-          "hasbro",
-          "has"
-        ]
-      },
-      {
-        "symbol": "ALLE",
-        "name": "Allegion",
-        "aliases": [
-          "allegion",
-          "alle"
-        ]
-      },
-      {
-        "symbol": "APTV",
-        "name": "Aptiv",
-        "aliases": [
-          "aptiv",
-          "aptv"
-        ]
-      },
-      {
-        "symbol": "CLX",
-        "name": "Clorox",
-        "aliases": [
-          "clorox",
-          "clx"
-        ]
-      },
-      {
-        "symbol": "HRL",
-        "name": "Hormel Foods",
-        "aliases": [
-          "hormel foods",
-          "hrl"
-        ]
-      },
-      {
-        "symbol": "BEN",
-        "name": "Franklin Resources",
-        "aliases": [
-          "franklin resources",
-          "ben"
-        ]
-      },
-      {
         "symbol": "MAS",
-        "name": "Masco",
+        "name": "Masco Corporation",
         "aliases": [
           "masco",
           "mas"
         ]
       },
       {
-        "symbol": "ALGN",
-        "name": "Align Technology",
+        "symbol": "CRL",
+        "name": "Charles River Laboratories International, Inc.",
         "aliases": [
-          "align technology",
-          "algn"
+          "charles river laboratories",
+          "crl"
         ]
       },
       {
-        "symbol": "BF.B",
-        "name": "Brown\u00e2\u0080\u0093Forman",
+        "symbol": "SMCI",
+        "name": "Super Micro Computer, Inc. Common Stock",
         "aliases": [
-          "brown\u00e2\u0080\u0093forman",
-          "bf.b"
+          "supermicro",
+          "smci"
         ]
       },
       {
-        "symbol": "DPZ",
-        "name": "Domino's",
+        "symbol": "APA",
+        "name": "APA Corporation Common Stock",
         "aliases": [
-          "domino's",
-          "dpz"
+          "apa corporation",
+          "apa"
         ]
       },
       {
-        "symbol": "PNW",
-        "name": "Pinnacle West",
+        "symbol": "INVH",
+        "name": "Invitation Homes Inc. Common Stock",
         "aliases": [
-          "pinnacle west",
-          "pnw"
+          "invitation homes",
+          "invh"
         ]
       },
       {
-        "symbol": "FOX",
-        "name": "Fox Corporation (Class B)",
+        "symbol": "ALLE",
+        "name": "Allegion Public Limited Company",
         "aliases": [
-          "fox corporation (class b)",
-          "fox"
+          "allegion",
+          "alle"
         ]
       },
       {
-        "symbol": "FOXA",
-        "name": "Fox Corporation (Class A)",
+        "symbol": "LDOS",
+        "name": "Leidos Holdings, Inc.",
         "aliases": [
-          "fox corporation (class a)",
-          "foxa"
+          "leidos",
+          "ldos"
         ]
       },
       {
-        "symbol": "GNRC",
-        "name": "Generac",
+        "symbol": "EG",
+        "name": "Everest Group, Ltd.",
         "aliases": [
-          "generac",
-          "gnrc"
+          "everest group",
+          "eg"
         ]
       },
       {
-        "symbol": "DOC",
-        "name": "Healthpeak Properties",
+        "symbol": "AIZ",
+        "name": "Assurant, Inc.",
         "aliases": [
-          "healthpeak properties",
-          "doc"
+          "assurant",
+          "aiz"
         ]
       },
       {
-        "symbol": "GEN",
-        "name": "Gen Digital",
+        "symbol": "HAS",
+        "name": "Hasbro, Inc.",
         "aliases": [
-          "gen digital",
-          "gen"
+          "hasbro",
+          "has"
         ]
       },
       {
-        "symbol": "JKHY",
-        "name": "Jack Henry & Associates",
+        "symbol": "ZBRA",
+        "name": "Zebra Technologies Corporation",
         "aliases": [
-          "jack henry & associates",
-          "jkhy"
+          "zebra technologies",
+          "zbra"
+        ]
+      },
+      {
+        "symbol": "NVR",
+        "name": "NVR, Inc.",
+        "aliases": [
+          "nvr, inc.",
+          "nvr"
+        ]
+      },
+      {
+        "symbol": "WY",
+        "name": "Weyerhaeuser Company",
+        "aliases": [
+          "weyerhaeuser",
+          "wy"
+        ]
+      },
+      {
+        "symbol": "FICO",
+        "name": "Fair Isaac Corporation",
+        "aliases": [
+          "fair isaac",
+          "fico"
+        ]
+      },
+      {
+        "symbol": "TKO",
+        "name": "TKO Group Holdings, Inc.",
+        "aliases": [
+          "tko group holdings",
+          "tko"
         ]
       },
       {
         "symbol": "SOLV",
-        "name": "Solventum",
+        "name": "Solventum Corporation",
         "aliases": [
           "solventum",
           "solv"
         ]
       },
       {
-        "symbol": "IT",
-        "name": "Gartner",
+        "symbol": "ERIE",
+        "name": "Erie Indemnity Co",
         "aliases": [
-          "gartner",
-          "it"
+          "erie indemnity",
+          "erie"
         ]
       },
       {
-        "symbol": "SWK",
-        "name": "Stanley Black & Decker",
+        "symbol": "TXT",
+        "name": "Textron, Inc.",
         "aliases": [
-          "stanley black & decker",
-          "swk"
+          "textron",
+          "txt"
+        ]
+      },
+      {
+        "symbol": "AVY",
+        "name": "Avery Dennison Corp.",
+        "aliases": [
+          "avery dennison",
+          "avy"
+        ]
+      },
+      {
+        "symbol": "DOC",
+        "name": "Healthpeak Properties, Inc.",
+        "aliases": [
+          "healthpeak properties",
+          "doc"
+        ]
+      },
+      {
+        "symbol": "SJM",
+        "name": "The J.M. Smucker Company",
+        "aliases": [
+          "j.m. smucker company (the)",
+          "sjm"
+        ]
+      },
+      {
+        "symbol": "FIS",
+        "name": "Fidelity National Information Services, Inc.",
+        "aliases": [
+          "fidelity national information services",
+          "fis"
+        ]
+      },
+      {
+        "symbol": "AKAM",
+        "name": "Akamai Technologies Inc",
+        "aliases": [
+          "akamai technologies",
+          "akam"
+        ]
+      },
+      {
+        "symbol": "REG",
+        "name": "Regency Centers Corporation",
+        "aliases": [
+          "regency centers",
+          "reg"
+        ]
+      },
+      {
+        "symbol": "MAA",
+        "name": "Mid-America Apartment Communities, Inc.",
+        "aliases": [
+          "mid-america apartment communities",
+          "maa"
+        ]
+      },
+      {
+        "symbol": "BAX",
+        "name": "Baxter International Inc.",
+        "aliases": [
+          "baxter international",
+          "bax"
+        ]
+      },
+      {
+        "symbol": "GNRC",
+        "name": "GENERAC HOLDINGS INC",
+        "aliases": [
+          "generac",
+          "gnrc"
+        ]
+      },
+      {
+        "symbol": "BF.B",
+        "name": "Brown-Forman Corporation Class B",
+        "aliases": [
+          "brown\u00e2\u0080\u0093forman",
+          "bf.b"
+        ]
+      },
+      {
+        "symbol": "CLX",
+        "name": "Clorox Company",
+        "aliases": [
+          "clorox",
+          "clx"
+        ]
+      },
+      {
+        "symbol": "MKC",
+        "name": "McCormick & Company, Incorporated Non-VTG CS",
+        "aliases": [
+          "mccormick & company",
+          "mkc"
+        ]
+      },
+      {
+        "symbol": "IVZ",
+        "name": "Invesco LTD",
+        "aliases": [
+          "invesco",
+          "ivz"
+        ]
+      },
+      {
+        "symbol": "CSGP",
+        "name": "CoStar Group Inc",
+        "aliases": [
+          "costar group",
+          "csgp"
+        ]
+      },
+      {
+        "symbol": "TRMB",
+        "name": "Trimble Inc. Common Stock",
+        "aliases": [
+          "trimble inc.",
+          "trmb"
+        ]
+      },
+      {
+        "symbol": "PNW",
+        "name": "Pinnacle West Capital Corporation",
+        "aliases": [
+          "pinnacle west",
+          "pnw"
+        ]
+      },
+      {
+        "symbol": "HRL",
+        "name": "Hormel Foods Corporation",
+        "aliases": [
+          "hormel foods",
+          "hrl"
+        ]
+      },
+      {
+        "symbol": "JKHY",
+        "name": "Henry (Jack) & Associates",
+        "aliases": [
+          "jack henry & associates",
+          "jkhy"
+        ]
+      },
+      {
+        "symbol": "GDDY",
+        "name": "GoDaddy Inc",
+        "aliases": [
+          "godaddy",
+          "gddy"
+        ]
+      },
+      {
+        "symbol": "LULU",
+        "name": "lululemon athletica inc.",
+        "aliases": [
+          "lululemon athletica",
+          "lulu"
+        ]
+      },
+      {
+        "symbol": "HII",
+        "name": "Huntington Ingalls Industries, Inc.",
+        "aliases": [
+          "huntington ingalls industries",
+          "hii"
+        ]
+      },
+      {
+        "symbol": "DPZ",
+        "name": "Domino's Pizza Inc.",
+        "aliases": [
+          "domino's",
+          "dpz"
+        ]
+      },
+      {
+        "symbol": "LII",
+        "name": "Lennox International Inc.",
+        "aliases": [
+          "lennox international",
+          "lii"
         ]
       },
       {
@@ -3739,99 +3810,67 @@
         ]
       },
       {
-        "symbol": "GDDY",
-        "name": "GoDaddy",
+        "symbol": "TECH",
+        "name": "Bio-Techne Corp.",
         "aliases": [
-          "godaddy",
-          "gddy"
-        ]
-      },
-      {
-        "symbol": "UHS",
-        "name": "Universal Health Services",
-        "aliases": [
-          "universal health services",
-          "uhs"
-        ]
-      },
-      {
-        "symbol": "IVZ",
-        "name": "Invesco",
-        "aliases": [
-          "invesco",
-          "ivz"
+          "bio-techne",
+          "tech"
         ]
       },
       {
         "symbol": "GL",
-        "name": "Globe Life",
+        "name": "Globe Life Inc.",
         "aliases": [
           "globe life",
           "gl"
         ]
       },
       {
-        "symbol": "TTD",
-        "name": "The Trade Desk, Inc.",
+        "symbol": "IT",
+        "name": "Gartner, Inc.",
         "aliases": [
-          "the trade desk, inc.",
-          "ttd"
+          "gartner",
+          "it"
         ]
       },
       {
-        "symbol": "AIZ",
-        "name": "Assurant",
+        "symbol": "ALGN",
+        "name": "Align Technology Inc",
         "aliases": [
-          "assurant",
-          "aiz"
+          "align technology",
+          "algn"
         ]
       },
       {
-        "symbol": "WYNN",
-        "name": "Wynn Resorts",
+        "symbol": "PNR",
+        "name": "Pentair plc",
         "aliases": [
-          "wynn resorts",
-          "wynn"
+          "pentair",
+          "pnr"
         ]
       },
       {
-        "symbol": "DVA",
-        "name": "DaVita",
+        "symbol": "FDS",
+        "name": "Factset Research Systems",
         "aliases": [
-          "davita",
-          "dva"
+          "factset",
+          "fds"
         ]
       },
       {
-        "symbol": "SJM",
-        "name": "J.M. Smucker Company (The)",
+        "symbol": "COO",
+        "name": "The Cooper Companies, Inc. Common Stock",
         "aliases": [
-          "j.m. smucker company (the)",
-          "sjm"
+          "cooper companies (the)",
+          "coo"
         ]
       },
       {
-        "symbol": "ZBRA",
-        "name": "Zebra Technologies",
+        "symbol": "DECK",
+        "name": "Deckers Outdoor Corp",
         "aliases": [
-          "zebra technologies",
-          "zbra"
-        ]
-      },
-      {
-        "symbol": "CPT",
-        "name": "Camden Property Trust",
-        "aliases": [
-          "camden property trust",
-          "cpt"
-        ]
-      },
-      {
-        "symbol": "PSKY",
-        "name": "Paramount Skydance Corp",
-        "aliases": [
-          "paramount skydance corp",
-          "psky"
+          "deckers brands",
+          "deck"
         ]
       },
       {
@@ -3843,83 +3882,11 @@
         ]
       },
       {
-        "symbol": "RVTY",
-        "name": "Revvity",
+        "symbol": "UHS",
+        "name": "Universal Health Services, Inc. Class B",
         "aliases": [
-          "revvity",
-          "rvty"
-        ]
-      },
-      {
-        "symbol": "MGM",
-        "name": "MGM Resorts",
-        "aliases": [
-          "mgm resorts",
-          "mgm"
-        ]
-      },
-      {
-        "symbol": "NWSA",
-        "name": "News Corp (Class A)",
-        "aliases": [
-          "news corp (class a)",
-          "nwsa"
-        ]
-      },
-      {
-        "symbol": "BLDR",
-        "name": "Builders FirstSource",
-        "aliases": [
-          "builders firstsource",
-          "bldr"
-        ]
-      },
-      {
-        "symbol": "FRT",
-        "name": "Federal Realty Investment Trust",
-        "aliases": [
-          "federal realty investment trust",
-          "frt"
-        ]
-      },
-      {
-        "symbol": "AOS",
-        "name": "A. O. Smith",
-        "aliases": [
-          "a. o. smith",
-          "aos"
-        ]
-      },
-      {
-        "symbol": "BAX",
-        "name": "Baxter International",
-        "aliases": [
-          "baxter international",
-          "bax"
-        ]
-      },
-      {
-        "symbol": "NCLH",
-        "name": "Norwegian Cruise Line Holdings",
-        "aliases": [
-          "norwegian cruise line holdings",
-          "nclh"
-        ]
-      },
-      {
-        "symbol": "CRL",
-        "name": "Charles River Laboratories",
-        "aliases": [
-          "charles river laboratories",
-          "crl"
-        ]
-      },
-      {
-        "symbol": "HSIC",
-        "name": "Henry Schein",
-        "aliases": [
-          "henry schein",
-          "hsic"
+          "universal health services",
+          "uhs"
         ]
       },
       {
@@ -3931,40 +3898,104 @@
         ]
       },
       {
-        "symbol": "TECH",
-        "name": "Bio-Techne",
+        "symbol": "DVA",
+        "name": "DaVita Inc.",
         "aliases": [
-          "bio-techne",
-          "tech"
+          "davita",
+          "dva"
         ]
       },
       {
-        "symbol": "TAP",
-        "name": "Molson Coors Beverage Company",
+        "symbol": "CPT",
+        "name": "Camden Property Trust",
         "aliases": [
-          "molson coors beverage company",
-          "tap"
+          "camden property trust",
+          "cpt"
         ]
       },
       {
-        "symbol": "FDS",
-        "name": "FactSet",
+        "symbol": "ALB",
+        "name": "Albemarle Corporation",
         "aliases": [
-          "factset",
-          "fds"
+          "albemarle corporation",
+          "alb"
         ]
       },
       {
-        "symbol": "SWKS",
-        "name": "Skyworks Solutions",
+        "symbol": "FRT",
+        "name": "Federal Realty Investment Trust",
         "aliases": [
-          "skyworks solutions",
-          "swks"
+          "federal realty investment trust",
+          "frt"
+        ]
+      },
+      {
+        "symbol": "PODD",
+        "name": "Insulet Corporation",
+        "aliases": [
+          "insulet corporation",
+          "podd"
+        ]
+      },
+      {
+        "symbol": "HSIC",
+        "name": "Henry Schein Inc",
+        "aliases": [
+          "henry schein",
+          "hsic"
+        ]
+      },
+      {
+        "symbol": "NWSA",
+        "name": "News Corporation Class A Common Stock",
+        "aliases": [
+          "news corp (class a)",
+          "nwsa"
+        ]
+      },
+      {
+        "symbol": "AOS",
+        "name": "A.O. Smith Corporation",
+        "aliases": [
+          "a. o. smith",
+          "aos"
+        ]
+      },
+      {
+        "symbol": "NCLH",
+        "name": "Norwegian Cruise Line Holdings Ltd. Ordinary Shares",
+        "aliases": [
+          "norwegian cruise line holdings",
+          "nclh"
+        ]
+      },
+      {
+        "symbol": "MGM",
+        "name": "MGM RESORTS INTERNATIONAL",
+        "aliases": [
+          "mgm resorts",
+          "mgm"
+        ]
+      },
+      {
+        "symbol": "WYNN",
+        "name": "Wynn Resorts Ltd",
+        "aliases": [
+          "wynn resorts",
+          "wynn"
+        ]
+      },
+      {
+        "symbol": "APTV",
+        "name": "Aptiv PLC",
+        "aliases": [
+          "aptiv",
+          "aptv"
         ]
       },
       {
         "symbol": "ARE",
-        "name": "Alexandria Real Estate Equities",
+        "name": "Alexandria Real Estate Equities, Inc.",
         "aliases": [
           "alexandria real estate equities",
           "are"
@@ -3972,47 +4003,15 @@
       },
       {
         "symbol": "MOS",
-        "name": "Mosaic Company (The)",
+        "name": "The Mosaic Company",
         "aliases": [
           "mosaic company (the)",
           "mos"
         ]
       },
       {
-        "symbol": "POOL",
-        "name": "Pool Corporation",
-        "aliases": [
-          "pool corporation",
-          "pool"
-        ]
-      },
-      {
-        "symbol": "CAG",
-        "name": "Conagra Brands",
-        "aliases": [
-          "conagra brands",
-          "cag"
-        ]
-      },
-      {
-        "symbol": "EPAM",
-        "name": "EPAM Systems",
-        "aliases": [
-          "epam systems",
-          "epam"
-        ]
-      },
-      {
-        "symbol": "CPB",
-        "name": "Campbell Soup Company",
-        "aliases": [
-          "campbell soup company",
-          "cpb"
-        ]
-      },
-      {
         "symbol": "NWS",
-        "name": "News Corp (Class B)",
+        "name": "News Corporation Class B Common Stock",
         "aliases": [
           "news corp (class b)",
           "nws"
@@ -4020,14 +4019,6 @@
       }
     ],
     "NASDAQ": [
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "aliases": [
-          "nvidia",
-          "nvda"
-        ]
-      },
       {
         "symbol": "AAPL",
         "name": "Apple Inc.",
@@ -4037,8 +4028,16 @@
         ]
       },
       {
+        "symbol": "NVDA",
+        "name": "Nvidia Corp",
+        "aliases": [
+          "nvidia",
+          "nvda"
+        ]
+      },
+      {
         "symbol": "MSFT",
-        "name": "Microsoft",
+        "name": "Microsoft Corp",
         "aliases": [
           "microsoft",
           "msft"
@@ -4046,7 +4045,7 @@
       },
       {
         "symbol": "AMZN",
-        "name": "Amazon",
+        "name": "Amazon.Com Inc",
         "aliases": [
           "amazon",
           "amzn"
@@ -4054,7 +4053,7 @@
       },
       {
         "symbol": "GOOGL",
-        "name": "Alphabet Inc. (Class A)",
+        "name": "Alphabet Inc. Class A Common Stock",
         "aliases": [
           "alphabet",
           "google",
@@ -4062,24 +4061,32 @@
         ]
       },
       {
+        "symbol": "SPCX",
+        "name": "Space Exploration Technologies Corp. Class A Common Stock",
+        "aliases": [
+          "space exploration technologies corp. class a common stock",
+          "spcx"
+        ]
+      },
+      {
         "symbol": "GOOG",
-        "name": "Alphabet Inc. (Class C)",
+        "name": "Alphabet Inc. Class C Capital Stock",
         "aliases": [
           "alphabet inc. (class c)",
           "goog"
         ]
       },
       {
-        "symbol": "AVGO",
-        "name": "Broadcom Inc.",
+        "symbol": "TSLA",
+        "name": "Tesla, Inc. Common Stock",
         "aliases": [
-          "broadcom",
-          "avgo"
+          "tesla",
+          "tsla"
         ]
       },
       {
         "symbol": "META",
-        "name": "Meta Platforms",
+        "name": "Meta Platforms, Inc. Class A Common Stock",
         "aliases": [
           "meta platforms",
           "meta",
@@ -4087,24 +4094,40 @@
         ]
       },
       {
-        "symbol": "TSLA",
-        "name": "Tesla, Inc.",
+        "symbol": "AVGO",
+        "name": "Broadcom Inc. Common Stock",
         "aliases": [
-          "tesla",
-          "tsla"
+          "broadcom",
+          "avgo"
         ]
       },
       {
         "symbol": "WMT",
-        "name": "Walmart",
+        "name": "Walmart Inc. Common Stock",
         "aliases": [
           "walmart",
           "wmt"
         ]
       },
       {
+        "symbol": "MU",
+        "name": "Micron Technology, Inc.",
+        "aliases": [
+          "micron technology",
+          "mu"
+        ]
+      },
+      {
+        "symbol": "AMD",
+        "name": "Advanced Micro Devices",
+        "aliases": [
+          "advanced micro devices",
+          "amd"
+        ]
+      },
+      {
         "symbol": "ASML",
-        "name": "ASML Holding",
+        "name": "ASML Holding NV",
         "aliases": [
           "asml holding",
           "asml"
@@ -4112,93 +4135,109 @@
       },
       {
         "symbol": "COST",
-        "name": "Costco",
+        "name": "Costco Wholesale Corp",
         "aliases": [
           "costco"
         ]
       },
       {
-        "symbol": "NFLX",
-        "name": "Netflix",
-        "aliases": [
-          "netflix"
-        ]
-      },
-      {
-        "symbol": "MU",
-        "name": "Micron Technology",
-        "aliases": [
-          "micron technology",
-          "mu"
-        ]
-      },
-      {
         "symbol": "PLTR",
-        "name": "Palantir Technologies",
+        "name": "Palantir Technologies Inc. Class A Common Stock",
         "aliases": [
           "palantir technologies",
           "pltr"
         ]
       },
       {
-        "symbol": "AMD",
-        "name": "Advanced Micro Devices Inc.",
-        "aliases": [
-          "advanced micro devices",
-          "amd"
-        ]
-      },
-      {
         "symbol": "CSCO",
-        "name": "Cisco",
+        "name": "Cisco Systems, Inc. Common Stock (DE)",
         "aliases": [
           "cisco systems",
           "cisco"
         ]
       },
       {
-        "symbol": "AMAT",
-        "name": "Applied Materials",
+        "symbol": "PANW",
+        "name": "Palo Alto Networks, Inc. Common Stock",
         "aliases": [
-          "applied materials",
-          "amat"
-        ]
-      },
-      {
-        "symbol": "LRCX",
-        "name": "Lam Research",
-        "aliases": [
-          "lam research",
-          "lrcx"
-        ]
-      },
-      {
-        "symbol": "TMUS",
-        "name": "T-Mobile US",
-        "aliases": [
-          "t-mobile us",
-          "tmus"
-        ]
-      },
-      {
-        "symbol": "LIN",
-        "name": "Linde plc",
-        "aliases": [
-          "linde plc",
-          "lin"
+          "palo alto networks",
+          "panw"
         ]
       },
       {
         "symbol": "INTC",
-        "name": "Intel",
+        "name": "Intel Corp",
         "aliases": [
           "intel",
           "intc"
         ]
       },
       {
+        "symbol": "AMAT",
+        "name": "Applied Materials Inc",
+        "aliases": [
+          "applied materials",
+          "amat"
+        ]
+      },
+      {
+        "symbol": "TXN",
+        "name": "Texas Instruments Incorporated",
+        "aliases": [
+          "texas instruments",
+          "txn"
+        ]
+      },
+      {
+        "symbol": "AMGN",
+        "name": "Amgen Inc",
+        "aliases": [
+          "amgen",
+          "amgn"
+        ]
+      },
+      {
+        "symbol": "NFLX",
+        "name": "NetFlix Inc",
+        "aliases": [
+          "netflix"
+        ]
+      },
+      {
+        "symbol": "LRCX",
+        "name": "Lam Research Corp",
+        "aliases": [
+          "lam research",
+          "lrcx"
+        ]
+      },
+      {
+        "symbol": "LIN",
+        "name": "Linde plc Ordinary Share",
+        "aliases": [
+          "linde plc",
+          "lin"
+        ]
+      },
+      {
+        "symbol": "CRWD",
+        "name": "CrowdStrike Holdings, Inc. Class A Common Stock",
+        "aliases": [
+          "crowdstrike",
+          "crwd"
+        ]
+      },
+      {
+        "symbol": "GILD",
+        "name": "Gilead Sciences Inc",
+        "aliases": [
+          "gilead sciences",
+          "gild"
+        ]
+      },
+      {
         "symbol": "PEP",
-        "name": "PepsiCo",
+        "name": "PepsiCo, Inc.",
         "aliases": [
           "pepsico",
           "pep"
@@ -4206,182 +4245,79 @@
       },
       {
         "symbol": "KLAC",
-        "name": "KLA Corporation",
+        "name": "KLA Corporation Common Stock",
         "aliases": [
           "kla corporation",
           "klac"
         ]
       },
       {
-        "symbol": "AMGN",
-        "name": "Amgen",
-        "aliases": [
-          "amgen",
-          "amgn"
-        ]
-      },
-      {
-        "symbol": "TXN",
-        "name": "Texas Instruments",
-        "aliases": [
-          "texas instruments",
-          "txn"
-        ]
-      },
-      {
-        "symbol": "GILD",
-        "name": "Gilead Sciences",
-        "aliases": [
-          "gilead sciences",
-          "gild"
-        ]
-      },
-      {
-        "symbol": "ISRG",
-        "name": "Intuitive Surgical",
-        "aliases": [
-          "intuitive surgical",
-          "isrg"
-        ]
-      },
-      {
         "symbol": "ARM",
-        "name": "Arm Holdings",
+        "name": "Arm Holdings plc American Depositary Shares",
         "aliases": [
           "arm holdings",
           "arm"
         ]
       },
       {
+        "symbol": "TMUS",
+        "name": "T-Mobile US, Inc.",
+        "aliases": [
+          "t-mobile us",
+          "tmus"
+        ]
+      },
+      {
         "symbol": "SHOP",
-        "name": "Shopify",
+        "name": "Shopify Inc. Class A subordinate voting shares",
         "aliases": [
           "shopify",
           "shop"
         ]
       },
       {
-        "symbol": "ADI",
-        "name": "Analog Devices",
-        "aliases": [
-          "analog devices",
-          "adi"
-        ]
-      },
-      {
-        "symbol": "PDD",
-        "name": "PDD Holdings",
-        "aliases": [
-          "pdd holdings",
-          "pdd"
-        ]
-      },
-      {
-        "symbol": "HON",
-        "name": "Honeywell",
-        "aliases": [
-          "honeywell",
-          "hon"
-        ]
-      },
-      {
         "symbol": "QCOM",
-        "name": "Qualcomm",
+        "name": "Qualcomm Inc",
         "aliases": [
           "qualcomm",
           "qcom"
         ]
       },
       {
+        "symbol": "ADI",
+        "name": "Analog Devices, Inc.",
+        "aliases": [
+          "analog devices",
+          "adi"
+        ]
+      },
+      {
+        "symbol": "ISRG",
+        "name": "Intuitive Surgical Inc.",
+        "aliases": [
+          "intuitive surgical",
+          "isrg"
+        ]
+      },
+      {
         "symbol": "APP",
-        "name": "Applovin Corp",
+        "name": "Applovin Corporation Class A Common Stock",
         "aliases": [
           "applovin corp",
           "app"
         ]
       },
       {
-        "symbol": "BKNG",
-        "name": "Booking Holdings",
-        "aliases": [
-          "booking holdings",
-          "bkng"
-        ]
-      },
-      {
-        "symbol": "PANW",
-        "name": "Palo Alto Networks",
-        "aliases": [
-          "palo alto networks",
-          "panw"
-        ]
-      },
-      {
-        "symbol": "INTU",
-        "name": "Intuit",
-        "aliases": [
-          "intuit",
-          "intu"
-        ]
-      },
-      {
         "symbol": "VRTX",
-        "name": "Vertex Pharmaceuticals",
+        "name": "Vertex Pharmaceuticals Inc",
         "aliases": [
           "vertex pharmaceuticals",
           "vrtx"
         ]
       },
       {
-        "symbol": "SBUX",
-        "name": "Starbucks",
-        "aliases": [
-          "starbucks",
-          "sbux"
-        ]
-      },
-      {
-        "symbol": "CMCSA",
-        "name": "Comcast",
-        "aliases": [
-          "comcast",
-          "cmcsa"
-        ]
-      },
-      {
-        "symbol": "CEG",
-        "name": "Constellation Energy",
-        "aliases": [
-          "constellation energy",
-          "ceg"
-        ]
-      },
-      {
-        "symbol": "CRWD",
-        "name": "CrowdStrike",
-        "aliases": [
-          "crowdstrike",
-          "crwd"
-        ]
-      },
-      {
-        "symbol": "ADBE",
-        "name": "Adobe Inc.",
-        "aliases": [
-          "adobe"
-        ]
-      },
-      {
-        "symbol": "WDC",
-        "name": "Western Digital",
-        "aliases": [
-          "western digital",
-          "wdc"
-        ]
-      },
-      {
         "symbol": "STX",
-        "name": "Seagate Technology Holdings",
+        "name": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
         "aliases": [
           "seagate technology holdings",
           "stx"
@@ -4389,57 +4325,97 @@
       },
       {
         "symbol": "MRVL",
-        "name": "Marvell Technology",
+        "name": "Marvell Technology, Inc. Common Stock",
         "aliases": [
           "marvell technology",
           "mrvl"
         ]
       },
       {
-        "symbol": "MELI",
-        "name": "MercadoLibre",
+        "symbol": "ADP",
+        "name": "Automatic Data Processing",
         "aliases": [
-          "mercadolibre",
-          "meli"
+          "adp"
+        ]
+      },
+      {
+        "symbol": "PDD",
+        "name": "PDD Holdings Inc. American Depositary Shares",
+        "aliases": [
+          "pdd holdings",
+          "pdd"
+        ]
+      },
+      {
+        "symbol": "SBUX",
+        "name": "Starbucks Corp",
+        "aliases": [
+          "starbucks",
+          "sbux"
+        ]
+      },
+      {
+        "symbol": "WDC",
+        "name": "Western Digital Corp.",
+        "aliases": [
+          "western digital",
+          "wdc"
+        ]
+      },
+      {
+        "symbol": "BKNG",
+        "name": "Booking Holdings Inc. Common Stock",
+        "aliases": [
+          "booking holdings",
+          "bkng"
         ]
       },
       {
         "symbol": "MAR",
-        "name": "Marriott International",
+        "name": "Marriott International Class A Common Stock",
         "aliases": [
           "marriott international",
           "mar"
         ]
       },
       {
-        "symbol": "ADP",
-        "name": "ADP",
+        "symbol": "ABNB",
+        "name": "Airbnb, Inc. Class A Common Stock",
         "aliases": [
-          "adp"
+          "airbnb",
+          "abnb"
+        ]
+      },
+      {
+        "symbol": "FTNT",
+        "name": "Fortinet, Inc.",
+        "aliases": [
+          "fortinet",
+          "ftnt"
         ]
       },
       {
         "symbol": "REGN",
-        "name": "Regeneron Pharmaceuticals",
+        "name": "Regeneron Pharmaceuticals Inc",
         "aliases": [
           "regeneron pharmaceuticals",
           "regn"
         ]
       },
       {
-        "symbol": "CDNS",
-        "name": "Cadence Design Systems",
+        "symbol": "SNDK",
+        "name": "Sandisk Corporation Common Stock",
         "aliases": [
-          "cadence design systems",
-          "cdns"
+          "sandisk corporation common stock",
+          "sndk"
         ]
       },
       {
-        "symbol": "SNPS",
-        "name": "Synopsys",
+        "symbol": "MRNA",
+        "name": "Moderna, Inc. Common Stock",
         "aliases": [
-          "synopsys",
-          "snps"
+          "moderna, inc. common stock",
+          "mrna"
         ]
       },
       {
@@ -4451,40 +4427,111 @@
         ]
       },
       {
-        "symbol": "ORLY",
-        "name": "O'Reilly Automotive",
+        "symbol": "CMCSA",
+        "name": "Comcast Corp",
         "aliases": [
-          "o'reilly automotive",
-          "orly"
+          "comcast",
+          "cmcsa"
         ]
       },
       {
-        "symbol": "ABNB",
-        "name": "Airbnb",
+        "symbol": "CTAS",
+        "name": "Cintas Corp",
         "aliases": [
-          "airbnb",
-          "abnb"
+          "cintas",
+          "ctas"
+        ]
+      },
+      {
+        "symbol": "CEG",
+        "name": "Constellation Energy Corporation Common Stock",
+        "aliases": [
+          "constellation energy",
+          "ceg"
+        ]
+      },
+      {
+        "symbol": "ADBE",
+        "name": "Adobe Inc.",
+        "aliases": [
+          "adobe"
         ]
       },
       {
         "symbol": "MDLZ",
-        "name": "Mondelez International",
+        "name": "Mondelez International, Inc. Class A",
         "aliases": [
           "mondelez international",
           "mdlz"
         ]
       },
       {
+        "symbol": "CDNS",
+        "name": "Cadence Design Systems",
+        "aliases": [
+          "cadence design systems",
+          "cdns"
+        ]
+      },
+      {
         "symbol": "MNST",
-        "name": "Monster Beverage",
+        "name": "Monster Beverage Corporation",
         "aliases": [
           "monster beverage",
           "mnst"
         ]
       },
       {
+        "symbol": "SNPS",
+        "name": "Synopsys Inc",
+        "aliases": [
+          "synopsys",
+          "snps"
+        ]
+      },
+      {
+        "symbol": "MELI",
+        "name": "Mercado Libre, Inc",
+        "aliases": [
+          "mercadolibre",
+          "meli"
+        ]
+      },
+      {
+        "symbol": "ORLY",
+        "name": "O'Reilly Automotive, Inc.",
+        "aliases": [
+          "o'reilly automotive",
+          "orly"
+        ]
+      },
+      {
+        "symbol": "HON",
+        "name": "Honeywell International, Inc.",
+        "aliases": [
+          "honeywell",
+          "hon"
+        ]
+      },
+      {
+        "symbol": "DASH",
+        "name": "DoorDash, Inc. Class A Common Stock",
+        "aliases": [
+          "doordash",
+          "dash"
+        ]
+      },
+      {
+        "symbol": "INTU",
+        "name": "Intuit Inc",
+        "aliases": [
+          "intuit",
+          "intu"
+        ]
+      },
+      {
         "symbol": "AEP",
-        "name": "American Electric Power",
+        "name": "American Electric Power Company, Inc.",
         "aliases": [
           "american electric power",
           "aep"
@@ -4492,171 +4539,194 @@
       },
       {
         "symbol": "ROST",
-        "name": "Ross Stores",
+        "name": "Ross Stores Inc",
         "aliases": [
           "ross stores",
           "rost"
         ]
       },
       {
-        "symbol": "WBD",
-        "name": "Warner Bros. Discovery",
-        "aliases": [
-          "warner bros discovery",
-          "warner bros",
-          "wbd"
-        ]
-      },
-      {
-        "symbol": "CTAS",
-        "name": "Cintas",
-        "aliases": [
-          "cintas",
-          "ctas"
-        ]
-      },
-      {
-        "symbol": "DASH",
-        "name": "DoorDash",
-        "aliases": [
-          "doordash",
-          "dash"
-        ]
-      },
-      {
-        "symbol": "PCAR",
-        "name": "Paccar",
-        "aliases": [
-          "paccar",
-          "pcar"
-        ]
-      },
-      {
-        "symbol": "FTNT",
-        "name": "Fortinet",
-        "aliases": [
-          "fortinet",
-          "ftnt"
-        ]
-      },
-      {
-        "symbol": "BKR",
-        "name": "Baker Hughes",
-        "aliases": [
-          "baker hughes",
-          "bkr"
-        ]
-      },
-      {
         "symbol": "MPWR",
-        "name": "Monolithic Power Systems",
+        "name": "Monolithic Power Systems, Inc.",
         "aliases": [
           "monolithic power systems",
           "mpwr"
         ]
       },
       {
-        "symbol": "FANG",
-        "name": "Diamondback Energy",
-        "aliases": [
-          "diamondback energy",
-          "fang"
-        ]
-      },
-      {
-        "symbol": "FAST",
-        "name": "Fastenal",
-        "aliases": [
-          "fastenal",
-          "fast"
-        ]
-      },
-      {
-        "symbol": "EA",
-        "name": "Electronic Arts",
-        "aliases": [
-          "electronic arts",
-          "ea"
-        ]
-      },
-      {
-        "symbol": "ADSK",
-        "name": "Autodesk",
-        "aliases": [
-          "autodesk",
-          "adsk"
-        ]
-      },
-      {
-        "symbol": "EXC",
-        "name": "Exelon",
-        "aliases": [
-          "exelon",
-          "exc"
-        ]
-      },
-      {
         "symbol": "NXPI",
-        "name": "NXP Semiconductors",
+        "name": "NXP Semiconductors N.V.",
         "aliases": [
           "nxp semiconductors",
           "nxpi"
         ]
       },
       {
-        "symbol": "XEL",
-        "name": "Xcel Energy",
-        "aliases": [
-          "xcel energy",
-          "xel"
-        ]
-      },
-      {
-        "symbol": "FER",
-        "name": "Ferrovial SE",
-        "aliases": [
-          "ferrovial se",
-          "fer"
-        ]
-      },
-      {
-        "symbol": "IDXX",
-        "name": "Idexx Laboratories",
-        "aliases": [
-          "idexx laboratories",
-          "idxx"
-        ]
-      },
-      {
-        "symbol": "ALNY",
-        "name": "Alnylam Pharmaceuticals",
-        "aliases": [
-          "alnylam pharmaceuticals",
-          "alny"
-        ]
-      },
-      {
-        "symbol": "MSTR",
-        "name": "MicroStrategy Inc.",
-        "aliases": [
-          "microstrategy inc.",
-          "mstr"
-        ]
-      },
-      {
         "symbol": "DDOG",
-        "name": "Datadog",
+        "name": "Datadog, Inc. Class A Common Stock",
         "aliases": [
           "datadog",
           "ddog"
         ]
       },
       {
+        "symbol": "FAST",
+        "name": "Fastenal Co",
+        "aliases": [
+          "fastenal",
+          "fast"
+        ]
+      },
+      {
+        "symbol": "PCAR",
+        "name": "Paccar Inc",
+        "aliases": [
+          "paccar",
+          "pcar"
+        ]
+      },
+      {
+        "symbol": "IDXX",
+        "name": "Idexx Laboratories Inc",
+        "aliases": [
+          "idexx laboratories",
+          "idxx"
+        ]
+      },
+      {
+        "symbol": "HONA",
+        "name": "Honeywell Aerospace Inc. Common Stock",
+        "aliases": [
+          "honeywell aerospace inc. common stock",
+          "hona"
+        ]
+      },
+      {
+        "symbol": "FANG",
+        "name": "Diamondback Energy, Inc.",
+        "aliases": [
+          "diamondback energy",
+          "fang"
+        ]
+      },
+      {
+        "symbol": "XEL",
+        "name": "Xcel Energy, Inc.",
+        "aliases": [
+          "xcel energy",
+          "xel"
+        ]
+      },
+      {
+        "symbol": "ADSK",
+        "name": "Autodesk Inc",
+        "aliases": [
+          "autodesk",
+          "adsk"
+        ]
+      },
+      {
+        "symbol": "CCEP",
+        "name": "Coca-Cola Europacific Partners plc Ordinary Shares",
+        "aliases": [
+          "coca-cola europacific partners",
+          "ccep"
+        ]
+      },
+      {
         "symbol": "PYPL",
-        "name": "PayPal",
+        "name": "PayPal Holdings, Inc. Common Stock",
         "aliases": [
           "paypal",
           "pypl"
+        ]
+      },
+      {
+        "symbol": "KDP",
+        "name": "Keurig Dr Pepper Inc.",
+        "aliases": [
+          "keurig dr pepper",
+          "kdp"
+        ]
+      },
+      {
+        "symbol": "BKR",
+        "name": "Baker Hughes Company",
+        "aliases": [
+          "baker hughes",
+          "bkr"
+        ]
+      },
+      {
+        "symbol": "LITE",
+        "name": "Lumentum Holdings Inc. Common Stock",
+        "aliases": [
+          "lumentum holdings inc. common stock",
+          "lite"
+        ]
+      },
+      {
+        "symbol": "ROP",
+        "name": "Roper Technologies, Inc. Common Stock",
+        "aliases": [
+          "roper technologies",
+          "rop"
+        ]
+      },
+      {
+        "symbol": "EXC",
+        "name": "Exelon Corporation",
+        "aliases": [
+          "exelon",
+          "exc"
+        ]
+      },
+      {
+        "symbol": "TRI",
+        "name": "Thomson Reuters Corporation Common Shares",
+        "aliases": [
+          "thomson reuters corporation",
+          "tri"
+        ]
+      },
+      {
+        "symbol": "TTWO",
+        "name": "Take-Two Interactive Software Inc",
+        "aliases": [
+          "take-two interactive",
+          "ttwo"
+        ]
+      },
+      {
+        "symbol": "FER",
+        "name": "Ferrovial N.V. Ordinary Shares",
+        "aliases": [
+          "ferrovial se",
+          "fer"
+        ]
+      },
+      {
+        "symbol": "WDAY",
+        "name": "Workday, Inc. Class A Common Stock",
+        "aliases": [
+          "workday, inc.",
+          "wday"
+        ]
+      },
+      {
+        "symbol": "PAYX",
+        "name": "Paychex Inc",
+        "aliases": [
+          "paychex",
+          "payx"
+        ]
+      },
+      {
+        "symbol": "GEHC",
+        "name": "GE HealthCare Technologies Inc. Common Stock",
+        "aliases": [
+          "ge healthcare",
+          "gehc"
         ]
       },
       {
@@ -4668,170 +4738,98 @@
         ]
       },
       {
-        "symbol": "CCEP",
-        "name": "Coca-Cola Europacific Partners",
+        "symbol": "RKLB",
+        "name": "Rocket Lab Corporation Common Stock",
         "aliases": [
-          "coca-cola europacific partners",
-          "ccep"
+          "rocket lab corporation common stock",
+          "rklb"
         ]
       },
       {
-        "symbol": "TRI",
-        "name": "Thomson Reuters Corporation",
+        "symbol": "TER",
+        "name": "Teradyne, Inc. Common Stock",
         "aliases": [
-          "thomson reuters corporation",
-          "tri"
+          "teradyne, inc. common stock",
+          "ter"
         ]
       },
       {
-        "symbol": "TTWO",
-        "name": "Take-Two Interactive",
+        "symbol": "MSTR",
+        "name": "Strategy Inc Common Stock Class A",
         "aliases": [
-          "take-two interactive",
-          "ttwo"
+          "microstrategy inc.",
+          "mstr"
         ]
       },
       {
-        "symbol": "ROP",
-        "name": "Roper Technologies",
+        "symbol": "ALAB",
+        "name": "Astera Labs, Inc. Common Stock",
         "aliases": [
-          "roper technologies",
-          "rop"
-        ]
-      },
-      {
-        "symbol": "KDP",
-        "name": "Keurig Dr Pepper",
-        "aliases": [
-          "keurig dr pepper",
-          "kdp"
-        ]
-      },
-      {
-        "symbol": "INSM",
-        "name": "Insmed Incorporated",
-        "aliases": [
-          "insmed incorporated",
-          "insm"
+          "astera labs, inc. common stock",
+          "alab"
         ]
       },
       {
         "symbol": "MCHP",
-        "name": "Microchip Technology",
+        "name": "Microchip Technology Inc",
         "aliases": [
           "microchip technology",
           "mchp"
         ]
       },
       {
-        "symbol": "AXON",
-        "name": "Axon Enterprise Inc.",
-        "aliases": [
-          "axon enterprise inc.",
-          "axon"
-        ]
-      },
-      {
-        "symbol": "WDAY",
-        "name": "Workday, Inc.",
-        "aliases": [
-          "workday, inc.",
-          "wday"
-        ]
-      },
-      {
-        "symbol": "PAYX",
-        "name": "Paychex",
-        "aliases": [
-          "paychex",
-          "payx"
-        ]
-      },
-      {
-        "symbol": "GEHC",
-        "name": "GE HealthCare",
-        "aliases": [
-          "ge healthcare",
-          "gehc"
-        ]
-      },
-      {
-        "symbol": "CPRT",
-        "name": "Copart",
-        "aliases": [
-          "copart",
-          "cprt"
-        ]
-      },
-      {
-        "symbol": "CTSH",
-        "name": "Cognizant",
-        "aliases": [
-          "cognizant",
-          "ctsh"
-        ]
-      },
-      {
-        "symbol": "CHTR",
-        "name": "Charter Communications",
-        "aliases": [
-          "charter communications",
-          "chtr"
-        ]
-      },
-      {
-        "symbol": "KHC",
-        "name": "Kraft Heinz",
-        "aliases": [
-          "kraft heinz",
-          "khc"
-        ]
-      },
-      {
-        "symbol": "VRSK",
-        "name": "Verisk",
-        "aliases": [
-          "verisk",
-          "vrsk"
-        ]
-      },
-      {
         "symbol": "DXCM",
-        "name": "DexCom",
+        "name": "DexCom, Inc.",
         "aliases": [
           "dexcom",
           "dxcm"
         ]
       },
       {
-        "symbol": "ZS",
-        "name": "Zscaler",
+        "symbol": "NBIS",
+        "name": "Nebius Group N.V. Class A Ordinary Shares",
         "aliases": [
-          "zscaler",
-          "zs"
+          "nebius group n.v. class a ordinary shares",
+          "nbis"
         ]
       },
       {
-        "symbol": "TEAM",
-        "name": "Atlassian",
+        "symbol": "AXON",
+        "name": "Axon Enterprise, Inc. Common Stock",
         "aliases": [
-          "atlassian",
-          "team"
+          "axon enterprise inc.",
+          "axon"
         ]
       },
       {
-        "symbol": "CSGP",
-        "name": "CoStar Group",
+        "symbol": "CPRT",
+        "name": "Copart Inc",
         "aliases": [
-          "costar group",
-          "csgp"
+          "copart",
+          "cprt"
+        ]
+      },
+      {
+        "symbol": "CRWV",
+        "name": "CoreWeave, Inc. Class A Common Stock",
+        "aliases": [
+          "coreweave, inc. class a common stock",
+          "crwv"
+        ]
+      },
+      {
+        "symbol": "ALNY",
+        "name": "Alnylam Pharmaceuticals, Inc.",
+        "aliases": [
+          "alnylam pharmaceuticals",
+          "alny"
         ]
       }
     ],
     "Dow Jones": [
       {
         "symbol": "GS",
-        "name": "The Goldman Sachs Group, Inc.",
+        "name": "Goldman Sachs Group Inc.",
         "aliases": [
           "goldman sachs",
           "goldman"
@@ -4846,7 +4844,7 @@
       },
       {
         "symbol": "MSFT",
-        "name": "Microsoft Corporation",
+        "name": "Microsoft Corp",
         "aliases": [
           "microsoft",
           "msft"
@@ -4854,56 +4852,16 @@
       },
       {
         "symbol": "AMGN",
-        "name": "Amgen Inc.",
+        "name": "Amgen Inc",
         "aliases": [
           "amgen"
         ]
       },
       {
-        "symbol": "HD",
-        "name": "The Home Depot, Inc.",
-        "aliases": [
-          "home depot"
-        ]
-      },
-      {
-        "symbol": "SHW",
-        "name": "Sherwin-Williams",
-        "aliases": [
-          "sherwin-williams",
-          "shw"
-        ]
-      },
-      {
-        "symbol": "MCD",
-        "name": "McDonald's Corporation",
-        "aliases": [
-          "mcdonald's",
-          "mcdonalds"
-        ]
-      },
-      {
-        "symbol": "AXP",
-        "name": "American Express Company",
-        "aliases": [
-          "american express company",
-          "axp"
-        ]
-      },
-      {
         "symbol": "V",
-        "name": "Visa Inc.",
+        "name": "VISA Inc.",
         "aliases": [
           "visa"
-        ]
-      },
-      {
-        "symbol": "JPM",
-        "name": "JPMorgan Chase & Co.",
-        "aliases": [
-          "jpmorgan chase",
-          "jpmorgan",
-          "jpm"
         ]
       },
       {
@@ -4915,8 +4873,23 @@
         ]
       },
       {
+        "symbol": "HD",
+        "name": "Home Depot, Inc.",
+        "aliases": [
+          "home depot"
+        ]
+      },
+      {
+        "symbol": "SHW",
+        "name": "The Sherwin-Williams Company",
+        "aliases": [
+          "sherwin-williams",
+          "shw"
+        ]
+      },
+      {
         "symbol": "UNH",
-        "name": "UnitedHealth Group Incorporated",
+        "name": "UNITEDHEALTH GROUP INCORPORATED (Delaware)",
         "aliases": [
           "unitedhealth group",
           "unitedhealth"
@@ -4931,11 +4904,52 @@
         ]
       },
       {
+        "symbol": "JPM",
+        "name": "JPMorgan Chase & Co.",
+        "aliases": [
+          "jpmorgan chase",
+          "jpmorgan",
+          "jpm"
+        ]
+      },
+      {
+        "symbol": "AXP",
+        "name": "American Express Company",
+        "aliases": [
+          "american express company",
+          "axp"
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc. Class A Common Stock",
+        "aliases": [
+          "alphabet inc. class a common stock",
+          "googl"
+        ]
+      },
+      {
+        "symbol": "MCD",
+        "name": "McDonald's Corporation",
+        "aliases": [
+          "mcdonald's",
+          "mcdonalds"
+        ]
+      },
+      {
         "symbol": "JNJ",
         "name": "Johnson & Johnson",
         "aliases": [
           "johnson & johnson",
           "jnj"
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.Com Inc",
+        "aliases": [
+          "amazon.com, inc.amazon.com",
+          "amzn"
         ]
       },
       {
@@ -4947,17 +4961,9 @@
       },
       {
         "symbol": "HON",
-        "name": "Honeywell International Inc.",
+        "name": "Honeywell International, Inc.",
         "aliases": [
           "honeywell"
-        ]
-      },
-      {
-        "symbol": "AMZN",
-        "name": "Amazon.com, Inc.amazon.com",
-        "aliases": [
-          "amazon.com, inc.amazon.com",
-          "amzn"
         ]
       },
       {
@@ -4969,26 +4975,11 @@
         ]
       },
       {
-        "symbol": "BA",
-        "name": "The Boeing Company",
-        "aliases": [
-          "boeing"
-        ]
-      },
-      {
         "symbol": "CRM",
         "name": "Salesforce, Inc.",
         "aliases": [
           "salesforce, inc.",
           "crm"
-        ]
-      },
-      {
-        "symbol": "NVDA",
-        "name": "Nvidia",
-        "aliases": [
-          "nvidia",
-          "nvda"
         ]
       },
       {
@@ -5000,19 +4991,26 @@
         ]
       },
       {
+        "symbol": "BA",
+        "name": "Boeing Company",
+        "aliases": [
+          "boeing"
+        ]
+      },
+      {
         "symbol": "PG",
-        "name": "The Procter & Gamble Company",
+        "name": "Procter & Gamble Company",
         "aliases": [
           "the procter & gamble company",
           "pg"
         ]
       },
       {
-        "symbol": "WMT",
-        "name": "Walmart Inc.",
+        "symbol": "NVDA",
+        "name": "Nvidia Corp",
         "aliases": [
-          "walmart inc.",
-          "wmt"
+          "nvidia",
+          "nvda"
         ]
       },
       {
@@ -5032,8 +5030,16 @@
         ]
       },
       {
+        "symbol": "WMT",
+        "name": "Walmart Inc. Common Stock",
+        "aliases": [
+          "walmart inc.",
+          "wmt"
+        ]
+      },
+      {
         "symbol": "CSCO",
-        "name": "Cisco Systems, Inc.",
+        "name": "Cisco Systems, Inc. Common Stock (DE)",
         "aliases": [
           "cisco systems, inc.",
           "csco"
@@ -5041,18 +5047,10 @@
       },
       {
         "symbol": "KO",
-        "name": "The Coca-Cola Company",
+        "name": "Coca-Cola Company",
         "aliases": [
           "the coca-cola company",
           "ko"
-        ]
-      },
-      {
-        "symbol": "VZ",
-        "name": "Verizon Communications Inc.",
-        "aliases": [
-          "verizon communications inc.",
-          "vz"
         ]
       },
       {
