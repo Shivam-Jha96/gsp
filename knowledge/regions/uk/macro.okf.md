@@ -1,29 +1,33 @@
 # United Kingdom Macro Trading Rules
 
-## Rule 1: BoE Policy Rate Hikes into Sticky Inflation and Front-End Repricing
-- **Condition:** UK headline CPI holds stubbornly elevated at 3.6% while the Bank of England actively debates or executes a Bank Rate increase to 4.25%, conflicting with weakening economic output indicators.
-- **Action:** Bullish on 1Y–2Y benchmark Gilt yields, front-end SONIA swap rates, and ultra-short cash instruments; bearish on short-dated nominal Gilt prices, front-quarter SONIA STIR futures, and rate-sensitive domestic equities.
+## Rule 1: Surprise BoE Policy Rate Hold and Front-End Repricing
+- **Condition:** The Bank of England unexpectedly holds the Bank Rate at 4.00% in a knife-edge vote while retaining optionality for future hikes, conflicting with market pricing that anticipated an immediate hike to 4.25% amid sticky 3.6% inflation.
+- **Action:** Bullish on short-dated 1Y–2Y nominal Gilt prices, front-quarter SONIA STIR futures, and SONIA front-end steepener swaps; bearish on 1Y–2Y benchmark Gilt yields, ultra-short cash yield spreads, and short-dated Sterling rate premia.
 
 ## Rule 2: Persistent Above-Target CPI and Gilt Breakeven Widening
-- **Condition:** UK headline CPI plateaus significantly above the 2.0% statutory target at 3.6%, driven by non-tradable service and input cost stickiness that dampens medium-term disinflation momentum.
-- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, index-linked Gilts (linkers), and inflation-swap zero-coupon curves; bearish on intermediate-to-long nominal Gilts and sterling investment-grade corporate credit duration.
+- **Condition:** UK headline CPI holds stubbornly at 3.6% above the 2.0% statutory target, driven by non-tradable services stickiness and rebounding fuel and energy inputs that arrest disinflation momentum.
+- **Action:** Bullish on UK 5Y and 10Y Gilt breakeven inflation rates, index-linked Gilts (linkers), and zero-coupon inflation swaps (RPI/CPI); bearish on intermediate nominal Gilts and sterling investment-grade corporate credit duration.
 
 ## Rule 3: Sovereign Borrowing Pressure, Active QT, and Term Premium Expansion
-- **Condition:** Heavy UK Debt Management Office (DMO) gilt issuance schedules collide with active Bank of England balance sheet unwinding (Quantitative Tightening) in an environment of persistent deficits and sticky 3.6% inflation.
-- **Action:** Bullish on 10Y–30Y Gilt term premia, 5s30s Gilt yield curve steepeners, and 10Y Gilt-Bund sovereign yield spreads; bearish on long-dated 30Y nominal Gilts and long-duration sterling sovereign debt.
+- **Condition:** Subdued UK monthly GDP growth coincides with heavy Debt Management Office (DMO) gilt issuance schedules, persistent fiscal deficits, and active Bank of England balance sheet reduction (QT), preventing long-end yield relief.
+- **Action:** Bullish on 10Y–30Y Gilt term premia, 2s10s and 5s30s Gilt yield curve steepeners, and 10Y Gilt-Bund sovereign yield spreads; bearish on long-dated 30Y nominal Gilts and long-duration sterling sovereign benchmarks.
 
-## Rule 4: Stagflationary Equity De-Rating and Large-Cap Exporter Outperformance
-- **Condition:** Elevated policy rate expectations (Bank Rate at or approaching 4.25%) compress aggregate equity market valuations, disproportionately impairing domestically focused balance sheets relative to global exporters.
-- **Action:** Bullish on the FTSE 100/FTSE 250 equity pairs ratio, FTSE 100 commodity and healthcare defensives, and dollar-earning multinationals; bearish on FTSE 250 domestic cyclicals, high-street retailers, and UK commercial real estate REITs.
+## Rule 4: Central Bank Policy Divergence and Cross-Currency Sterling Depreciation
+- **Condition:** The Bank of England's surprise rate hold at 4.00% decouples dovishly from ongoing monetary tightening by the Federal Reserve and European Central Bank, eroding relative yield support amid weak UK growth data.
+- **Action:** Bullish on EUR/GBP spot, GBP/USD downside put volatility skew, and cross-currency basis spreads; bearish on GBP/USD spot momentum and the trade-weighted Sterling Effective Exchange Rate Index (ERI).
 
-## Rule 5: Terminal Rate Repricing and Residential Mortgage Refinancing Shock
-- **Condition:** Persistence of Bank Rate pressures toward 4.25% triggers acute mortgage refinancing payment shocks across fixed-rate resets, worsening debt-service ratios and house price affordability.
-- **Action:** Bullish on UK residential synthetic credit default swap (CDS) spreads and bank structural-hedge net interest yield preservation; bearish on listed UK residential homebuilders, non-bank specialist mortgage lenders, and junior tranches of Prime/Buy-to-Let RMBS.
+## Rule 5: Stagflationary Equity De-Rating and Large-Cap Exporter Outperformance
+- **Condition:** Weak economic activity and sticky 3.6% inflation depress domestic consumer demand, while sterling depreciation provides valuation and translation tailwinds to dollar-earning multinationals.
+- **Action:** Bullish on the FTSE 100/FTSE 250 equity pairs ratio, FTSE 100 multinational dollar earners, and defensive healthcare/commodity producers; bearish on FTSE 250 domestic cyclicals, high-street retail equities, and UK commercial real estate REITs.
 
-## Rule 6: Real Disposable Income Squeeze and Consumer Discretionary Margin Degradation
-- **Condition:** Sticky headline inflation at 3.6% outpaces real net disposable income expansion against a backdrop of rising debt servicing costs and softening employment trends.
-- **Action:** Bullish on discount food retailers and essential consumer non-cyclicals; bearish on UK mid-cap consumer discretionary, pub/casual dining operators, travel-and-leisure services, and unsecured consumer credit facilities.
+## Rule 6: Terminal Rate Plateau and Residential Mortgage Refinancing Headwinds
+- **Condition:** The Bank Rate stabilizing at an elevated 4.00% floor keeps benchmark mortgage refinancing rates elevated across multi-year fixed-rate resets, suppressing housing transaction volumes and consumer borrowing appetite.
+- **Action:** Bullish on UK bank structural-hedge yield retention and senior AAA Prime RMBS tranches; bearish on listed UK residential homebuilders, non-bank specialist mortgage lenders, and junior/mezzanine tranches of Buy-to-Let RMBS.
 
-## Rule 7: Stagflationary FX Decoupling and Structural Sterling Depreciation
-- **Condition:** The British Pound decouples from interest rate differentials, failing to rally on hawkish Bank Rate pricing and sliding toward multi-month lows due to severe growth-inflation mismatch and twin-deficit vulnerabilities.
-- **Action:** Bullish on EUR/GBP, GBP/USD implied volatility skew, and spot gold in sterling terms (XAU/GBP); bearish on GBP/USD spot momentum and the trade-weighted Sterling Effective Exchange Rate Index (ERI).
+## Rule 7: Real Disposable Income Squeeze and Consumer Discretionary Margin Degradation
+- **Condition:** Sticky headline inflation at 3.6% outpaces real disposable income growth, compounding household debt service burdens and causing an ongoing rotation toward essential goods.
+- **Action:** Bullish on discount food retailers and non-discretionary consumer staples; bearish on UK mid-cap consumer discretionary equities, casual dining/pub operators, domestic leisure travel, and unsecured consumer credit portfolios.
+
+## Rule 8: Energy and Commodity Pass-Through Reigniting Inflation Expectations
+- **Condition:** Rising crude oil and global energy commodity prices exert renewed upward pressure on domestic retail fuel and utility inputs, threatening second-round inflation pass-through despite flatlining GDP.
+- **Action:** Bullish on UK wholesale gas/power futures, FTSE 100 integrated energy majors, and 1Y-forward inflation-swap curves; bearish on energy-intensive UK industrial manufacturing, domestic transport operators, and utility equities constrained by regulatory retail price caps.

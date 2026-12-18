@@ -29,12 +29,12 @@
 - **Action:** Bullish on Advanced Semiconductor and Accelerator Equities (SMH), Bullish on Power Grid and Electrical Equipment Providers, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar IT Staffing and BPO Services.
 
 ## Rule 8: Restrictive Mortgage Rates and Housing Inventory Freeze
-- **Condition:** Benchmark 30-year fixed mortgage rates sustain levels above 7.0%, driving existing home transaction volumes to multi-decade lows (16-year lows) due to the rate lock-in effect among existing homeowners.
+- **Condition:** Benchmark 30-year fixed mortgage rates sustain levels above 7.0%, driving existing home transaction volumes to multi-decade lows due to the rate lock-in effect among existing homeowners.
 - **Action:** Bullish on Single-Family Rental REITs (AMH, INVH), Bullish on Building Materials and Home Remodeling Suppliers, Bearish on Residential Real Estate Brokerages and Portals (OPEN, RDFN, Z), and Bearish on Residential Mortgage Originators and Title Insurers.
 
-## Rule 9: Synchronous Global Tightening and Cross-Currency Liquidity Squeeze
-- **Condition:** Major peer central banks (ECB, BoE) follow the Federal Reserve with late-cycle rate hikes to counter persistent imported inflation, compressing sovereign yield spreads against Treasuries while dampening global aggregate demand.
-- **Action:** Bullish on Low-Beta Multi-Asset Strategies, Bearish on European Cyclical Equities, Bearish on Emerging Market Local-Currency Sovereign Debt (EMLC), and Bearish on Global Trade-Sensitive Freight Operators.
+## Rule 9: Transatlantic Central Bank Policy Divergence and Cross-Currency Dispersion
+- **Condition:** Major central banks decouple as the Bank of England unexpectedly pauses rate hikes while the European Central Bank delivers further tightening and the Federal Reserve maintains a higher-for-longer data-dependent posture.
+- **Action:** Bullish on the US Dollar against the British Pound (Short GBP/USD), Bullish on EUR/GBP Crosses, Bearish on UK Gilts, and Bearish on European Rate-Sensitive Growth Equities.
 
 ## Rule 10: K-Shaped Consumer Bifurcation and Credit Deterioration
 - **Condition:** Elevated cumulative inflation and high borrowing costs deplete liquid savings among lower- and middle-income demographics, elevating subprime auto and credit card delinquencies while affluent consumption supports headline services.
@@ -63,3 +63,7 @@
 ## Rule 16: Inter-State Domestic Migration and Municipal Divergence
 - **Condition:** Corporate realignments and household migration persist toward low-tax Sunbelt jurisdictions, driving regional municipal tax base expansion while degrading the fiscal position of high-tax northern urban centers.
 - **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Residential Rental Operators, Bearish on Dense Urban Commercial Office Owners, and Bearish on High-Tax Northern Municipal General Obligation Debt.
+
+## Rule 17: Policy Rate Sensitivity and Speculative Liquidity Retraction
+- **Condition:** Prolonged quantitative tightening and elevated policy interest rates compress speculative liquidity across financial markets, disproportionately exposing non-yielding digital assets and high-multiple speculative fintech to liquidity shocks.
+- **Action:** Bullish on High-Yield Cash Equivalents (BIL), Bullish on Managed Futures CTA Strategies, Bearish on Pure-Play Crypto Exchanges and Miners (COIN, WGMI), and Bearish on Speculative Non-Profitable FinTech Equities.
