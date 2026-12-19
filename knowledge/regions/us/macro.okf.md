@@ -1,69 +1,73 @@
 # United States Macro Trading Rules
 
-## Rule 1: Extended Terminal Rate Horizon and Institutional Independence Defense
-- **Condition:** Federal Reserve policymakers maintain a restrictive policy stance, emphasize strictly data-dependent rate decisions, and actively rebuff political pressure to deliver premature rate cuts amid steady job creation.
+## Rule 1: Extended Restrictive Stance and Resilient Labor Support
+- **Condition:** Nonfarm payrolls and job creation demonstrate persistent resilience, compelling Federal Reserve leadership to maintain restrictive policy rates and firmly dismiss premature monetary easing expectations.
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bearish on Short-Duration Fixed Income (SHY), and Bearish on Rate-Sensitive Small-Cap Equities (IWM).
 
 ## Rule 2: Core Inflation Stickiness and Energy-Driven Headline Decoupling
-- **Condition:** Headline CPI lingers near 3.7% annualized as sequential relief in retail gasoline prices masks stubborn core services and non-energy PPI inflation, preventing the Federal Reserve from declaring victory over price instability.
+- **Condition:** Headline CPI plateaus near 3.7% annualized as sequential relief in retail gasoline and crude energy prices masks sticky core services inflation, preventing the Federal Reserve from confirming a sustainable return to target.
 - **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Long-Duration Investment-Grade Corporate Debt (LQD), and Bearish on Intermediate Sovereign Treasuries (IEF).
 
-## Rule 3: Policy Over-Tightening Apprehension and Late-Cycle Friction
-- **Condition:** Cumulative benchmark interest rate hikes spark institutional debate regarding potential Fed overtightening, leading to late-cycle growth deceleration fears and episodic equity volatility.
+## Rule 3: Forward Guidance Overhaul and Rate Volatility Expansion
+- **Condition:** Federal Reserve reassessments of the Summary of Economic Projections ("dot plot") signaling framework, combined with regional voting governance vacancies, inject heightened policy path ambiguity into rate markets.
+- **Action:** Bullish on Interest Rate Volatility Instruments (MOVE Index), Bullish on Ultra-Short Floating-Rate Notes (USFR), Bearish on Convexity-Heavy Agency Mortgage-Backed Securities (MBB), and Bearish on Duration-Extended Sovereign Debt (TLT).
+
+## Rule 4: Macro Data Politicization and Term Premium Expansion
+- **Condition:** Political attacks challenge the statistical credibility of Commerce Department and Bureau of Economic Analysis output data, amplifying institutional fiscal anxiety and driving term premium expansion across the Treasury curve.
+- **Action:** Bullish on 10Y/2Y Yield Curve Steepener Structures, Bullish on Gold (XAU/USD), Bearish on 30-Year Sovereign Bonds, and Bearish on Broad Aggregate US Fixed Income (AGG).
+
+## Rule 5: Structural Fiscal Dominance and Debt Issuance Saturation
+- **Condition:** Federal budget deficits near multi-trillion-dollar thresholds require massive sovereign bond auctions, steepening nominal yields and absorbing private balance sheet capacity.
+- **Action:** Bullish on Large-Cap Cash-Flow Compounders, Bullish on Short-End Yield Proxies, Bearish on Unhedged Long-Dated Sovereign Debt (TLT), and Bearish on High-Debt Balance Sheet Equities.
+
+## Rule 6: Policy Over-Tightening Apprehension and Late-Cycle Friction
+- **Condition:** Sustained real policy rates generate corporate refinancing frictions and late-cycle demand deceleration fears, driving intermittent cyclical equity drawdowns.
 - **Action:** Bullish on Defensive Quality Equities (QUAL), Bullish on Consumer Staples (XLP), Bearish on High-Yield Corporate Credit (HYG), and Bearish on Cyclical Industrials (XLI).
 
-## Rule 4: Structural Fiscal Dominance and Deficit-Driven Nominal Growth
-- **Condition:** Unprecedented federal budget deficits approaching $2 trillion inject massive fiscal stimulus into the real economy, supercharging nominal GDP growth while crowding out private sector borrowers and driving heavy Treasury auction supply.
-- **Action:** Bullish on Nominal GDP Beneficiaries and Cash-Flow Heavy Large-Caps, Bullish on 10Y/2Y Yield Curve Steepener Structures, Bearish on Long-Dated Sovereign Debt (TLT), and Bearish on High-Debt Balance Sheet Equities.
+## Rule 7: Real Rate Hedging and Physical Safe-Haven Resilience
+- **Condition:** Geopolitical fragmentation and institutional sovereign risk premiums spur central bank and private capital accumulation of physical precious metals despite restrictive policy rates and elevated real yields.
+- **Action:** Bullish on Physical Gold (XAU/USD), Bullish on Senior Gold Miners (GDX), Bearish on Speculative High-Beta Digital Assets, and Bearish on High-Multiple Unprofitable Software.
 
-## Rule 5: Macro Data Politicization and Term Premium Re-Expansion
-- **Condition:** Executive or political candidates challenge the credibility of official Bureau of Economic Analysis and Commerce Department macroeconomic data, compounding deficit financing concerns and expanding term premiums on long-dated paper.
-- **Action:** Bullish on Floating Rate Notes (USFR), Bullish on Yield Curve Steepeners, Bearish on 30-Year Treasury Bonds, and Bearish on Broad Aggregate US Fixed Income (AGG).
+## Rule 8: Enterprise AI Labor Disruption and Entry-Level Wage Destruction
+- **Condition:** Accelerated deployment of enterprise generative AI agents displaces entry-level knowledge workers—projected to extract over $11 billion annually from labor income—while hyperscalers rapidly expand computing infrastructure.
+- **Action:** Bullish on Semiconductor and AI Infrastructure Equities (SMH), Bullish on Electrical Grid Equipment Providers, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar Professional Staffing and BPO Services.
 
-## Rule 6: Real Rate Hedging and Physical Safe-Haven Resilience
-- **Condition:** Geopolitical fragility and persistent headline inflation spur aggressive capital allocation into physical safe havens, driving Gold above historical resistance levels despite restrictive Fed policy rates and elevated real yields.
-- **Action:** Bullish on Physical Gold (XAU/USD), Bullish on Senior Gold Miners (GDX), Bearish on Speculative High-Beta Digital Assets, and Bearish on Unprofitable High-Multiple Tech Equities.
+## Rule 9: Transatlantic Central Bank Policy Divergence
+- **Condition:** Global monetary authorities decouple as the Bank of England and other European central banks pause tightening amidst growth stagflation while the US Federal Reserve preserves a restrictive posture.
+- **Action:** Bullish on the US Dollar against the British Pound (Short GBP/USD), Bullish on EUR/GBP Crosses, Bearish on UK Gilts, and Bearish on European Rate-Sensitive Equities.
 
-## Rule 7: Enterprise AI Adoption and White-Collar Entry Labor Disruption
-- **Condition:** Rapid corporate deployment of generative AI tools triggers measurable displacement of entry-level knowledge workers—projected to cause over $11 billion in annualized wage destruction—while hyperscalers expand compute and power infrastructure capex.
-- **Action:** Bullish on Advanced Semiconductor and Accelerator Equities (SMH), Bullish on Power Grid and Electrical Equipment Providers, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar IT Staffing and BPO Services.
+## Rule 10: Mortgage Lock-In and Residential Housing Freezes
+- **Condition:** 30-year fixed mortgage rates remaining elevated maintain an acute supply freeze among existing homeowners, suppressing secondary turnover while directing unmet housing demand into rentals and home maintenance.
+- **Action:** Bullish on Single-Family Rental REITs (AMH, INVH), Bullish on Building Materials and Home Remodeling Suppliers (HD, LOW), Bearish on Residential Real Estate Brokerages (RDFN, Z), and Bearish on Non-Bank Mortgage Originators.
 
-## Rule 8: Restrictive Mortgage Rates and Housing Inventory Freeze
-- **Condition:** Benchmark 30-year fixed mortgage rates sustain levels above 7.0%, driving existing home transaction volumes to multi-decade lows due to the rate lock-in effect among existing homeowners.
-- **Action:** Bullish on Single-Family Rental REITs (AMH, INVH), Bullish on Building Materials and Home Remodeling Suppliers, Bearish on Residential Real Estate Brokerages and Portals (OPEN, RDFN, Z), and Bearish on Residential Mortgage Originators and Title Insurers.
+## Rule 11: K-Shaped Consumer Bifurcation and Subprime Credit Strain
+- **Condition:** Depleted pandemic-era savings buffers and compounding borrowing costs accelerate delinquencies across lower- and middle-tier credit tranches, while high-earner asset appreciation sustains luxury spending.
+- **Action:** Bullish on Off-Price and Discount Retailers (COST, ROST), Bullish on Affluent Wealth Management Platforms, Bearish on Subprime Consumer Lenders and Buy-Now-Pay-Later Providers, and Bearish on Broad Consumer Discretionary (XRT).
 
-## Rule 9: Transatlantic Central Bank Policy Divergence and Cross-Currency Dispersion
-- **Condition:** Major central banks decouple as the Bank of England unexpectedly pauses rate hikes while the European Central Bank delivers further tightening and the Federal Reserve maintains a higher-for-longer data-dependent posture.
-- **Action:** Bullish on the US Dollar against the British Pound (Short GBP/USD), Bullish on EUR/GBP Crosses, Bearish on UK Gilts, and Bearish on European Rate-Sensitive Growth Equities.
-
-## Rule 10: K-Shaped Consumer Bifurcation and Credit Deterioration
-- **Condition:** Elevated cumulative inflation and high borrowing costs deplete liquid savings among lower- and middle-income demographics, elevating subprime auto and credit card delinquencies while affluent consumption supports headline services.
-- **Action:** Bullish on Off-Price and Deep Discount Retailers (COST, ROST), Bullish on Prime Wealth Management Firms, Bearish on Subprime Consumer Lenders and BNPL Issuers, and Bearish on Broad Consumer Discretionary (XRT).
-
-## Rule 11: Clean Energy Retrenchment and Baseload Nuclear/Gas Repricing
-- **Condition:** Capital expenditure inflation, high financing costs, and grid interconnection queues stall renewable project completions, prompting utilities and technology hyperscalers to secure baseload power via nuclear generation and natural gas PPAs.
+## Rule 12: Clean Energy Retrenchment and Baseload Infrastructure Repricing
+- **Condition:** Capital expenditure inflation, high financing costs, and grid bottleneck delays stall renewable additions, prompting utilities and technology hyperscalers to secure baseload nuclear and gas generation.
 - **Action:** Bullish on Regulated Electric and Nuclear Utilities (XLU), Bullish on Uranium and Fuel Cycle Providers (URA), Bullish on Midstream Natural Gas MLPs (AMLP), and Bearish on Residential Solar and Alternative Energy Equities (TAN, ICLN).
 
-## Rule 12: Sequential Fuel Cost Deflation and Transport Operating Margin Relief
-- **Condition:** Sequential drops in wholesale crude and retail gasoline prices diminish transportation input costs while broader core services inflation keeps end-consumer demand relatively resilient.
-- **Action:** Bullish on Passenger Airlines (JETS), Bullish on Long-Haul Trucking and Logistics Carriers, Bearish on Upstream Oil & Gas Exploration Equities (XOP), and Bearish on Oilfield Services (OIH).
+## Rule 13: Sequential Fuel Cost Deflation and Transport Operating Relief
+- **Condition:** Sequential declines in retail gasoline and wholesale distillates compress input overhead for heavy freight and transportation networks while consumer travel volumes remain robust.
+- **Action:** Bullish on Commercial Airlines (JETS), Bullish on Long-Haul Trucking and Surface Freight Operators, Bearish on Upstream Exploration & Production Equities (XOP), and Bearish on Oilfield Services (OIH).
 
-## Rule 13: Protectionist Trade Policy Threats and Supply Chain Relocation
-- **Condition:** Rising political probability of broad-based tariffs on imported goods incentivizes domestic sourcing and onshoring while penalizing import-dependent consumer and industrial supply chains.
-- **Action:** Bullish on US Domestic-Centric Industrial Fabricators, Bullish on Trade Compliance and Customs Logistics, Bearish on Import-Reliant Consumer Electronics, and Bearish on Foreign-Manufactured Apparel Retailers.
+## Rule 14: Protectionist Trade Policy Threats and Supply Chain Relocation
+- **Condition:** Heightened executive threats of across-the-board external tariffs incentivize domestic manufacturing reshoring while raising cost headwinds for import-reliant distributors.
+- **Action:** Bullish on Domestic Advanced Fabricators and Steel Producers, Bullish on Trade Compliance and Customs Logistics, Bearish on Import-Reliant Consumer Electronics, and Bearish on Foreign-Manufactured Apparel Retailers.
 
-## Rule 14: Continental Nearshoring and North American Corridor Integration
-- **Condition:** Secular supply-chain realignment away from Asian manufacturing hubs concentrates long-term capital investments and heavy industrial logistics along the United States-Mexico-Canada trade corridor.
-- **Action:** Bullish on North American Cross-Border Class I Railroads, Bullish on Mexican Industrial Logistics REITs, and Bearish on Trans-Pacific Container Ocean Carriers.
+## Rule 15: Continental Nearshoring and North American Corridor Integration
+- **Condition:** Global supply-chain realignment away from Asian maritime shipping corridors concentrates long-term capital investments along the United States-Mexico-Canada (USMCA) logistics axis.
+- **Action:** Bullish on North American Cross-Border Class I Railroads, Bullish on Cross-Border Industrial Warehousing REITs, and Bearish on Trans-Pacific Container Ocean Carriers.
 
-## Rule 15: Clinical Labor Scarcity and Healthcare Provider Margin Compression
-- **Condition:** Chronic deficits of registered nurses and specialized medical technicians sustain elevated healthcare wage premiums that outstrip statutory reimbursement updates from Medicare and private commercial insurers.
-- **Action:** Bullish on Large-Cap Pharmaceuticals and Medical Device Makers (XLV), Bearish on Acute-Care For-Profit Hospital Operators, and Bearish on Senior Living and Skilled Nursing Facility REITs.
+## Rule 16: Clinical Healthcare Wage Premiums and Hospital Margin Compression
+- **Condition:** Structural shortages of specialized nursing and medical clinical staff sustain elevated compensation overhead that outstrips statutory reimbursement updates from public and private payers.
+- **Action:** Bullish on Large-Cap Pharmaceuticals and Medical Technology (XLV), Bearish on Acute-Care For-Profit Hospital Operators, and Bearish on Skilled Nursing Facility Operators.
 
-## Rule 16: Inter-State Domestic Migration and Municipal Divergence
-- **Condition:** Corporate realignments and household migration persist toward low-tax Sunbelt jurisdictions, driving regional municipal tax base expansion while degrading the fiscal position of high-tax northern urban centers.
-- **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Residential Rental Operators, Bearish on Dense Urban Commercial Office Owners, and Bearish on High-Tax Northern Municipal General Obligation Debt.
+## Rule 17: Inter-State Fiscal Divergence and Domestic Tax Base Migration
+- **Condition:** Corporate realignments and affluent household migration flow consistently toward low-tax Sunbelt jurisdictions, driving regional tax base expansion while eroding balance sheets of legacy high-tax municipalities.
+- **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Multifamily Operators, Bearish on High-Tax Northern Municipal General Obligation Debt, and Bearish on Dense Urban Commercial Office Owners.
 
-## Rule 17: Policy Rate Sensitivity and Speculative Liquidity Retraction
-- **Condition:** Prolonged quantitative tightening and elevated policy interest rates compress speculative liquidity across financial markets, disproportionately exposing non-yielding digital assets and high-multiple speculative fintech to liquidity shocks.
-- **Action:** Bullish on High-Yield Cash Equivalents (BIL), Bullish on Managed Futures CTA Strategies, Bearish on Pure-Play Crypto Exchanges and Miners (COIN, WGMI), and Bearish on Speculative Non-Profitable FinTech Equities.
+## Rule 18: Quantitative Tightening and High-Beta Speculative Liquidity Retraction
+- **Condition:** Continued Fed balance sheet runoff and elevated cash hurdle rates drain excess speculative system reserves, impairing liquidity across non-productive and negative-cash-flow asset classes.
+- **Action:** Bullish on Cash Equivalents and T-Bills (BIL), Bullish on Quantitative Trend-Following Strategies, Bearish on Pure-Play Crypto Miners and Speculative Exchanges (COIN, WGMI), and Bearish on High-Multiple Non-Profitable FinTech.

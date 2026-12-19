@@ -37,7 +37,7 @@
 - **Action:** Bullish on primary 10Y–20Y JGB auction absorption, domestic yen-denominated corporate credit spreads, and local institutional fixed-income liquidity; Bearish on FX-hedged US Treasuries and European sovereign debt, foreign-currency investment trusts (*toshin*), and offshore fixed-income custodial platforms.
 
 ## Rule 10: Secular Demographic Drag, Regional Per-Capita GDP Divergence, and High-Tech Moats
-- **Condition:** Japan’s domestic per-capita GDP growth structurally lags regional peers (e.g., South Korea, Taiwan) due to acute demographic aging and domestic labor supply bottlenecks, amplifying performance dispersion across the economy.
+- **Condition:** Japan’s domestic per-capita GDP growth structurally lags regional peers (e.g., South Korea surpassing Japan for multiple consecutive years) due to acute demographic aging and domestic labor supply bottlenecks, amplifying performance dispersion across the economy.
 - **Action:** Bullish on specialized electronic material suppliers, advanced semiconductor substrate fabricators, and medical automation robotics; Bearish on domestic labor-intensive logistics operators, regional structural construction contractors, and low-productivity domestic retail services.
 
 ## Rule 11: Fiscal Expansion Pressures, Sovereign Supply Indigestion, and 10Y–30Y Curve Steepening
@@ -51,3 +51,7 @@
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
 - **Condition:** Weakening overseas industrial demand and inventory drawdowns drive sequential contractions in Japanese net exports, widening headline GDP contraction and impairing factory output despite a competitive exchange rate.
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
+
+## Rule 14: Imported Energy Cost-Push and Terms-of-Trade Deterioration
+- **Condition:** Global energy price resurgence interacts with a structurally depreciated currency to lift nationwide Core CPI (above 2.5%), generating terms-of-trade deterioration and corporate profit squeeze without underlying domestic demand strength.
+- **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and inflation-protected domestic debt; Bearish on thermal-heavy regional electric utilities, import-dependent paper and chemical fabricators, and domestic consumer non-durables.
