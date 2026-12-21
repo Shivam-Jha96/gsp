@@ -29,7 +29,7 @@
 - **Action:** Bullish on low-PBR heavy industrials, cash-rich capital goods producers with expanding buyback yields, and financial institutions actively divesting corporate equity portfolios; Bearish on governance laggards with persistent sub-5% ROE, entrenched parent-subsidiary listings, and stagnant cash reserves.
 
 ## Rule 8: Multi-Decade Monetary Policy Tightening (31-Year High Rate Regime) and Valuation Re-Rating
-- **Condition:** The BOJ raises its benchmark policy rate to multi-decade highs (highest since 1995) and signals sequential tightening to anchor core inflation and arrest currency depreciation, driving structural repricing across domestic capital discount rates.
+- **Condition:** The BOJ implements consecutive benchmark interest rate hikes to multi-decade highs (highest since 1995/1989) and signals sequential tightening to anchor core inflation and arrest currency depreciation, driving structural repricing across domestic capital discount rates.
 - **Action:** Bullish on TOPIX Value relative to TOPIX Growth, asset-sensitive commercial megabanks, property and casualty insurers, and floating-rate corporate note issuance; Bearish on long-duration tech equities, domestic software-as-a-service (SaaS) multiples, high-geared REITs, and the Nikkei/TOPIX (NT) ratio.
 
 ## Rule 9: Prohibitive FX-Hedging Costs and Institutional Fixed Income Repatriation
@@ -45,7 +45,7 @@
 - **Action:** Bullish on 10Y–30Y JGB curve-steepener swap positions, JPY-denominated physical gold, and multinational corporates with high overseas liquid reserves; Bearish on 30Y–40Y JGB outright prices, duration-heavy life insurer portfolios, and unhedged long-duration domestic bond funds.
 
 ## Rule 12: Aggressive BOJ Tightening into Real GDP Contraction (Policy-Growth Decoupling)
-- **Condition:** The BOJ executes consecutive rate hikes to defend household purchasing power and curb currency risks, even as quarterly real GDP prints slip into negative annualized contraction due to sluggish private consumption and inventory drawdowns.
+- **Condition:** The BOJ executes consecutive rate hikes to defend household purchasing power and curb currency risks, even as quarterly real GDP prints slip into annualized contraction due to sluggish private consumption and inventory drawdowns.
 - **Action:** Bullish on defensive dividend aristocrats with high net-cash ratios, short-term JPY sovereign discount bills, and TOPIX Financials; Bearish on high-multiple cyclicals, broad Nikkei 225 equity futures, commercial real estate developers with floating-rate debt exposure, and non-bank consumer finance lenders.
 
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
@@ -53,5 +53,5 @@
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
 
 ## Rule 14: Imported Energy Cost-Push, Currency Pass-Through, and Terms-of-Trade Deterioration
-- **Condition:** Rebounding global energy commodity costs compounded by persistent JPY depreciation push headline and Core CPI above 2.5%, generating terms-of-trade deterioration and real margin compression without underlying domestic demand growth.
+- **Condition:** Rebounding global energy commodity costs compounded by persistent JPY depreciation push headline and Core CPI above 2.5% (with November Core print at 2.6%), generating terms-of-trade deterioration and real margin compression without underlying domestic demand growth.
 - **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and domestic inflation-linked bonds (JGBi); Bearish on thermal-heavy regional electric utilities, import-dependent chemical and paper fabricators, and domestic consumer non-durables.
