@@ -29,7 +29,7 @@
 - **Action:** Bullish on low-PBR heavy industrials, cash-rich capital goods producers with expanding buyback yields, and financial institutions actively divesting corporate equity portfolios; Bearish on governance laggards with persistent sub-5% ROE, entrenched parent-subsidiary listings, and stagnant cash reserves.
 
 ## Rule 8: Multi-Decade Monetary Policy Tightening (31-Year High Rate Regime) and Valuation Re-Rating
-- **Condition:** The BOJ implements consecutive benchmark interest rate hikes to multi-decade highs (highest since 1995/1989) and signals sequential tightening to anchor core inflation and arrest currency depreciation, driving structural repricing across domestic capital discount rates.
+- **Condition:** The BOJ implements consecutive benchmark interest rate hikes to multi-decade highs and signals sequential tightening to anchor core inflation and arrest currency depreciation, driving structural repricing across domestic capital discount rates.
 - **Action:** Bullish on TOPIX Value relative to TOPIX Growth, asset-sensitive commercial megabanks, property and casualty insurers, and floating-rate corporate note issuance; Bearish on long-duration tech equities, domestic software-as-a-service (SaaS) multiples, high-geared REITs, and the Nikkei/TOPIX (NT) ratio.
 
 ## Rule 9: Prohibitive FX-Hedging Costs and Institutional Fixed Income Repatriation
@@ -37,7 +37,7 @@
 - **Action:** Bullish on primary 10Y–20Y JGB auction absorption, domestic yen-denominated corporate credit spreads, and local institutional fixed-income liquidity; Bearish on FX-hedged US Treasuries and European sovereign debt, foreign-currency investment trusts (*toshin*), and offshore fixed-income custodial platforms.
 
 ## Rule 10: Demographic Headwinds, Regional Per-Capita GDP Divergence, and High-Tech Moats
-- **Condition:** Japan’s domestic per-capita GDP growth structurally lags regional peers (e.g., South Korea surpassing Japan for multiple consecutive years) due to demographic aging and labor bottlenecks, widening secular performance divergence across sectors.
+- **Condition:** Japan’s domestic per-capita GDP growth structurally lags regional peers due to demographic aging and labor bottlenecks, widening secular performance divergence across sectors.
 - **Action:** Bullish on specialized electronic material suppliers, advanced semiconductor substrate fabricators, and medical automation robotics; Bearish on domestic labor-intensive logistics operators, regional structural construction contractors, and low-productivity domestic retail services.
 
 ## Rule 11: Fiscal Expansion Pressures, Sovereign Supply Indigestion, and 10Y–30Y Curve Steepening
@@ -49,9 +49,9 @@
 - **Action:** Bullish on defensive dividend aristocrats with high net-cash ratios, short-term JPY sovereign discount bills, and TOPIX Financials; Bearish on high-multiple cyclicals, broad Nikkei 225 equity futures, commercial real estate developers with floating-rate debt exposure, and non-bank consumer finance lenders.
 
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
-- **Condition:** Weakening overseas industrial demand, inventory drawdowns, and trade headwinds drive sequential contractions in Japanese net exports, widening headline GDP contraction and impairing factory output despite a historically weak currency.
+- **Condition:** Weakening overseas industrial demand, inventory drawdowns, and trade headwinds drive sequential contractions in Japanese net exports, widening headline GDP contraction and impairing factory output.
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
 
 ## Rule 14: Imported Energy Cost-Push, Currency Pass-Through, and Terms-of-Trade Deterioration
-- **Condition:** Rebounding global energy commodity costs compounded by persistent JPY depreciation push headline and Core CPI above 2.5% (with November Core print at 2.6%), generating terms-of-trade deterioration and real margin compression without underlying domestic demand growth.
+- **Condition:** Rebounding global energy commodity costs compounded by persistent JPY depreciation push headline and Core CPI higher, generating terms-of-trade deterioration and real margin compression without underlying domestic demand growth.
 - **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and domestic inflation-linked bonds (JGBi); Bearish on thermal-heavy regional electric utilities, import-dependent chemical and paper fabricators, and domestic consumer non-durables.
