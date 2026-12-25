@@ -5,7 +5,7 @@
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bullish on High-Yield Cash and Retail CDs, Bearish on Short-Duration Fixed Income (SHY), and Bearish on Rate-Sensitive Small-Cap Equities (IWM).
 
 ## Rule 2: Core Inflation Stickiness and Energy-Driven Headline Masking
-- **Condition:** Headline inflation moderates due to transient energy price drops, but the Federal Reserve looks through this headline moderation as sticky core services and shelter inflation keep underlying inflation measures uncomfortably above target.
+- **Condition:** Headline inflation moderates due to transient energy price drops and lower gasoline costs, but the Federal Reserve looks through this headline moderation as sticky core services and shelter inflation keep underlying inflation measures uncomfortably above target.
 - **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Intermediate Sovereign Treasuries (IEF), and Bearish on Long-Duration Investment-Grade Corporate Debt (LQD).
 
 ## Rule 3: Forward Guidance Overhaul and Dot Plot Elimination
@@ -25,11 +25,11 @@
 - **Action:** Bullish on Large-Cap High-Free-Cash-Flow Equities, Bullish on Ultra-Short Yield Proxies (BIL), Bearish on Unhedged Long-Dated Sovereign Debt (TLT), and Bearish on Highly Leveraged Corporate Balance Sheets.
 
 ## Rule 7: Sovereign Reserve De-Dollarization and Real Asset Hedging
-- **Condition:** Geopolitical fragmentation and trade tariff enforcement spur ongoing foreign central bank reserve diversification away from fiat dollar reserves into physical bullion, overriding the drag of positive real yields.
+- **Condition:** Geopolitical fragmentation and trade tariff enforcement spur ongoing foreign central bank reserve diversification away from fiat dollar reserves into physical bullion, overriding the drag of positive real yields and pushing gold past $3,800/oz.
 - **Action:** Bullish on Physical Gold (XAU/USD), Bullish on Senior Gold Miners (GDX), Bearish on Speculative High-Beta Cryptocurrencies, and Bearish on Unprofitable High-Multiple Growth Tech.
 
 ## Rule 8: Enterprise AI Agent Adoption and White-Collar Labor Displacement
-- **Condition:** Enterprise deployment of autonomous AI software and generative workflows eliminates entry-level knowledge worker positions, driving an estimated $11 billion in annual white-collar payroll losses while escalating hyperscaler compute and power capex.
+- **Condition:** Enterprise deployment of autonomous AI software and generative workflows eliminates entry-level knowledge worker positions, driving an estimated $11.1 billion in annual white-collar payroll losses while escalating hyperscaler compute and power capex.
 - **Action:** Bullish on Semiconductor and AI Infrastructure Equities (SMH), Bullish on Electrical Grid Hardware Providers, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar Staffing and Business Process Outsourcing (BPO) Firms.
 
 ## Rule 9: Hawkish Transatlantic Policy Divergence
@@ -61,7 +61,7 @@
 - **Action:** Bullish on North American Cross-Border Class I Railroads, Bullish on Border Industrial Warehousing REITs, and Bearish on Trans-Pacific Ocean Container Carriers.
 
 ## Rule 16: Inter-State Demographic Migration and Sunbelt Growth Outperformance
-- **Condition:** Accelerated net inflows of population, employment, and business headquarters toward Sunbelt metros (e.g., Florida and Texas corridors) expand regional municipal tax bases while eroding legacy high-tax metropolitan budgets.
+- **Condition:** Accelerated net inflows of population, employment, and business headquarters toward Sunbelt metros (such as the Orlando and Texas corridors) expand regional municipal tax bases while eroding legacy high-tax metropolitan budgets.
 - **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Multifamily and Industrial Operators, Bearish on High-Tax Northern Municipal General Obligation Debt, and Bearish on Gateway Urban Commercial Office Owners.
 
 ## Rule 17: Clinical Healthcare Wage Pressures and Hospital Margin Compression
@@ -71,3 +71,7 @@
 ## Rule 18: Quantitative Tightening and Speculative Liquidity Retraction
 - **Condition:** Balance sheet contraction by the Federal Reserve and elevated risk-free yields absorb marginal liquidity from financial markets, punishing cash-burning speculative assets.
 - **Action:** Bullish on Ultra-Short Cash Equivalents (BIL), Bullish on Quantitative Trend-Following Managed Futures, Bearish on Pure-Play Crypto Miners and Speculative Exchanges (COIN, WGMI), and Bearish on Unprofitable High-Multiple FinTech.
+
+## Rule 19: Geopolitical Energy Shock and Middle East Conflict Escalation
+- **Condition:** Outbreak of active military conflict involving Iran and regional proxies threatens vital Persian Gulf crude transit chokepoints, driving sudden geopolitical risk premiums into global energy supply chains and boosting borrowing cost uncertainty for 2026.
+- **Action:** Bullish on Upstream Crude Oil Producers (XOP), Bullish on Defense Contractors (ITA), Bearish on Energy-Intensive Manufacturing, and Bearish on Long-Duration Valuation-Sensitive Equities.

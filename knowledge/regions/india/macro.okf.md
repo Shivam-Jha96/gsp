@@ -9,7 +9,7 @@
 - **Action:** Bullish on domestic agrochemical producers, certified hybrid seed distributors, fertilizer manufacturers, and secured gold-loan NBFCs; Bearish on mass-market two-wheeler OEMs, entry-level consumer durable manufacturers, and volume-dependent quick-service restaurant (QSR) chains.
 
 ## Rule 3: Banking Liquidity Deficit & Deposit Rate Competition
-- **Condition:** Commercial banks navigate acute liquidity strains and heavy bulk deposit maturities, escalating term deposit and senior citizen fixed deposit rates toward structural credit-to-deposit ratio (CDR) imbalances, tightening wholesale funding conditions and squeezing Net Interest Margins (NIMs).
+- **Condition:** Commercial banks navigate acute liquidity strains, heavy bulk deposit maturities, and call rates climbing above the repo rate, escalating term deposit rates toward structural credit-to-deposit ratio (CDR) imbalances, tightening wholesale funding conditions and squeezing Net Interest Margins (NIMs).
 - **Action:** Bullish on high-CASA public sector banks (PSBs) with conservative credit-deposit profiles, short-tenor commercial paper (CP), and fixed-maturity plans (FMPs); Bearish on high-CDR mid-tier private lenders, standalone housing finance companies (HFCs), and wholesale-funded microfinance institutions (MFIs).
 
 ## Rule 4: Monetary Policy Dilemma & Foreign Exchange Intervention
@@ -21,7 +21,7 @@
 - **Action:** Bullish on sovereign floating-rate bonds (FRBs), primary dealer short-tenor market-making inventory, and ultra-short liquidity funds; Bearish on 10-year, 30-year, and 40-year nominal sovereign G-Secs, long-tenor corporate infrastructure debentures, and long-duration debt mutual funds.
 
 ## Rule 6: FPI Capital Flight, Valuation Dismay & Systematic Domestic Offsets
-- **Condition:** Foreign Portfolio Investors (FPIs) accelerate equity divestments amid diverging domestic macroeconomic reads and a 13% YTD Nifty correction, countered primarily by sticky domestic retail Systematic Investment Plan (SIP) inflows and robust capital account surpluses.
+- **Condition:** Foreign Portfolio Investors (FPIs) accelerate equity divestments amid diverging domestic macroeconomic reads, countered primarily by sticky domestic retail Systematic Investment Plan (SIP) inflows and robust capital account surpluses.
 - **Action:** Bullish on domestic asset management companies (AMCs), exchange and market infrastructure operators (BSE, CDSL), and low-beta large-cap Nifty 50 defensive value plays; Bearish on richly valued small-and-mid-cap (SMID) momentum equities, high-foreign-ownership private banks, and unprofitable tech platform startups.
 
 ## Rule 7: Hydrocarbon Benchmark Asymmetry & OMC Margin Sensitivity
