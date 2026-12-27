@@ -1,11 +1,11 @@
 # United States Macro Trading Rules
 
 ## Rule 1: Fed Independence Defense and Hawkish Rate Resumption
-- **Condition:** The Federal Reserve under Kevin Warsh reasserts institutional autonomy by executing unexpected rate hikes in defiance of executive branch pressure for cuts, signaling benchmark policy rate increases extending well into 2027 to stamp out persistent price pressures.
+- **Condition:** The Federal Reserve asserts monetary sovereignty by executing quarter-point rate hikes in defiance of executive branch pressure for cuts, signaling continued policy tightening into 2026–2027 to extinguish unanchored price pressures.
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bullish on High-Yield Cash and Retail CDs, Bearish on Short-Duration Fixed Income (SHY), and Bearish on Rate-Sensitive Small-Cap Equities (IWM).
 
 ## Rule 2: Core Inflation Stickiness and Energy-Driven Headline Masking
-- **Condition:** Headline inflation moderates due to transient energy price drops and lower gasoline costs, but the Federal Reserve looks through this headline moderation as sticky core services and shelter inflation keep underlying inflation measures uncomfortably above target.
+- **Condition:** Headline consumer price inflation temporarily moderates due to falling retail gasoline and energy costs, while core services and shelter inflation remain anchored near 3.7%, forcing the central bank to maintain higher policy rates.
 - **Action:** Bullish on Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Intermediate Sovereign Treasuries (IEF), and Bearish on Long-Duration Investment-Grade Corporate Debt (LQD).
 
 ## Rule 3: Forward Guidance Overhaul and Dot Plot Elimination
@@ -17,7 +17,7 @@
 - **Action:** Bullish on Enterprise Robotics and Warehouse Automation Equities, Bullish on Front-End Inflation Break-evens, Bearish on Labor-Intensive Service Providers, and Bearish on Low-Margin Quick-Service Restaurant Operators.
 
 ## Rule 5: Executive-Fed Institutional Friction and Term Premium Surge
-- **Condition:** Public friction between executive leadership and FOMC officials over monetary sovereignty, accompanied by recurring sovereign deficit funding burdens, drives a structural expansion in long-end bond term premiums.
+- **Condition:** Public executive attacks labeling the Federal Reserve as America's primary economic adversary clash with FOMC policy autonomy, expanding long-end sovereign bond term premiums amid persistent multi-trillion-dollar deficit funding.
 - **Action:** Bullish on 10Y/2Y Yield Curve Steepener Structures, Bullish on Physical Gold (XAU/USD), Bearish on 30-Year Sovereign Bonds, and Bearish on Broad Aggregate US Fixed Income (AGG).
 
 ## Rule 6: Structural Fiscal Dominance and Treasury Issuance Saturation
@@ -25,11 +25,11 @@
 - **Action:** Bullish on Large-Cap High-Free-Cash-Flow Equities, Bullish on Ultra-Short Yield Proxies (BIL), Bearish on Unhedged Long-Dated Sovereign Debt (TLT), and Bearish on Highly Leveraged Corporate Balance Sheets.
 
 ## Rule 7: Sovereign Reserve De-Dollarization and Real Asset Hedging
-- **Condition:** Geopolitical fragmentation and trade tariff enforcement spur ongoing foreign central bank reserve diversification away from fiat dollar reserves into physical bullion, overriding the drag of positive real yields and pushing gold past $3,800/oz.
+- **Condition:** Geopolitical fragmentation and trade tariff enforcement spur continuous foreign central bank diversification into physical bullion, pushing gold above $3,800/oz despite positive real yields and active Fed rate hikes.
 - **Action:** Bullish on Physical Gold (XAU/USD), Bullish on Senior Gold Miners (GDX), Bearish on Speculative High-Beta Cryptocurrencies, and Bearish on Unprofitable High-Multiple Growth Tech.
 
 ## Rule 8: Enterprise AI Agent Adoption and White-Collar Labor Displacement
-- **Condition:** Enterprise deployment of autonomous AI software and generative workflows eliminates entry-level knowledge worker positions, driving an estimated $11.1 billion in annual white-collar payroll losses while escalating hyperscaler compute and power capex.
+- **Condition:** Enterprise deployment of autonomous AI software and generative workflows displaces entry-level knowledge workers, generating over $11 billion in annualized white-collar payroll losses while escalating hyperscaler compute and power capex.
 - **Action:** Bullish on Semiconductor and AI Infrastructure Equities (SMH), Bullish on Electrical Grid Hardware Providers, Bearish on Commercial Office REITs (VNQ), and Bearish on White-Collar Staffing and Business Process Outsourcing (BPO) Firms.
 
 ## Rule 9: Hawkish Transatlantic Policy Divergence
@@ -61,8 +61,8 @@
 - **Action:** Bullish on North American Cross-Border Class I Railroads, Bullish on Border Industrial Warehousing REITs, and Bearish on Trans-Pacific Ocean Container Carriers.
 
 ## Rule 16: Inter-State Demographic Migration and Sunbelt Growth Outperformance
-- **Condition:** Accelerated net inflows of population, employment, and business headquarters toward Sunbelt metros (such as the Orlando and Texas corridors) expand regional municipal tax bases while eroding legacy high-tax metropolitan budgets.
-- **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Multifamily and Industrial Operators, Bearish on High-Tax Northern Municipal General Obligation Debt, and Bearish on Gateway Urban Commercial Office Owners.
+- **Condition:** Net inflows of population, employment, and enterprise headquarters into Sunbelt economic hubs (such as Florida and Texas) drive regional GDP outperformance while eroding tax bases in legacy high-cost metropolitan centers.
+- **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Industrial and Multifamily REITs, Bearish on High-Tax Northern Municipal General Obligation Debt, and Bearish on Gateway Urban Commercial Office Owners.
 
 ## Rule 17: Clinical Healthcare Wage Pressures and Hospital Margin Compression
 - **Condition:** Severe shortages of specialized nursing and clinical personnel maintain elevated hospital wage premiums that outstrip static statutory Medicare and Medicaid reimbursement updates.
@@ -73,5 +73,5 @@
 - **Action:** Bullish on Ultra-Short Cash Equivalents (BIL), Bullish on Quantitative Trend-Following Managed Futures, Bearish on Pure-Play Crypto Miners and Speculative Exchanges (COIN, WGMI), and Bearish on Unprofitable High-Multiple FinTech.
 
 ## Rule 19: Geopolitical Energy Shock and Middle East Conflict Escalation
-- **Condition:** Outbreak of active military conflict involving Iran and regional proxies threatens vital Persian Gulf crude transit chokepoints, driving sudden geopolitical risk premiums into global energy supply chains and boosting borrowing cost uncertainty for 2026.
+- **Condition:** Active military conflict involving regional energy powers threatens critical Middle Eastern crude transit corridors, embedding structural geopolitical risk premiums into global energy prices and exacerbating inflation uncertainty.
 - **Action:** Bullish on Upstream Crude Oil Producers (XOP), Bullish on Defense Contractors (ITA), Bearish on Energy-Intensive Manufacturing, and Bearish on Long-Duration Valuation-Sensitive Equities.

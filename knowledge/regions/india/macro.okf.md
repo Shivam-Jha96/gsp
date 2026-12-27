@@ -1,41 +1,45 @@
 # India Macro Trading Rules
 
 ## Rule 1: Policy Rate Tightening & Hawkish Terminal Rate Calibration
-- **Condition:** Headline retail CPI accelerates to 6.17% led by persistent food price pressures, prompting the RBI Monetary Policy Committee to deliver a forceful repo rate hike to 6.00% to anchor inflation expectations while calibrating a terminal rate near 6.25%–6.50% conditional on energy benchmarks.
+- **Condition:** Headline retail CPI accelerates above the RBI's 6.00% upper tolerance band (reaching 6.09%–6.17%) propelled by unseasonal food price shocks, prompting the Monetary Policy Committee (MPC) to maintain a hawkish stance and push the repo rate toward a restrictive terminal level.
 - **Action:** Bullish on 1-year and 2-year Overnight Index Swap (OIS) paying positions, 91-day sovereign T-bills, ultra-short cash management funds, and floating-rate debt instruments; Bearish on 10-year benchmark sovereign G-Secs, long-duration debt mutual funds, rate-sensitive housing finance companies, and retail auto lenders.
 
-## Rule 2: Food Inflation Shock & Consumer Discretionary Margin Compression
-- **Condition:** Retail food inflation breaches 9.04%, driving headline CPI past the RBI's 6.00% upper tolerance band, eroding real rural and urban disposable income and triggering severe volume contraction and shrinkflation across consumer goods.
+## Rule 2: CPI Basket Rebasing & Disinflationary Monetary Pivot
+- **Condition:** Retail CPI inflation cools toward the 4.00% target midpoint or drops sharply to the 2.75%–3.93% range under the updated 2024 base year reweighting, unlocking scope for the RBI to pivot to a neutral-to-accommodative stance and initiate an easing cycle.
+- **Action:** Bullish on 5-year and 10-year benchmark sovereign G-Secs, long-duration fixed-income mutual funds, 2-year OIS receiving positions, and rate-sensitive retail lending banks; Bearish on sovereign floating-rate bonds (FRBs), overnight liquid funds, and high-yield short-tenor commercial paper.
+
+## Rule 3: Food Inflation Shock & Consumer Discretionary Margin Compression
+- **Condition:** Retail food inflation surges past 9.00%, eroding real rural and urban purchasing power, squeezing fast-moving consumer goods (FMCG) operating margins, and triggering volume contraction and shrinkflation across discretionary categories.
 - **Action:** Bullish on domestic agrochemical producers, certified hybrid seed distributors, fertilizer manufacturers, and secured gold-loan NBFCs; Bearish on mass-market two-wheeler OEMs, entry-level consumer durable manufacturers, and volume-dependent quick-service restaurant (QSR) chains.
 
-## Rule 3: Banking Liquidity Deficit & Deposit Rate Competition
-- **Condition:** Commercial banks navigate acute liquidity strains, heavy bulk deposit maturities, and call rates climbing above the repo rate, escalating term deposit rates toward structural credit-to-deposit ratio (CDR) imbalances, tightening wholesale funding conditions and squeezing Net Interest Margins (NIMs).
-- **Action:** Bullish on high-CASA public sector banks (PSBs) with conservative credit-deposit profiles, short-tenor commercial paper (CP), and fixed-maturity plans (FMPs); Bearish on high-CDR mid-tier private lenders, standalone housing finance companies (HFCs), and wholesale-funded microfinance institutions (MFIs).
+## Rule 4: Banking System Liquidity Deficit & Credit-to-Deposit Squeeze
+- **Condition:** Systemic banking liquidity swings into persistent deficit, driving the weighted average call rate (WACR) above the repo rate and forcing commercial banks with elevated credit-to-deposit ratios (CDR) to hike term deposit rates to defend balance sheets.
+- **Action:** Bullish on high-CASA public sector banks (PSBs) with conservative loan-to-deposit profiles, short-tenor commercial paper (CP), and 90-day certificates of deposit (CDs); Bearish on high-CDR mid-tier private lenders, standalone housing finance companies (HFCs), and wholesale-funded microfinance institutions (MFIs).
 
-## Rule 4: Monetary Policy Dilemma & Foreign Exchange Intervention
-- **Condition:** The RBI confronts an active policy conflict between domestic inflation-fighting mandate and currency defense, forcing aggressive spot, forward, and non-deliverable forward (NDF) interventions to stabilize the Rupee against persistent external account pressures alongside robust remittance inflows.
-- **Action:** Bullish on Tier-1 IT services exporters, contract pharmaceutical research and manufacturing services (CRAMS), cross-border remittance providers, and USD/INR long forward carry positions; Bearish on domestic commercial airlines with foreign-currency lease liabilities, unhedged external commercial borrowing (ECB) corporates, and import-reliant consumer electronics assemblers.
+## Rule 5: Sovereign Yield Curve Bear-Flattening & Supply Saturation
+- **Condition:** Accelerated central government borrowing calendar execution and massive State Development Loan (SDL) auction supply collide with tight institutional liquidity, overwhelming secondary market duration absorption capacity.
+- **Action:** Bullish on sovereign floating-rate bonds (FRBs), 1-year T-bills, and ultra-short duration bond funds; Bearish on 10-year, 30-year, and 40-year nominal sovereign G-Secs, long-tenor corporate infrastructure debentures, and state government paper.
 
-## Rule 5: Sovereign Yield Curve Bear-Flattening & Duration Supply Saturation
-- **Condition:** Hawkish short-rate repricing driven by RBI monetary tightening aligns with heavy central sovereign borrowing and State Development Loan (SDL) auction volumes, overwhelming secondary market duration absorption capacity.
-- **Action:** Bullish on sovereign floating-rate bonds (FRBs), primary dealer short-tenor market-making inventory, and ultra-short liquidity funds; Bearish on 10-year, 30-year, and 40-year nominal sovereign G-Secs, long-tenor corporate infrastructure debentures, and long-duration debt mutual funds.
+## Rule 6: Monetary Policy Dilemma & Rupee Defense Interventions
+- **Condition:** Widening interest rate differentials and external trade account deficits exert depreciation pressure on the Indian Rupee, compelling the RBI to execute aggressive multi-market interventions across spot, forward, and non-deliverable forward (NDF) venues.
+- **Action:** Bullish on Tier-1 IT services exporters, contract pharmaceutical research and manufacturing services (CRAMS), and cross-border remittance providers; Bearish on domestic commercial airlines with dollar-denominated lease obligations, unhedged external commercial borrowing (ECB) corporates, and import-dependent electronics fabricators.
 
-## Rule 6: FPI Capital Flight, Valuation Dismay & Systematic Domestic Offsets
-- **Condition:** Foreign Portfolio Investors (FPIs) accelerate equity divestments amid diverging domestic macroeconomic reads, countered primarily by sticky domestic retail Systematic Investment Plan (SIP) inflows and robust capital account surpluses.
-- **Action:** Bullish on domestic asset management companies (AMCs), exchange and market infrastructure operators (BSE, CDSL), and low-beta large-cap Nifty 50 defensive value plays; Bearish on richly valued small-and-mid-cap (SMID) momentum equities, high-foreign-ownership private banks, and unprofitable tech platform startups.
+## Rule 7: FPI Equity Rotation, Tax Friction & Domestic SIP Absorption
+- **Condition:** Foreign Portfolio Investors (FPIs) trigger abrupt selling waves due to elevated relative equity valuations and domestic capital gains taxation friction, which are systematically absorbed by non-discretionary domestic retail Systematic Investment Plan (SIP) inflows.
+- **Action:** Bullish on domestic asset management companies (AMCs), market infrastructure institutions (BSE, CDSL, MCX), and large-cap Nifty 50 defensive value equities; Bearish on high-FPI-ownership private commercial banks, richly valued small-and-mid-cap (SMID) momentum equities, and unhedged late-stage venture tech platforms.
 
-## Rule 7: Hydrocarbon Benchmark Asymmetry & OMC Margin Sensitivity
-- **Condition:** Global Brent crude oil and imported LNG price swings generate dual macro outcomes: price spikes swell the national import bill and compress retail fuel marketing margins, whereas crude softening eases fiscal subsidies and allows the RBI repo terminal rate to peak below 6.50%.
-- **Action:** Bullish on upstream oil and gas exploration and production (E&P) firms, commercial domestic coal producers, and utility-scale renewable power developers during energy spikes; Bearish on state-owned downstream Oil Marketing Companies (OMCs), synthetic fiber manufacturers, and industrial paint and coating producers during elevated input regimes.
+## Rule 8: FDI Expansion & Production-Linked Manufacturing Capex
+- **Condition:** Net foreign direct investment (FDI) inflows expand steadily alongside central Production Linked Incentive (PLI) capex disbursements, accelerating the structural relocation of global electronics, component assembly, and hardware supply chains into India.
+- **Action:** Bullish on Electronics Manufacturing Services (EMS) contractors, precision engineering exporters, industrial robotics integrators, and major commercial container port operators; Bearish on commoditized low-spec secondary metal producers and unorganized textile mills vulnerable to regional dumping.
 
-## Rule 8: Strategic Manufacturing Relocation & PLI Capex Execution
-- **Condition:** Structural supply chain reconfiguration under "China+1" frameworks, reinforced by central Production Linked Incentive (PLI) capex disbursements, drives sustained foreign direct investment into high-tech assembly, semiconductors, and industrial component manufacturing.
-- **Action:** Bullish on Electronics Manufacturing Services (EMS) contractors, precision engineering exporters, industrial automation integrators, and major commercial container port operators; Bearish on commoditized unorganized textile mills and low-spec secondary metal fabricators vulnerable to regional dumping.
+## Rule 9: Hydrocarbon Price Volatility & Downstream OMC Margin Asymmetry
+- **Condition:** Global Brent crude benchmark volatility creates stark macro divergences: crude spikes expand the national trade deficit and force downstream retail marketing margin compression, while crude softening delivers a fiscal windfall and suppresses input inflation.
+- **Action:** Bullish on upstream oil and gas exploration and production (E&P) firms and utility-scale renewable power developers during crude spikes; Bearish on state-run downstream Oil Marketing Companies (OMCs), synthetic chemical producers, and industrial paint manufacturers during elevated crude regimes.
 
-## Rule 9: Public Infrastructure Capex & Domestic Capital Goods Expansion
-- **Condition:** Sustained Central Government budgetary capital outlay prioritizes multi-modal logistics networks, railway electrification, dedicated freight corridors, and high-voltage green transmission infrastructure.
-- **Action:** Bullish on large-cap domestic engineering, procurement, and construction (EPC) conglomerates, transmission grid equipment manufacturers, commercial heavy vehicle (HCV) makers, and domestic defense electronics contractors; Bearish on cash-constrained municipal civil contractors and over-leveraged urban real estate developers.
+## Rule 10: Public Infrastructure Outlay & Domestic Capital Goods Expansion
+- **Condition:** Central Government budgetary capital expenditure remains focused on high-multiplier public works, including multi-modal freight corridors, grid-scale power transmission, and railway modernization.
+- **Action:** Bullish on large-cap domestic engineering, procurement, and construction (EPC) conglomerates, power transmission and distribution equipment makers, and commercial heavy vehicle (HCV) manufacturers; Bearish on cash-strapped municipal civil subcontractors and over-leveraged regional urban real estate developers.
 
-## Rule 10: Private Capex Hesitation & Corporate Earnings Multiples Derating
-- **Condition:** Elevated borrowing costs, broad household consumption fatigue from high food inflation, and global growth moderation lead private non-financial corporations to defer greenfield capital expenditures, resulting in sequential earnings downgrades despite macroeconomic resilience.
-- **Action:** Bullish on high-dividend, cash-rich non-banking corporate balance sheets and senior secured short-term private credit; Bearish on high-leverage industrial capex proxies, speculative industrial land developers, and discretionary capital equipment suppliers.
+## Rule 11: Private Corporate Greenfield Hesitation & Earnings Multiple Derating
+- **Condition:** High real terminal borrowing costs, uneven rural-urban consumption recovery, and global macroeconomic uncertainty cause private non-financial corporations to stall major greenfield capex decisions, leading to equity multiple compression.
+- **Action:** Bullish on high-dividend, cash-rich non-banking corporate balance sheets, top-tier corporate treasuries, and senior secured private credit funds; Bearish on high-leverage industrial capex proxies, speculative industrial estate developers, and specialized heavy tooling suppliers.
