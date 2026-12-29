@@ -17,11 +17,11 @@
 - **Action:** Bullish on short-dated USD/JPY put options following confirmed physical intervention, yen cash balances, and domestic import-reliant food/apparel retailers post-intervention; Bearish on unhedged dollar-reliant fuel consumers (commercial airlines), foreign-currency indebted domestic corporates, and pre-intervention momentum USD/JPY longs.
 
 ## Rule 5: Wholesale CGPI Inflation Inelasticity and Upstream Margin Compression
-- **Condition:** Corporate Goods Price Index (CGPI) inflation remains elevated (hovering around 7.2%) despite slight moderation, sustaining intense upstream input cost pressures that mid- and downstream firms struggle to pass through to wage-constrained domestic households.
+- **Condition:** Corporate Goods Price Index (CGPI) inflation remains elevated (running near 7.2%) despite slight moderation, sustaining intense upstream input cost pressures that mid- and downstream firms struggle to pass through to wage-constrained domestic households.
 - **Action:** Bullish on upstream commodity trading houses, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners capturing inventory valuation gains; Bearish on regional electric and gas utilities, food processing corporations, and low-margin packaged consumer staple manufacturers.
 
 ## Rule 6: Two-Speed Economy: Sluggish Real Consumption vs. Resilient Capex
-- **Condition:** Household consumption indicators remain depressed by stagnant real wage growth and annualized GDP growth undershoots, while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained domestic resilience.
+- **Condition:** Household consumption indicators remain depressed by stagnant real wage growth and annualized GDP growth undershoots (missing expectations around 1.1%), while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained domestic resilience.
 - **Action:** Bullish on semiconductor front-end and packaging equipment manufacturers, factory automation robotics producers, and digital transformation enterprise software integrators; Bearish on domestic department stores, mass consumer discretionary chains, and leisure and hospitality operators.
 
 ## Rule 7: TSE Governance Reforms, PBR Enhancement, and Unwinding Cross-Shareholdings
@@ -45,7 +45,7 @@
 - **Action:** Bullish on 10Y–30Y JGB curve-steepener swap positions, JPY-denominated physical gold, and multinational corporates with high overseas liquid reserves; Bearish on 30Y–40Y JGB outright prices, duration-heavy life insurer portfolios, and unhedged long-duration domestic bond funds.
 
 ## Rule 12: Aggressive BOJ Tightening into Real GDP Contraction (Policy-Growth Decoupling)
-- **Condition:** The BOJ advances interest rate hikes to contain imported inflation and currency pass-through even as quarterly real GDP prints slip into annualized contraction due to sluggish private consumption, inventory drawdowns, and export drag.
+- **Condition:** The BOJ advances interest rate hikes to contain imported inflation and currency pass-through even as quarterly real GDP prints slip into contraction due to weak exports, inventory drawdowns, and sluggish private consumption.
 - **Action:** Bullish on defensive dividend aristocrats with high net-cash ratios, short-term JPY sovereign discount bills, and TOPIX Financials; Bearish on high-multiple cyclicals, broad Nikkei 225 equity futures, commercial real estate developers with floating-rate debt exposure, and non-bank consumer finance lenders.
 
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
@@ -53,5 +53,5 @@
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
 
 ## Rule 14: Imported Energy Cost-Push, Currency Pass-Through, and Terms-of-Trade Deterioration
-- **Condition:** Elevated global energy and raw material costs amplified by yen weakness drive headline and Core CPI upward (reaching 2.6%), worsening Japan's terms of trade and squeezing operating margins without organic domestic demand pull.
+- **Condition:** Elevated global energy and raw material costs amplified by yen weakness drive headline and November Core CPI upward to 2.6%, worsening Japan's terms of trade and squeezing operating margins without organic domestic demand pull.
 - **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and domestic inflation-linked bonds (JGBi); Bearish on thermal-heavy regional electric utilities, import-dependent chemical and paper fabricators, and domestic consumer non-durables.
