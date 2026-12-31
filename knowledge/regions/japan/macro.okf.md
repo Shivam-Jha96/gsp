@@ -1,7 +1,7 @@
 # Japan Macro Trading Rules
 
 ## Rule 1: JGB Yield Spikes, Sovereign Term Premium Pressures, and Emergency Rinban Operations
-- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields surge amid accelerating BOJ policy normalization, mounting fiscal tensions, and sovereign auction tails, prompting ex-policymaker warnings and market expectations of emergency unscheduled bond-buying (*Rinban*) operations.
+- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields surge amid accelerating policy normalization fears, mounting fiscal supply, and sovereign auction concessions, triggering ex-policymaker warnings and market expectations of emergency unscheduled bond purchases (*Rinban*).
 - **Action:** Bullish on short-dated sovereign paper (1Y–2Y JGBs), domestic money-center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon official Rinban announcements; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond index funds, and interest-rate-sensitive J-REITs.
 
 ## Rule 2: Sticky Foreign Inflation Spreads vs. Tactical Cross-Yen Carry Differentials
@@ -21,7 +21,7 @@
 - **Action:** Bullish on upstream commodity trading houses, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners capturing inventory valuation gains; Bearish on regional electric and gas utilities, food processing corporations, and low-margin packaged consumer staple manufacturers.
 
 ## Rule 6: Two-Speed Economy: Sluggish Real Consumption vs. Resilient Capex
-- **Condition:** Household consumption indicators remain depressed by stagnant real wage growth and annualized GDP growth undershoots (e.g., Q2 annualized GDP missing expectations at 1.1%), while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained resilience.
+- **Condition:** Household consumption indicators remain depressed by stagnant real wage growth and annualized GDP growth undershoots, while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained resilience.
 - **Action:** Bullish on semiconductor front-end and packaging equipment manufacturers, factory automation robotics producers, and digital transformation enterprise software integrators; Bearish on domestic department stores, mass consumer discretionary chains, and leisure and hospitality operators.
 
 ## Rule 7: TSE Governance Reforms, PBR Enhancement, and Unwinding Cross-Shareholdings
@@ -44,14 +44,14 @@
 - **Condition:** Supplementary budget spending, expanding debt-servicing allocations, and rising debt issuance collide with quantitative tightening (QT), leading to chronic concession pricing at ultra-long auctions and widening sovereign term premiums.
 - **Action:** Bullish on 10Y–30Y JGB curve-steepener swap positions, JPY-denominated physical gold, and multinational corporates with high overseas liquid reserves; Bearish on 30Y–40Y JGB outright prices, duration-heavy life insurer portfolios, and unhedged long-duration domestic bond funds.
 
-## Rule 12: Policy-Growth Decoupling: BOJ Rate Hikes into Real GDP Contraction
-- **Condition:** The BOJ advances its rate hiking trajectory toward terminal levels to counter cost-push inflation and currency depreciation, even as quarterly real GDP contracts (e.g., Q3 dropping an annualized 0.1% or deeper) due to export destocking and weak consumer demand.
+## Rule 12: Policy-Growth Decoupling: BOJ Rate Hikes into Real Economic Softness
+- **Condition:** The BOJ advances its rate hiking trajectory toward terminal levels to counter cost-push inflation and currency depreciation, even as quarterly real activity slows due to export destocking and weak consumer demand.
 - **Action:** Bullish on defensive dividend aristocrats with high net-cash ratios, short-term JPY sovereign discount bills, and TOPIX Financials; Bearish on high-multiple cyclicals, broad Nikkei 225 equity futures, commercial real estate developers with floating-rate debt exposure, and non-bank consumer finance lenders.
 
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
-- **Condition:** Slowing industrial activity across major trading partners, private sector inventory liquidation, and global trade headwinds drive sequential contractions in Japanese net exports and factory output, deepening headline GDP drawdowns.
+- **Condition:** Slowing industrial activity across major trading partners, private sector inventory liquidation, and global trade headwinds drive sequential contractions in Japanese net exports and factory output, deepening headline economic drawdowns.
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
 
 ## Rule 14: Imported Energy Cost-Push, Currency Pass-Through, and Terms-of-Trade Deterioration
-- **Condition:** Elevated global energy and raw material costs amplified by yen weakness drive headline and November Core CPI upward to 2.6%, worsening Japan's terms of trade and squeezing operating margins without organic domestic demand pull.
+- **Condition:** Elevated global energy and raw material costs amplified by yen weakness drive headline and Core CPI upward to 2.6%, worsening Japan's terms of trade and squeezing corporate operating margins without organic domestic demand pull.
 - **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and domestic inflation-linked bonds (JGBi); Bearish on thermal-heavy regional electric utilities, import-dependent chemical and paper fabricators, and domestic consumer non-durables.
