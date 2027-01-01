@@ -1,11 +1,11 @@
 # Japan Macro Trading Rules
 
 ## Rule 1: JGB Yield Spikes, Sovereign Term Premium Pressures, and Emergency Rinban Operations
-- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields surge amid accelerating policy normalization fears, mounting fiscal supply, and sovereign auction concessions, triggering ex-policymaker warnings and market expectations of emergency unscheduled bond purchases (*Rinban*).
+- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields surge abruptly amid mounting inflation fears, heavy sovereign auction concessions, and quantitative tightening (QT), triggering market turbulence and ex-policymaker calls for emergency unscheduled bond purchases (*Rinban*).
 - **Action:** Bullish on short-dated sovereign paper (1Y–2Y JGBs), domestic money-center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon official Rinban announcements; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond index funds, and interest-rate-sensitive J-REITs.
 
 ## Rule 2: Sticky Foreign Inflation Spreads vs. Tactical Cross-Yen Carry Differentials
-- **Condition:** Offshore central bank jurisdictions report hotter-than-expected inflation metrics (e.g., Australian or US CPI upside surprises) that delay foreign easing cycles, widening short-term policy rate differentials and depressing the yen despite firmer domestic Japanese CPI prints and BOJ verbal warnings.
+- **Condition:** Offshore central bank jurisdictions report hotter-than-expected inflation metrics that delay foreign easing cycles, widening policy rate differentials and depressing the yen despite firmer domestic Japanese CPI prints and BOJ verbal warnings.
 - **Action:** Bullish on tactical high-beta cross-yen carry pairs (AUD/JPY, NZD/JPY, GBP/JPY), Japanese multinational export conglomerates, and general trading houses (*sogo shosha*); Bearish on spot JPY against high-yielding commodity currencies, domestic unhedged travel operators, and front-month JGB implied volatility.
 
 ## Rule 3: Global Risk-Off Shocks and Rapid Cross-Yen Carry Trade Unwinds
@@ -28,9 +28,9 @@
 - **Condition:** Tokyo Stock Exchange (TSE) capital-efficiency mandates targeting sub-book-value equities (PBR < 1.0x) accelerate corporate balance-sheet restructurings, record share buyback authorizations, and the divestment of historic strategic cross-shareholdings.
 - **Action:** Bullish on low-PBR heavy industrials, cash-rich capital goods producers with expanding buyback yields, and financial institutions actively divesting corporate equity portfolios; Bearish on governance laggards with persistent sub-5% ROE, entrenched parent-subsidiary listings, and stagnant cash reserves.
 
-## Rule 8: Multi-Decade Monetary Policy Normalization (Path to 1.5% Rate Regime)
-- **Condition:** The BOJ executes a gradual tightening cycle toward a projected 1.5% terminal policy rate to anchor Core CPI (running at 2.6%) and normalize the domestic yield structure, prompting a comprehensive repricing of equity discount rates.
-- **Action:** Bullish on TOPIX Value relative to TOPIX Growth, asset-sensitive commercial megabanks, property and casualty insurers, and floating-rate corporate note issuance; Bearish on long-duration tech equities, domestic software-as-a-service (SaaS) multiples, high-geared REITs, and the Nikkei/TOPIX (NT) ratio.
+## Rule 8: Milestone Inflation Attainment and the Measured Normalization Path
+- **Condition:** Japan’s underlying inflation hits long-awaited 2% milestones, validating the structural exit from zero interest rates, but the BOJ maintains tactical rate-pause intervals and a slow, data-dependent normalization trajectory toward terminal levels to protect the domestic expansion.
+- **Action:** Bullish on TOPIX Value relative to TOPIX Growth, asset-sensitive commercial megabanks, property and casualty insurers, and floating-rate corporate note issuance; Bearish on high-multiple growth equities, domestic software-as-a-service (SaaS) multiples, high-geared REITs, and the Nikkei/TOPIX (NT) ratio.
 
 ## Rule 9: Prohibitive FX-Hedging Costs and Institutional Fixed Income Repatriation
 - **Condition:** Elevated offshore benchmark interest rates keep FX-hedging costs prohibitive, dragging the net yield of foreign sovereign bonds below domestic JGB equivalents and compelling life insurers and trust banks to repatriate offshore capital into local debt.

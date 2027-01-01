@@ -1,11 +1,11 @@
 # United States Macro Trading Rules
 
 ## Rule 1: Resumed Fed Monetary Tightening and 2027 Rate Hike Trajectory
-- **Condition:** FOMC minutes reveal unanimous backing for rate increases and explicit signaling of larger, more aggressive rate hikes extending into 2027 as progress toward the 2% inflation target stalls.
+- **Condition:** FOMC minutes reveal unanimous backing for rate increases and explicit pricing of up to three rate hikes extending into mid-2027 as inflation risks rise and progress toward the 2% target stalls.
 - **Action:** Bullish on Front-End Treasury Yields (2Y Yield), Bullish on the US Dollar Index (DXY), Bullish on High-Yield Cash and Ultra-Short T-Bills (BIL), Bearish on Short-Duration Fixed Income (SHY), and Bearish on Rate-Sensitive Small-Cap Equities (IWM).
 
 ## Rule 2: Core Inflation Stall and Energy-Masked Headline Decoupling
-- **Condition:** Headline consumer price inflation moderates sequentially due to falling retail energy and fuel costs, while underlying core CPI stagnates well above target near 3.7%, trapping the central bank in an extended tightening or restrictive stance.
+- **Condition:** Headline consumer price inflation moderates sequentially due to falling gasoline and energy costs, while underlying annual core CPI stagnates stubbornly at 3.7%, trapping the central bank in a restrictive stance.
 - **Action:** Bullish on Front-End Treasury Inflation-Protected Securities (TIPS), Bullish on Ultra-Short T-Bills (BIL), Bearish on Intermediate Sovereign Treasuries (IEF), and Bearish on Long-Duration Investment-Grade Corporate Debt (LQD).
 
 ## Rule 3: Executive-Fed Institutional Friction and Term Premium Surge
@@ -17,7 +17,7 @@
 - **Action:** Bullish on 5-Year Sovereign Yields, Bullish on Floating-Rate Notes (USFR), Bearish on Extended-Duration Sovereign Bonds (TLT), and Bearish on Zero-Dividend High-Multiple Growth Equities.
 
 ## Rule 5: Forward Guidance Disruption and Rates Implied Volatility
-- **Condition:** Shifting Fed communications, wide internal dissension over terminal policy ceilings, and potential modifications to the dot-plot framework escalate rate path uncertainty and elevate fixed income implied volatility.
+- **Condition:** Shifting Fed communications, wide internal dissension over terminal policy ceilings, and aggressive market repricing of rate paths escalate policy uncertainty and elevate fixed income implied volatility.
 - **Action:** Bullish on Interest Rate Volatility Instruments (MOVE Index), Bullish on Cash Equivalents, Bearish on Agency Mortgage-Backed Securities (MBB), and Bearish on Long-Duration Debt (TLT).
 
 ## Rule 6: Enterprise AI Labor Disruption and Entry-Level Wage Displacement
@@ -29,7 +29,7 @@
 - **Action:** Bullish on Large-Cap High-Free-Cash-Flow Equities, Bullish on Ultra-Short Yield Proxies (BIL), Bearish on Unhedged Long-Dated Sovereign Debt (TLT), and Bearish on Highly Leveraged Corporate Balance Sheets.
 
 ## Rule 8: Sovereign Reserve De-Dollarization and Real Asset Hedging
-- **Condition:** Persistent geopolitical fragmentation and unilateral trade sanctions incentivize foreign reserve managers to diversify sovereign reserves away from US dollar assets and into physical bullion, sustaining gold near all-time highs despite high real interest rates.
+- **Condition:** Persistent geopolitical fragmentation and unilateral trade sanctions incentivize foreign reserve managers to diversify sovereign reserves away from US dollar assets and into physical bullion, sustaining gold above $3,800/oz despite high real interest rates.
 - **Action:** Bullish on Physical Gold (XAU/USD), Bullish on Senior Gold Miners (GDX), Bearish on Speculative High-Beta Cryptocurrencies, and Bearish on Unprofitable High-Multiple Tech.
 
 ## Rule 9: Net Migration Contraction and Low-Wage Labor Tightening
@@ -65,7 +65,7 @@
 - **Action:** Bullish on North American Cross-Border Class I Railroads, Bullish on Border Industrial Logistics and Warehousing REITs, and Bearish on Trans-Pacific Container Shipping Lines.
 
 ## Rule 17: Demographic Sunbelt Outperformance and Regional Fiscal Divergence
-- **Condition:** Relentless interstate migration of households, capital, and corporate entities toward low-tax Sunbelt metro corridors (e.g., Orlando, Texas hubs) drives structural GDP and payroll outperformance relative to legacy high-cost northern jurisdictions.
+- **Condition:** Relentless interstate migration of households, capital, and corporate entities toward low-tax Sunbelt metro corridors (led by Orlando and Texas hubs) drives structural GDP and payroll outperformance relative to legacy high-cost northern jurisdictions.
 - **Action:** Bullish on Sunbelt Essential-Service Municipal Revenue Bonds, Bullish on Sunbelt Multi-Family and Industrial REITs, Bearish on Legacy High-Tax Northern Municipal General Obligation Debt, and Bearish on Gateway Urban Office Properties.
 
 ## Rule 18: Clinical Healthcare Labor Constraints and Acute Care Margin Squeeze
