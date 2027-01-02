@@ -1,27 +1,27 @@
 # Japan Macro Trading Rules
 
 ## Rule 1: JGB Yield Spikes, Sovereign Term Premium Pressures, and Emergency Rinban Operations
-- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields surge abruptly amid mounting inflation fears, heavy sovereign auction concessions, and quantitative tightening (QT), triggering market turbulence and ex-policymaker calls for emergency unscheduled bond purchases (*Rinban*).
-- **Action:** Bullish on short-dated sovereign paper (1Y–2Y JGBs), domestic money-center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon official Rinban announcements; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond index funds, and interest-rate-sensitive J-REITs.
+- **Condition:** Benchmark 10Y–40Y Japanese Government Bond (JGB) yields spike abruptly amid rising inflation fears, auction concession pressures, and quantitative tightening (QT), triggering market dysfunction and ex-policymaker warnings of emergency unscheduled bond purchases (*Rinban*).
+- **Action:** Bullish on short-dated sovereign paper (1Y–2Y JGBs), domestic money-center megabanks, and tactical 10Y–30Y JGB curve-flattener swaps upon official Rinban execution; Bearish on ultra-long sovereign debt (20Y–40Y JGBs), domestic aggregate bond index funds, and interest-rate-sensitive J-REITs.
 
 ## Rule 2: Sticky Foreign Inflation Spreads vs. Tactical Cross-Yen Carry Differentials
-- **Condition:** Offshore central bank jurisdictions report hotter-than-expected inflation metrics that delay foreign easing cycles, widening policy rate differentials and depressing the yen despite firmer domestic Japanese CPI prints and BOJ verbal warnings.
+- **Condition:** Offshore central bank jurisdictions post hotter-than-expected inflation metrics that delay foreign easing cycles, widening policy rate differentials and weakening the yen even when domestic CPI prints firm up.
 - **Action:** Bullish on tactical high-beta cross-yen carry pairs (AUD/JPY, NZD/JPY, GBP/JPY), Japanese multinational export conglomerates, and general trading houses (*sogo shosha*); Bearish on spot JPY against high-yielding commodity currencies, domestic unhedged travel operators, and front-month JGB implied volatility.
 
 ## Rule 3: Global Risk-Off Shocks and Rapid Cross-Yen Carry Trade Unwinds
-- **Condition:** Heightened geopolitical tensions, systemic cross-asset equity drawdowns, or sudden global risk aversion trigger an indiscriminate liquidation of low-yielding JPY-funded carry trades, driving the yen to surge aggressively across FX majors regardless of underlying rate differentials.
-- **Action:** Bullish on spot JPY, front-month JPY implied volatility (gamma), and long JPY/short USD risk reversals; Bearish on high-yielding cross-yen pairs (AUD/JPY, MXN/JPY, ZAR/JPY), yen-funded emerging market debt, and cyclical automotive exporters.
+- **Condition:** Geopolitical escalation, systemic equity liquidations, or sudden spikes in global cross-asset volatility trigger widespread liquidations of JPY-funded carry trades, driving the yen to surge rapidly across major currencies irrespective of nominal rate spreads.
+- **Action:** Bullish on spot JPY, front-month JPY implied volatility (gamma), and long JPY/short USD risk reversals; Bearish on high-yielding cross-yen pairs (AUD/JPY, MXN/JPY, ZAR/JPY), yen-funded emerging market sovereign debt, and cyclical automotive exporters.
 
 ## Rule 4: Multi-Decade USD/JPY Extremes and Physical MOF Currency Intervention
-- **Condition:** Unchecked dollar strength and persistent monetary divergence push USD/JPY toward multi-decade highs, triggering escalating verbal warnings (*kuden*) from Ministry of Finance (MOF) officials followed by direct, physical liquidity intervention in spot currency markets.
+- **Condition:** Relentless monetary divergence propels USD/JPY toward multi-decade highs, provoking stepped-up verbal warnings (*kuden*) from Ministry of Finance (MOF) officials followed by direct, physical liquidity intervention in spot currency markets.
 - **Action:** Bullish on short-dated USD/JPY put options following confirmed physical intervention, yen cash balances, and domestic import-reliant food/apparel retailers post-intervention; Bearish on unhedged dollar-reliant fuel consumers (commercial airlines), foreign-currency indebted domestic corporates, and pre-intervention momentum USD/JPY longs.
 
 ## Rule 5: Wholesale CGPI Disinflation Moderation and Upstream Margin Compression
-- **Condition:** Corporate Goods Price Index (CGPI) wholesale inflation eases slightly to around 7.2% but undershoots expectations, sustaining elevated upstream input cost pressures that mid- and downstream firms struggle to pass through to wage-constrained domestic households.
-- **Action:** Bullish on upstream commodity trading houses, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners capturing inventory valuation gains; Bearish on regional electric and gas utilities, food processing corporations, and low-margin packaged consumer staple manufacturers.
+- **Condition:** Corporate Goods Price Index (CGPI) wholesale inflation eases slightly toward 7.2% but undershoots expectations, sustaining sticky input cost pressures that mid- and downstream firms struggle to pass through to wage-constrained domestic households.
+- **Action:** Bullish on upstream commodity trading houses, domestic inflation-linked sovereign bonds (JGBi), and petroleum refiners capturing inventory valuation gains; Bearish on regional electric and gas utilities, packaged food processors, and low-margin consumer staple manufacturers.
 
 ## Rule 6: Two-Speed Economy: Sluggish Real Consumption vs. Resilient Capex
-- **Condition:** Household consumption indicators remain depressed by stagnant real wage growth and annualized GDP growth undershoots, while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained resilience.
+- **Condition:** Household consumption indicators remain suppressed by negative or sluggish real wage growth while private non-residential business investment, semiconductor facilities, and automation capex demonstrate sustained corporate optimism.
 - **Action:** Bullish on semiconductor front-end and packaging equipment manufacturers, factory automation robotics producers, and digital transformation enterprise software integrators; Bearish on domestic department stores, mass consumer discretionary chains, and leisure and hospitality operators.
 
 ## Rule 7: TSE Governance Reforms, PBR Enhancement, and Unwinding Cross-Shareholdings
@@ -29,7 +29,7 @@
 - **Action:** Bullish on low-PBR heavy industrials, cash-rich capital goods producers with expanding buyback yields, and financial institutions actively divesting corporate equity portfolios; Bearish on governance laggards with persistent sub-5% ROE, entrenched parent-subsidiary listings, and stagnant cash reserves.
 
 ## Rule 8: Milestone Inflation Attainment and the Measured Normalization Path
-- **Condition:** Japan’s underlying inflation hits long-awaited 2% milestones, validating the structural exit from zero interest rates, but the BOJ maintains tactical rate-pause intervals and a slow, data-dependent normalization trajectory toward terminal levels to protect the domestic expansion.
+- **Condition:** Japan’s underlying Core CPI reaches long-awaited milestone targets around 2.6% and terminal rate forecasts re-anchor toward 1.5%, while the BOJ maintains tactical rate-pause intervals and a slow, data-dependent normalization trajectory.
 - **Action:** Bullish on TOPIX Value relative to TOPIX Growth, asset-sensitive commercial megabanks, property and casualty insurers, and floating-rate corporate note issuance; Bearish on high-multiple growth equities, domestic software-as-a-service (SaaS) multiples, high-geared REITs, and the Nikkei/TOPIX (NT) ratio.
 
 ## Rule 9: Prohibitive FX-Hedging Costs and Institutional Fixed Income Repatriation
@@ -45,13 +45,13 @@
 - **Action:** Bullish on 10Y–30Y JGB curve-steepener swap positions, JPY-denominated physical gold, and multinational corporates with high overseas liquid reserves; Bearish on 30Y–40Y JGB outright prices, duration-heavy life insurer portfolios, and unhedged long-duration domestic bond funds.
 
 ## Rule 12: Policy-Growth Decoupling: BOJ Rate Hikes into Real Economic Softness
-- **Condition:** The BOJ advances its rate hiking trajectory toward terminal levels to counter cost-push inflation and currency depreciation, even as quarterly real activity slows due to export destocking and weak consumer demand.
+- **Condition:** The BOJ advances its rate hiking trajectory toward terminal levels to counter cost-push inflation and currency depreciation, even as quarterly real GDP prints miss expectations or contract sequentially (e.g., Q3 contracting an annualized 0.1%).
 - **Action:** Bullish on defensive dividend aristocrats with high net-cash ratios, short-term JPY sovereign discount bills, and TOPIX Financials; Bearish on high-multiple cyclicals, broad Nikkei 225 equity futures, commercial real estate developers with floating-rate debt exposure, and non-bank consumer finance lenders.
 
 ## Rule 13: External Demand Contraction, Global Cyclical Downturn, and Export Destocking
-- **Condition:** Slowing industrial activity across major trading partners, private sector inventory liquidation, and global trade headwinds drive sequential contractions in Japanese net exports and factory output, deepening headline economic drawdowns.
+- **Condition:** Slowing industrial activity across major trading partners, private sector inventory liquidation, and global trade headwinds drive sequential contractions in Japanese net exports and factory output, deepening headline GDP drawdowns.
 - **Action:** Bullish on domestic-oriented infrastructure maintenance contractors, defensive telecommunications providers, and counter-cyclical gold positions; Bearish on marine shipping operators, industrial machinery exporters, automotive component suppliers, and port logistics operators.
 
 ## Rule 14: Imported Energy Cost-Push, Currency Pass-Through, and Terms-of-Trade Deterioration
-- **Condition:** Elevated global energy and raw material costs amplified by yen weakness drive headline and Core CPI upward to 2.6%, worsening Japan's terms of trade and squeezing corporate operating margins without organic domestic demand pull.
+- **Condition:** Elevated global energy and raw material costs amplified by persistent yen weakness drive headline and Core CPI upward to 2.6%, worsening Japan's terms of trade and squeezing corporate operating margins without organic domestic demand pull.
 - **Action:** Bullish on upstream trading houses with integrated LNG/petroleum equity assets, nuclear energy restart power utilities, and domestic inflation-linked bonds (JGBi); Bearish on thermal-heavy regional electric utilities, import-dependent chemical and paper fabricators, and domestic consumer non-durables.
